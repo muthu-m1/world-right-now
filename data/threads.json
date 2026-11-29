@@ -176,6 +176,14 @@
           "outlet": "RTÉ",
           "url": "https://www.rte.ie/news/ukraine/2026/1128/1600998-ukraine-russia/"
         }
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Zelensky tells Al Jazeera that Ukraine is ready for a ceasefire along the current front line, which he calls a “very big compromise”, while Russia says it shot down 1,017 Ukrainian drones overnight.",
+        "source": {
+          "outlet": "The Kyiv Independent",
+          "url": "https://kyivindependent.com/ukraine-ready-for-ceasefire-along-current-front-line-zelensky-says/"
+        }
       }
     ]
   },
@@ -347,6 +355,14 @@
         "source": {
           "outlet": "The Japan Times",
           "url": "https://www.japantimes.co.jp/news/2026/11/28/world/us-military-fires-ship-iran-blockade/"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "text": "The Washington Post reports that Iran used Starlink in attacks on US forces, according to RTÉ; the US Defense Department says it is not aware of a report on the subject sent to the defense secretary’s office.",
+        "source": {
+          "outlet": "RTÉ News",
+          "url": "https://www.rte.ie/news/2026/1129/1601026-iran-starlink-musk/"
         }
       }
     ]
@@ -690,6 +706,22 @@
           "outlet": "Al Jazeera",
           "url": "https://www.aljazeera.com/news/2026/11/28/israel-unity-government-talks-stall-what-happens-now?traffic_source=rss"
         }
+      },
+      {
+        "date": "2026-11-28",
+        "text": "Netanyahu offers to let Gadi Eisenkot serve first as prime minister in a rotating premiership.",
+        "source": {
+          "outlet": "France 24",
+          "url": "https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Netanyahu and Eisenkot meet at the defence ministry in Tel Aviv for coalition talks; Eisenkot has until 6 December to announce a government.",
+        "source": {
+          "outlet": "RTÉ News",
+          "url": "https://www.rte.ie/news/2026/1129/1601030-israel-coalition-talks/"
+        }
       }
     ]
   },
@@ -843,6 +875,36 @@
         "source": {
           "outlet": "The Kathmandu Post",
           "url": "https://kathmandupost.com/national/2026/10/29/cyclone-arnab-s-remnants-raise-landslide-risk-on-nepal-s-main-highways"
+        }
+      }
+    ]
+  },
+  "houthi-saudi": {
+    "title": "Houthis and Saudi Arabia",
+    "intro": "Saudi Arabia has fought the [[houthis|Houthis]] in Yemen for more than a decade. This summer the fighting escalated, and the Houthis have attacked Saudi Arabia directly.",
+    "events": [
+      {
+        "date": "2014-09",
+        "text": "The Houthis seize Yemen's capital, Sanaa.",
+        "source": {
+          "outlet": "Al Jazeera",
+          "url": "https://www.aljazeera.com/news/2026/11/29/pakistan-sends-troops-to-saudi-arabia-to-boost-defences-against-houthis?traffic_source=rss"
+        }
+      },
+      {
+        "date": "2026-11-28",
+        "text": "Saudi coalition shoots down a Houthi cruise missile fired toward Riyadh, while Houthi-run media say at least 15 people were hurt in Saudi airstrikes on a residential area of Sanaa.",
+        "source": {
+          "outlet": "Africanews",
+          "url": "https://www.africanews.com/2026/11/28/saudi-coalition-shoots-down-houthi-cruise-missile-fired-toward-riyadh/"
+        }
+      },
+      {
+        "date": "2026-11-29",
+        "text": "Pakistan says it has sent troops to Saudi Arabia to strengthen its defences; the Houthis threaten Jeddah port and other Saudi Red Sea ports after the coalition tells civilians to leave Ras Isa.",
+        "source": {
+          "outlet": "Rappler",
+          "url": "https://www.rappler.com/world/middle-east/houthis-warning-saudi-ports-red-sea-coast-attacks/"
         }
       }
     ]
