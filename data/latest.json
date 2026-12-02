@@ -1,43 +1,162 @@
 {
-  "date": "2026-12-01",
-  "snapshot": "2026-12-01T12:15:00Z",
+  "date": "2026-12-02",
+  "snapshot": "2026-12-02T12:30:00Z",
   "outlets": [
     "ABC News",
     "Africanews",
+    "Agência Brasil",
     "Al Jazeera",
+    "AllAfrica",
     "BBC News",
     "CBC News",
-    "Colombia One",
+    "DW",
     "Daily Maverick",
     "Dawn",
-    "DW",
     "Euronews",
     "France 24",
-    "Global Voices",
     "Mexico News Daily",
     "Mongabay",
-    "Mongabay India",
-    "Nation",
     "Notes from Poland",
-    "Premium Times",
-    "Rappler",
+    "Premium Times Nigeria",
     "RNZ",
     "RTÉ News",
+    "Rappler",
     "Scroll",
     "The Daily Yonder",
     "The Hindu",
+    "The Indian Express",
     "The Japan Times",
     "The Kathmandu Post",
     "The Kyiv Independent",
+    "The Local Spain",
     "The National",
-    "The New Humanitarian",
     "The Straits Times",
     "The Times of India",
     "VnExpress International"
   ],
   "stories": [
     {
-      "id": "kim-xi-beijing-state-visit",
+      "id": "warren-buffett-dies-at-96",
+      "scale": "international",
+      "topic": "Business",
+      "region": "Americas",
+      "city": "Omaha",
+      "country": "United States",
+      "tz": "America/Chicago",
+      "lat": 41.26,
+      "lon": -95.94,
+      "lead": "main",
+      "title": "Warren Buffett, the investor known as the Oracle of Omaha, dies at 96",
+      "summary": "Berkshire Hathaway said on Tuesday that Warren Buffett has died aged 96, according to Reuters. DW says he stepped down as the company's chief executive at the end of 2025 after about six decades in charge. Al Jazeera reports that his fortune of around $160bn is to be handed by his three children to family foundations by 2034. The BBC says Forbes ranked him the world's seventh-richest person, and that Barack Obama and Hillary Clinton were among those paying tribute.",
+      "background": "France 24 describes his approach as [[value-investing|value investing]]: patiently buying companies he judged to be bargains. He was also known for urging other billionaires to give more of their wealth away.",
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Warren Buffett: Oracle of Omaha dies",
+          "url": "https://www.dw.com/en/warren-buffett-oracle-of-omaha-dies/a-80112770?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T00:26:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "A lifelong focus on 'value investing': Iconic US investor Warren Buffet passes away",
+          "url": "https://www.france24.com/en/video/20261202-a-lifelong-focus-on-value-investing-iconic-us-investor-warren-buffet-passes-away",
+          "time": "2026-12-02T11:51:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Obama and Clinton lead tributes after billionaire investor Warren Buffett dies aged 96",
+          "url": "https://www.bbc.co.uk/news/articles/cm1dvznyq7eko?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T09:37:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "What happens to Warren Buffett’s $160bn fortune after his death?",
+          "url": "https://www.aljazeera.com/news/2026/12/2/what-happens-to-warren-buffetts-160bn-fortune-after-his-death?traffic_source=rss",
+          "time": "2026-12-02T09:41:00Z"
+        }
+      ]
+    },
+    {
+      "id": "nato-rubio-ukraine-spillover",
+      "scale": "international",
+      "topic": "Politics",
+      "region": "Europe",
+      "city": "Brussels",
+      "country": "Belgium",
+      "tz": "Europe/Brussels",
+      "lat": 50.85,
+      "lon": 4.35,
+      "lead": "side",
+      "thread": "ukraine-talks",
+      "title": "Rubio warns the Ukraine war could spread as NATO ministers meet in Brussels",
+      "summary": "US Secretary of State Marco Rubio told allies on Wednesday there are “alarming” signs the war in Ukraine risks spreading to other countries, The National and RTÉ report. France 24 says he faces tough questions over frustration with Washington's handling of the war and a possible US troop reduction in Europe. DW says the agenda includes Russian provocations and Ukraine funding. The UK's foreign secretary said Britain's support for Ukraine is “unshakeable”, according to the BBC.",
+      "background": "[[nato|NATO]] is the military alliance of European and North American countries. The war in Ukraine is described by Al Jazeera as nearly five years old.",
+      "sources": [
+        {
+          "outlet": "The National",
+          "title": "Rubio flags danger of Ukraine war spreading to other countries",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/02/ukraine-war-risks-spreading-to-other-countries-warns-rubio/",
+          "time": "2026-12-02T10:28:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Rubio heads to NATO amid growing frustration over US handling of Ukraine war",
+          "url": "https://www.france24.com/en/video/20261202-rubio-heads-to-nato-amid-growing-frustration-over-us-handling-of-ukraine-war",
+          "time": "2026-12-02T09:49:00Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "NATO: Russian provocations, Ukraine funding and US troop levels on agenda as ministers gather for summit",
+          "url": "https://www.dw.com/en/nato-russian-provocations-ukraine-funding-and-us-troop-levels-on-agenda-as-ministers-gather-for-summit/live-80113178?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T11:35:00Z"
+        },
+        {
+          "outlet": "RTÉ News",
+          "title": "Risk of Ukraine war spilling over has 'grown' - Rubio",
+          "url": "https://www.rte.ie/news/2026/1202/1601406-nato-alliance-meeting-brussels/",
+          "time": "2026-12-02T08:34:00Z"
+        }
+      ]
+    },
+    {
+      "id": "china-space-weapon-test-pentagon",
+      "scale": "international",
+      "topic": "Tech",
+      "region": "Asia-Pacific",
+      "city": "Washington",
+      "country": "United States",
+      "places": [
+        "China"
+      ],
+      "tz": "America/New_York",
+      "lat": 38.9,
+      "lon": -77.04,
+      "lead": "side",
+      "title": "Pentagon says China tested a weapon designed for use in space",
+      "summary": "The Pentagon said on Tuesday that China tested a space-based weapon system and that space is now widely seen as “a warfighting domain”, according to France 24. The Japan Times reports the test took place in low-Earth orbit in October and involved a kinetic weapon able to attack another satellite with a missile or physical projectile. The BBC notes the US has also tested weapons in space; France 24 says the US military admitted in September to having deployed its own.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "China tested a new space-based weapon, Pentagon says",
+          "url": "https://www.bbc.co.uk/news/articles/cqzjr0mk9g1do?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T11:10:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Pentagon accuses China of testing a space-based weapon",
+          "url": "https://www.france24.com/en/americas/20261202-pentagon-accuses-china-of-testing-a-space-based-weapon",
+          "time": "2026-12-02T10:48:00Z"
+        },
+        {
+          "outlet": "The Japan Times",
+          "title": "China tested new space weapon in orbit in October",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/china-space-weapons/",
+          "time": "2026-12-02T08:07:00Z"
+        }
+      ]
+    },
+    {
+      "id": "kim-xi-agreements-after-state-visit",
       "scale": "international",
       "topic": "Politics",
       "region": "Asia-Pacific",
@@ -49,653 +168,119 @@
       "tz": "Asia/Shanghai",
       "lat": 39.9,
       "lon": 116.4,
-      "lead": "main",
-      "title": "Kim Jong Un makes a state visit to China and holds talks with Xi Jinping",
-      "summary": "North Korea’s leader arrived in Beijing by armoured train and met Chinese President Xi Jinping on Tuesday, DW and the Japan Times report. Euronews calls it the first state visit to China by a North Korean leader in 44 years. The BBC says it is the pair’s second meeting this year, after Xi travelled to Pyongyang in June. France 24 says Beijing is emerging as a possible go-between for Pyongyang and Washington, and Al Jazeera quotes analysts who see a chance for North Korea to renew diplomacy with the US through China.",
-      "background": "China is North Korea’s biggest trading partner, according to the Japan Times and Euronews, and Pyongyang has been seeking to deepen those ties. Kim met US President Donald Trump in person during Trump’s first term, but those talks stalled, so any new contact with Washington is closely watched.",
+      "title": "Xi says he and Kim reached “important” agreements during the state visit",
+      "summary": "Chinese President Xi Jinping said he and North Korea's Kim Jong Un agreed “important” deals on deepening ties, Chinese state media reported, according to Dawn. Reuters, via the Straits Times, says the warm welcome hides tensions over Russia and Donald Trump. The BBC reports that Trump is known to want a meeting with Kim, who has so far rebuffed him, and the Japan Times quotes experts saying the visit raises the price of any such meeting.",
       "sources": [
         {
-          "outlet": "Euronews",
-          "title": "North Korea's leader Kim Jong-un arrives in Beijing for historic state visit",
-          "url": "https://www.euronews.com/2026/12/01/north-koreas-leader-kim-jong-un-arrives-in-beijing-for-historic-state-visit",
-          "time": "2026-12-01T11:31:00Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "North Korea's Kim Jong Un meets Xi Jinping on state visit to Beijing",
-          "url": "https://www.bbc.co.uk/news/articles/c6zjrp3lk84zo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T10:46:00Z"
-        },
-        {
-          "outlet": "France 24",
-          "title": "'Status and an economic lifeline': North Korea's Kim meets Xi on China state visit",
-          "url": "https://www.france24.com/en/video/20261201-status-and-an-economic-lifeline-north-korea-s-kim-meets-xi-on-china-state-visit",
-          "time": "2026-12-01T10:54:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Why is North Korea’s Kim Jong Un visiting China now?",
-          "url": "https://www.aljazeera.com/news/2026/12/1/why-is-north-koreas-kim-jong-un-visiting-china-now?traffic_source=rss",
-          "time": "2026-12-01T11:17:00Z"
-        }
-      ]
-    },
-    {
-      "id": "un-report-israel-lebanon-war-crimes",
-      "scale": "international",
-      "topic": "Conflict",
-      "region": "Middle East",
-      "city": "Southern Lebanon",
-      "country": "Lebanon",
-      "places": [
-        "Israel"
-      ],
-      "tz": "Asia/Beirut",
-      "lat": 33.27,
-      "lon": 35.2,
-      "lead": "side",
-      "title": "UN says it has grounds to believe Israel committed war crimes in Lebanon",
-      "summary": "The UN human rights office says it has “reasonable grounds to believe” Israel committed war crimes in Lebanon since March, DW reports. Al Jazeera says the report details intentional killings, enforced disappearances and the razing of whole villages. The National says the destruction of the south, which kept hundreds of thousands of displaced people from returning home, may amount to crimes against humanity. Israel’s Foreign Ministry called the report false and “biased”.",
-      "background": "Al Jazeera dates the violations the UN describes to the period since March 2026. RTÉ says the investigation cites the mass forced transfer of people in the south and lethal drone strikes on civilians.",
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "Israel might have committed war crimes in Lebanon — UN",
-          "url": "https://www.dw.com/en/israel-might-have-committed-war-crimes-in-lebanon-un/a-80104722?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T11:58:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "UN investigation says Israel committed war crimes in Lebanon",
-          "url": "https://www.aljazeera.com/news/2026/12/1/un-says-israel-may-have-committed-war-crimes-in-lebanon-since-march-2026?traffic_source=rss",
-          "time": "2026-12-01T09:17:00Z"
-        },
-        {
-          "outlet": "The National",
-          "title": "Israel's destruction of southern Lebanon may amount to crimes against humanity, UN finds",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/01/israels-destruction-of-southern-lebanon-may-amount-to-crimes-against-humanity-un-finds/",
-          "time": "2026-12-01T10:17:00Z"
-        },
-        {
-          "outlet": "RTÉ News",
-          "title": "UN says Israel likely behind 'war crimes' in Lebanon",
-          "url": "https://www.rte.ie/news/middle-east/2026/1201/1601260-israel-lebanon-un/",
-          "time": "2026-12-01T09:22:00Z"
-        }
-      ]
-    },
-    {
-      "id": "estonia-closes-russia-border",
-      "scale": "international",
-      "topic": "Politics",
-      "region": "Europe",
-      "city": "Tallinn",
-      "country": "Estonia",
-      "places": [
-        "Russia"
-      ],
-      "tz": "Europe/Tallinn",
-      "lat": 59.44,
-      "lon": 24.75,
-      "lead": "side",
-      "title": "Estonia shuts its border with Russia for at least six months over an alleged sabotage plot",
-      "summary": "Estonia closed its road and pedestrian crossings with Russia on Monday, saying Moscow orchestrated a sabotage attempt, DW and France 24 report. Estonia says the border could reopen if Russia ends its “aggressive acts” against European countries. France 24 says families living on both sides are saying goodbye, and the BBC reports it leaves them facing a dilemma. At a press conference in Brussels, NATO chief Mark Rutte warned Russia against a “campaign of hostile action”, saying the alliance is “more powerful than you”.",
-      "background": "Estonia is a member of NATO and the EU and shares a border with Russia. France 24 describes the crossings as among the few remaining between Russia and the EU.",
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "Estonia shuts border with Russia over alleged Russian sabotage plot",
-          "url": "https://www.dw.com/en/estonia-shuts-border-with-russia-over-alleged-russian-sabotage-plot/a-80102441?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-11-30T20:54:00Z"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Families say farewell as Estonia shuts its border with Russia",
-          "url": "https://www.france24.com/en/europe/20261201-families-say-farewell-estonia-shuts-border-russia",
-          "time": "2026-12-01T10:20:00Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Estonia's border shutdown with Russia poses dilemma for families",
-          "url": "https://www.bbc.co.uk/news/articles/ck0531v1551yo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-11-30T22:03:00Z"
-        },
-        {
-          "outlet": "France 24",
-          "title": "REPLAY: 'We are more powerful than you' NATO's Rutte tells Russia at press conference",
-          "url": "https://www.france24.com/en/video/20261201-replay-we-are-more-powerful-than-you-nato-s-rutte-tells-russia-at-press-conference",
-          "time": "2026-12-01T12:07:00Z"
-        }
-      ]
-    },
-    {
-      "id": "india-delimitation-vote-lok-sabha",
-      "scale": "national",
-      "thread": "india-delimitation",
-      "topic": "Politics",
-      "region": "Asia-Pacific",
-      "city": "New Delhi",
-      "country": "India",
-      "tz": "Asia/Kolkata",
-      "lat": 28.61,
-      "lon": 77.21,
-      "title": "India’s Parliament debates the delimitation bills as the opposition alleges pressure on MPs",
-      "summary": "India’s Lok Sabha debated bills to enlarge Parliament and redraw constituencies through [[delimitation|delimitation]], with voting scheduled for 4 p.m. on Tuesday, The Hindu reports. Home Minister Amit Shah said the government will not influence the redrawing of boundaries, according to the Straits Times. The Congress party alleges an injured MP, Prashant Padole, was being kept from flying to Delhi, Scroll reports; the Supreme Court directed Maharashtra not to obstruct his travel. Tamil Nadu’s DMK is backing the bill, but its leader M K Stalin says it is not in an alliance with the BJP, according to the Times of India.",
-      "background": "The BBC says the government tabled a revised bill to increase the number of seats in Parliament and redraw India’s electoral map. According to The Hindu, opposition objections centre on the use of old census data, which they say could affect representation of Scheduled Castes and Tribes, and on the risk of gerrymandering. YSRCP chief Jagan Mohan Reddy has welcomed a uniform 50% increase in seats, which he says matters for southern states.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Special Parliament session on delimitation LIVE: MPs being threatened, Congress MP not being allowed to travel to Delhi, Rahul Gandhi says",
-          "url": "https://www.thehindu.com/news/national/delimitation-bill-constitution-amendment-bill-special-parliament-session-live-updates-december-1-2026/article71763584.ece",
-          "time": "2026-12-01T11:52:00Z"
+          "outlet": "Dawn",
+          "title": "China, North Korea agree to tighten ties on 'historic' Kim visit: Xi",
+          "url": "https://www.dawn.com/news/2048529/china-north-korea-agree-to-tighten-ties-on-historic-kim-visit-xi",
+          "time": "2026-12-02T07:56:00Z"
         },
         {
           "outlet": "The Straits Times",
-          "title": "Indian home minister says government will not influence redrawing of constituencies",
-          "url": "https://www.straitstimes.com/asia/indian-home-minister-says-government-will-not-influence-redrawing-of-constituencies",
-          "time": "2026-12-01T10:42:00Z"
+          "title": "Beijing's warm welcome for Kim Jong Un belies tensions over Russia and Trump",
+          "url": "https://www.straitstimes.com/asia/beijings-warm-welcome-for-kim-jong-un-belies-tensions-over-russia-and-trump",
+          "time": "2026-12-02T09:02:00Z"
         },
         {
-          "outlet": "Scroll",
-          "title": "Delimitation bill: SC directs Maharashtra not to obstruct injured Congress MP’s travel to Delhi",
-          "url": "https://scroll.in/latest/1097454/delimitation-bill-sc-directs-maharashtra-not-to-obstruct-injured-congress-mps-travel-to-delhi?utm_source=rss&utm_medium=public",
-          "time": "2026-12-01T11:11:00Z"
+          "outlet": "BBC News",
+          "title": "North Korea and China pledged closer ties in Kim's first state visit",
+          "url": "https://www.bbc.co.uk/news/articles/c6j9myvpx1xvo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T05:04:00Z"
         },
         {
-          "outlet": "The Times of India",
-          "title": "‘DMK is not in alliance with BJP & INDIA bloc’, Stalin says after Delimitation Bill support",
-          "url": "https://timesofindia.indiatimes.com/city/chennai/dmk-is-not-in-alliance-with-bjp-india-bloc-says-stalin/articleshow/136306549.cms",
-          "time": "2026-12-01T01:37:00Z"
+          "outlet": "The Japan Times",
+          "title": "Kim’s state visit to China ups price for Trump to have coveted meeting",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/asia-pacific/politics/north-korea-china-kim-xi-trump/",
+          "time": "2026-12-02T06:00:00Z"
         }
       ]
     },
     {
-      "id": "ukraine-kyiv-daytime-strikes",
+      "id": "kharkiv-bus-station-strike",
       "scale": "international",
-      "thread": "ukraine-talks",
       "topic": "Conflict",
       "region": "Europe",
-      "city": "Kyiv",
+      "city": "Kharkiv",
       "country": "Ukraine",
       "places": [
         "Russia"
       ],
       "tz": "Europe/Kyiv",
-      "lat": 50.45,
-      "lon": 30.52,
-      "title": "Russian daytime strikes kill people in Kyiv as Zelensky warns of more to come",
-      "summary": "Russian strikes hit Kyiv in the daytime on Tuesday, killing at least four people, Al Jazeera reports, and closing roads and bridges. The Kyiv Independent says at least five died; earlier tallies from the mayor were two dead and 11 injured, according to RTÉ. Across Ukraine, six people died and 49 were hurt over the past day, the Air Force says. President Volodymyr Zelensky says Ukraine has intelligence that new large-scale strikes could come within days. He also says security guarantees are “taking on more concrete form” after talks with a top NATO official.",
-      "background": "Russia launched its full-scale invasion of Ukraine on 24 February 2022, according to Ukraine’s General Staff figures cited by the Kyiv Independent. Talks on ending the war and on security guarantees for Ukraine have continued alongside the strikes.",
+      "lat": 49.99,
+      "lon": 36.23,
+      "thread": "ukraine-talks",
+      "title": "A Russian missile hits a bus station in Kharkiv and kills six people",
+      "summary": "Kharkiv's mayor says a Russian missile struck a bus station in the Osnovyanskyi district, killing six and injuring 13, the Kyiv Independent reports. Al Jazeera says Russia reported shooting down 852 Ukrainian drones overnight, and France 24 says a Ukrainian attack killed at least three people in Russia's Bryansk region. The BBC reports that a daytime Russian attack on Kyiv on Tuesday left at least five dead and more than 50 injured.",
       "sources": [
         {
+          "outlet": "The Kyiv Independent",
+          "title": "'Terror for the sake of terror' — Russian missile strike on Kharkiv bus station kills 6, injures 13",
+          "url": "https://kyivindependent.com/russian-missile-strike-on-kharkiv-bus-station-kills-6-injures-13/",
+          "time": "2026-12-02T09:50:00Z"
+        },
+        {
           "outlet": "Al Jazeera",
-          "title": "Russian daytime attacks kill four people in Ukraine’s capital, Kyiv",
-          "url": "https://www.aljazeera.com/news/2026/12/1/russian-daytime-attacks-kill-four-people-in-ukraines-capital-kyiv?traffic_source=rss",
-          "time": "2026-12-01T11:15:00Z"
+          "title": "At least six killed in Russian strike on Ukraine’s Kharkiv",
+          "url": "https://www.aljazeera.com/news/2026/12/2/russia-says-more-than-850-drones-shot-down-in-massive-ukrainian-attack?traffic_source=rss",
+          "time": "2026-12-02T09:08:00Z"
         },
         {
-          "outlet": "The Kyiv Independent",
-          "title": "At least 5 dead, Kyiv's bridges closed, amid rare daytime mass Russian missile, drone strike on Ukraine",
-          "url": "https://kyivindependent.com/fires-reported-at-warehouse-near-critical-infrastructure-in-kyiv-amid-russian-drone-attack/",
-          "time": "2026-12-01T05:12:00Z"
+          "outlet": "France 24",
+          "title": "Massive Ukraine drone attack kills three in Russia as Moscow launches deadly strike on Kharkiv",
+          "url": "https://www.france24.com/en/europe/20261202-massive-ukraine-drone-attack-kills-at-least-three-people-in-russia-authorities-say",
+          "time": "2026-12-02T08:19:00Z"
         },
         {
-          "outlet": "RTÉ News",
-          "title": "At least two killed in Russian strikes on Kyiv - mayor",
-          "url": "https://www.rte.ie/news/ukraine/2026/1201/1601266-ukraine-russia/",
-          "time": "2026-12-01T09:32:00Z"
-        },
-        {
-          "outlet": "The Kyiv Independent",
-          "title": "Security guarantees 'taking on more concrete form,' Zelensky says following talks with top NATO official",
-          "url": "https://kyivindependent.com/security-guarantees-taking-on-a-more-concrete-form-zelensky-says-following-talks-with-top-nato-official/",
-          "time": "2026-12-01T02:01:00Z"
+          "outlet": "BBC News",
+          "title": "BBC at scene in Kyiv neighbourhood after deadly daytime Russian attack",
+          "url": "https://www.bbc.co.uk/news/videos/ck8dvy601v6zo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T01:54:00Z"
         }
       ]
     },
     {
-      "id": "west-bank-settlers-torch-churches",
+      "id": "uae-leaves-sudan-quad",
       "scale": "international",
-      "topic": "Conflict",
+      "topic": "Politics",
       "region": "Middle East",
-      "city": "Taybeh",
-      "country": "West Bank",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
       "places": [
-        "Israel",
-        "Palestine"
+        "Sudan"
       ],
-      "tz": "Asia/Hebron",
-      "lat": 31.95,
-      "lon": 35.3,
-      "title": "Israeli settlers set fire to churches in two West Bank villages, drawing condemnation",
-      "summary": "Settlers set fire to churches and a priest’s vehicle overnight in the villages of Taybeh and Aboud near Ramallah, the army and church authorities say, according to France 24. The BBC says two churches were damaged, one heavily, and the attackers left graffiti reading “holy war”. DW reports that officials condemned the attackers as “terrorists” and promised swift justice, and Al Jazeera says the US ambassador to Israel condemned the attacks.",
-      "background": "The BBC and DW say settler violence in the occupied [[west-bank|West Bank]] has surged in recent years. A BBC report this morning describes retired Israeli generals trying to protect Palestinians harvesting olives from settler attacks.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Israeli extremists set fire to churches in West Bank, drawing outrage",
-          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T11:36:00Z"
-        },
-        {
-          "outlet": "France 24",
-          "title": "Israeli settlers vandalise, set fire to churches in occupied West Bank",
-          "url": "https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank",
-          "time": "2026-12-01T10:07:00Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Israeli settlers who set fire to West Bank churches condemned as 'terrorists'",
-          "url": "https://www.dw.com/en/israeli-settlers-who-set-fire-to-west-bank-churches-condemned-as-terrorists/a-80103722?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T09:54:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Israeli settlers target churches in attacks on Palestinian villages",
-          "url": "https://www.aljazeera.com/news/2026/12/1/israeli-settlers-target-churches-in-attacks-on-palestinian-villages?traffic_source=rss",
-          "time": "2026-12-01T09:43:00Z"
-        }
-      ]
-    },
-    {
-      "id": "nvidia-huang-congress-china-spy-questions",
-      "scale": "international",
-      "topic": "Tech",
-      "region": "Americas",
-      "city": "Washington, D.C.",
-      "country": "United States",
-      "places": [
-        "China"
-      ],
-      "tz": "America/New_York",
-      "lat": 38.9,
-      "lon": -77.04,
-      "title": "Nvidia’s Jensen Huang faces Congress over national security questions",
-      "summary": "Nvidia chief executive Jensen Huang is due on Capitol Hill on Tuesday, where lawmakers are probing the possible national security risks around his alleged affair with a suspected Chinese spy, France 24 reports. The BBC says the questioning will be behind closed doors and could be politically awkward for President Trump. Al Jazeera says Huang is likely to be pressed on whether China could get access to his company’s technology.",
-      "background": "The BBC describes Nvidia as a chipmaker that has grown in just a few years into one of the world’s most important technology companies, worth trillions. France 24 calls Huang the company’s “reinstated” chief executive.",
-      "sources": [
-        {
-          "outlet": "France 24",
-          "title": "Nvidia's Jensen Huang to appear for questioning on Capitol Hill",
-          "url": "https://www.france24.com/en/video/20261201-nvidia-s-jensen-huang-to-appear-for-questioning-on-capitol-hill",
-          "time": "2026-12-01T10:56:00Z"
-        },
-        {
-          "outlet": "BBC News",
-          "title": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
-          "url": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T07:59:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Nvidia’s Jensen Huang to appear before US Congress: What to expect",
-          "url": "https://www.aljazeera.com/news/2026/12/1/nvidias-jensen-huang-to-appear-before-us-congress-what-to-expect?traffic_source=rss",
-          "time": "2026-12-01T09:31:00Z"
-        }
-      ]
-    },
-    {
-      "id": "anthropic-encryption-weakness-claims",
-      "scale": "international",
-      "topic": "Tech",
-      "region": "Global",
-      "city": "Worldwide",
-      "country": "Worldwide",
-      "tz": "UTC",
-      "lat": null,
-      "lon": null,
-      "title": "AI firm Anthropic says its models found possible weaknesses in encryption; experts see no immediate risk",
-      "summary": "Anthropic says it has found potential flaws in encryption technology, according to the BBC. The company says the results have no consequences for today’s security systems but raise questions about the future of online security. DW says experts agree there is no immediate threat to existing systems. Nation says social media buzzed with claims that the lab had cracked [[rsa|RSA]]-2048, a scare it says has since ebbed while new security worries emerge.",
-      "background": "Encryption such as RSA protects things like online banking and private messages, so any sign that it could one day be broken draws close attention from security experts.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Anthropic says it has found potential flaws in encryption technology",
-          "url": "https://www.bbc.co.uk/news/articles/c6y80vl349zko?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T08:40:00Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "Anthropic's models uncover potential cybersecurity weakness",
-          "url": "https://www.dw.com/en/anthropic-s-models-uncover-potential-cybersecurity-weakness/a-80102685?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T04:15:00Z"
-        },
-        {
-          "outlet": "Nation",
-          "title": "AI encryption scare ebbs, but new security fears emerge",
-          "url": "https://nation.africa/kenya/news/world/ai-encryption-scare-ebbs-but-new-security-fears-emerge--5690274",
-          "time": "2026-12-01T05:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "los-angeles-storm-flood-warning",
-      "scale": "international",
-      "topic": "Weather",
-      "region": "Americas",
-      "city": "Los Angeles",
-      "country": "United States",
-      "state": "California",
-      "tz": "America/Los_Angeles",
-      "lat": 34.05,
-      "lon": -118.24,
-      "title": "Los Angeles braces for a powerful storm with the risk of flash floods and mudslides",
-      "summary": "Los Angeles is preparing for a powerful winter storm on Tuesday that could bring severe flash flooding, mudslides and power cuts, DW reports. Some residents have already evacuated or are getting ready to leave. The BBC says the storm comes just days after California was hit by a strong earthquake and record-high tidal waves.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Los Angeles braces for 'life-threatening' storms and flash floods",
-          "url": "https://www.bbc.co.uk/news/articles/cvze760e47ddo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T11:19:00Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "California braced for 'life-threatening' flooding as storm approaches",
-          "url": "https://www.dw.com/en/california-braced-for-life-threatening-flooding-as-storm-approaches/a-80102667?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T04:36:00Z"
-        }
-      ]
-    },
-    {
-      "id": "drc-kabila-rebels-flee-burundi",
-      "scale": "international",
-      "topic": "Conflict",
-      "region": "Africa",
-      "city": "DR Congo–Burundi border",
-      "country": "DR Congo",
-      "places": [
-        "Burundi"
-      ],
-      "tz": null,
-      "lat": null,
-      "lon": null,
-      "title": "Thousands flee to Burundi as Kabila-led rebels advance in eastern DR Congo",
-      "summary": "Thousands of people have fled to neighbouring Burundi as rebels led by former Congolese president Joseph Kabila advance, the BBC reports. The BBC calls it the most significant advance since Kabila was named leader of the new rebel alliance.",
-      "background": "Joseph Kabila led DR Congo from 2001 to 2019. The country’s east has seen repeated rebel fighting for years.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Thousands flee to Burundi as Kabila-led rebels advance in DR Congo",
-          "url": "https://www.bbc.co.uk/news/articles/cwm2j720yjeko?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T11:29:00Z"
-        }
-      ]
-    },
-    {
-      "id": "ebola-candidate-vaccine-trial-ituri",
-      "scale": "international",
-      "thread": "ebola-2026",
-      "topic": "Health",
-      "region": "Africa",
-      "city": "Ituri province",
-      "country": "DR Congo",
-      "tz": "Africa/Lubumbashi",
-      "lat": 1.5,
-      "lon": 30.0,
-      "title": "Volunteers in Ituri receive a trial vaccine against the Bundibugyo strain of Ebola",
-      "summary": "Volunteers in DR Congo’s Ituri province lined up on Monday to receive a candidate vaccine against the [[ebola-bundibugyo|Bundibugyo strain]] of Ebola, Africanews reports. Health authorities hope the trial vaccine will prove a breakthrough in the country’s fast-growing epidemic.",
-      "background": "The Bundibugyo strain has no approved vaccine, which is why a candidate vaccine is being tested in the middle of the outbreak. Government data reported yesterday showed Ebola deaths in the east passing 6,000.",
-      "sources": [
-        {
-          "outlet": "Africanews",
-          "title": "Volunteers in DRC receive candidate vaccine against Bundibugyo strain of Ebola",
-          "url": "https://www.africanews.com/2026/12/01/volunteers-in-drc-receive-candidate-vaccine-against-bundibugyo-strain-of-ebola/",
-          "time": "2026-12-01T09:28:00Z"
-        }
-      ]
-    },
-    {
-      "id": "ghana-limits-bank-withdrawals-cyberattack",
-      "scale": "international",
-      "topic": "Business",
-      "region": "Africa",
-      "city": "Accra",
-      "country": "Ghana",
-      "tz": "Africa/Accra",
-      "lat": 5.6,
-      "lon": -0.19,
-      "title": "Ghana limits bank withdrawals after a cyber-attack on its financial system",
-      "summary": "Ghana has put limits on bank withdrawals after a cyber-attack targeting its financial system, the BBC reports. The move follows days of disruption to digital payments through banks and payment platforms.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Ghana limits bank withdrawals over cyber-attack targeting financial system",
-          "url": "https://www.bbc.co.uk/news/articles/ckj05e7gzq6go?at_medium=RSS&at_campaign=rss",
-          "time": "2026-11-30T12:45:00Z"
-        }
-      ]
-    },
-    {
-      "id": "dangote-refinery-ipo-trading-debut",
-      "scale": "international",
-      "topic": "Business",
-      "region": "Africa",
-      "city": "Lagos",
-      "country": "Nigeria",
-      "tz": "Africa/Lagos",
-      "lat": 6.52,
-      "lon": 3.38,
-      "title": "Dangote refinery shares start trading after Africa’s biggest share offering",
-      "summary": "Shares in the Dangote refinery began trading on the Nigerian Exchange on Tuesday, Africanews reports. The company said on Monday that its [[ipo|IPO]] raised $2 billion, the biggest on the continent. Premium Times says the exchange suspended its first-day price movement limit for new listings, and that Aliko Dangote promised an interim dividend of N16 a share and said he sees no reason the company should pay less than N5 trillion in dividends.",
-      "sources": [
-        {
-          "outlet": "Africanews",
-          "title": "Shares in Dangote refinery begin trading on Nigerian Exchange",
-          "url": "https://www.africanews.com/2026/12/01/shares-in-dangote-refinery-begin-trading-on-nigerian-exchange/",
-          "time": "2026-12-01T10:28:00Z"
-        },
-        {
-          "outlet": "Africanews",
-          "title": "Nigeria's Dangote says $2 billion raised in Africa's biggest IPO",
-          "url": "https://www.africanews.com/2026/11/30/nigerias-dangote-says-2-billion-raised-in-africas-biggest-ipo/",
-          "time": "2026-12-01T09:21:00Z"
-        },
-        {
-          "outlet": "Premium Times",
-          "title": "NGX suspends first-day IPO price movement limit as Dangote Refinery lists shares",
-          "url": "https://www.premiumtimesng.com/business/business-news/929219-ngx-suspends-first-day-ipo-price-movement-limit-as-dangote-refinery-lists-shares.html",
-          "time": "2026-12-01T09:26:00Z"
-        },
-        {
-          "outlet": "Premium Times",
-          "title": "Dangote vows to pay refinery shareholders double of dividends paid by all Nigerian banks",
-          "url": "https://www.premiumtimesng.com/business/business-news/929249-dangote-vows-to-pay-refinery-shareholders-double-of-dividends-paid-by-all-nigerian-banks.html",
-          "time": "2026-12-01T11:35:00Z"
-        }
-      ]
-    },
-    {
-      "id": "un-hunger-hotspots-el-nino-southern-africa",
-      "scale": "international",
-      "topic": "Climate",
-      "region": "Global",
-      "city": "Worldwide",
-      "country": "Worldwide",
-      "places": [
-        "South Africa",
-        "Zimbabwe",
-        "Malawi",
-        "Mozambique",
-        "Tonga",
-        "Australia"
-      ],
-      "tz": "UTC",
-      "lat": null,
-      "lon": null,
-      "title": "UN food agencies add parts of southern Africa to hunger hotspots as El Niño fears grow",
-      "summary": "United Nations food agencies have added parts of South Africa, Zimbabwe, Malawi and Mozambique to their list of hunger hotspots, Africanews reports, as concern grows over the effects of [[el-nino|El Niño]]. RNZ reports Tonga has restricted kava gatherings and car-washing as an El Niño drought worsens, and ABC says scientists on the Great Barrier Reef are gathering data ahead of an expected El Niño-driven decline.",
-      "sources": [
-        {
-          "outlet": "Africanews",
-          "title": "UN food agencies warn of new hunger hotspots as El Niño fears mount",
-          "url": "https://www.africanews.com/2026/11/30/un-food-agencies-warn-of-new-hunger-hotspots-as-el-nino-fears-mount/",
-          "time": "2026-12-01T09:16:00Z"
-        },
-        {
-          "outlet": "RNZ",
-          "title": "Tonga restricts kava gatherings, car-washing as El Niño drought worsens",
-          "url": "https://www.rnz.co.nz/news/pacific/2903957/tonga-restricts-kava-gatherings-car-washing-as-el-nino-drought-worsens",
-          "time": "2026-11-30T02:59:00Z"
-        },
-        {
-          "outlet": "ABC News",
-          "title": "Researchers capture Great Barrier Reef coral spawn data ahead of Super El Niño",
-          "url": "https://www.abc.net.au/news/2026-12-01/scientists-monitor-great-barrier-reef-coral-spawn/107448024",
-          "time": "2026-12-01T06:31:00Z"
-        }
-      ]
-    },
-    {
-      "id": "world-aids-day-hiv-infections-rise",
-      "scale": "international",
-      "topic": "Health",
-      "region": "Global",
-      "city": "Worldwide",
-      "country": "Worldwide",
-      "tz": "UTC",
-      "lat": null,
-      "lon": null,
-      "title": "On World AIDS Day, HIV infections are rising in several countries as prevention funding falls",
-      "summary": "HIV infections are rising in several countries as money for prevention shrinks, Al Jazeera reports on World AIDS Day. Nearly 41 million people worldwide still live with HIV. In the Philippines, Rappler says health officials want more HIV testing through an expanded PhilHealth package, but admit stigma and limited testing make it hard to end AIDS as a public threat by 2030. Colombia One reports Colombia records 47 new HIV cases every day.",
-      "background": "World AIDS Day is marked each year on 1 December to raise awareness of HIV and to remember those who have died of AIDS-related illnesses.",
+      "tz": "Asia/Dubai",
+      "lat": 24.45,
+      "lon": 54.38,
+      "thread": "sudan-war",
+      "title": "The UAE pulls out of the four-nation group seeking an end to Sudan's war",
+      "summary": "The United Arab Emirates said it is leaving the Quad, the mediation group that also includes the US, Saudi Arabia and Egypt, with immediate effect, according to Al Jazeera and The National. DW reports Abu Dhabi said its call for an “immediate” unconditional ceasefire did not have consensus within the group. The UAE says it will no longer take part in talks on Sudan.",
+      "background": "The [[sudan-quad|Quad]] was set up to push for a ceasefire and a political settlement in Sudan's civil war, as The National describes it.",
       "sources": [
         {
           "outlet": "Al Jazeera",
-          "title": "HIV infections rise in several countries as prevention funding falls",
-          "url": "https://www.aljazeera.com/news/2026/12/1/hiv-infections-rise-in-several-countries-as-prevention-funding-falls?traffic_source=rss",
-          "time": "2026-12-01T10:17:00Z"
-        },
-        {
-          "outlet": "Rappler",
-          "title": "DOH eyes more HIV testing through expanded PhilHealth package",
-          "url": "https://www.rappler.com/philippines/doh-eyes-more-hiv-testing-philhealth-package-other-reforms/",
-          "time": "2026-12-01T11:31:00Z"
-        },
-        {
-          "outlet": "Colombia One",
-          "title": "World AIDS Day: Colombia Records 47 New HIV Cases Every Day",
-          "url": "https://colombiaone.com/2026/12/01/world-aids-day-colombia-records-47-new-hiv-cases-every-day/",
-          "time": "2026-12-01T11:43:00Z"
-        }
-      ]
-    },
-    {
-      "id": "france-minimum-wage-protests-150-towns",
-      "scale": "national",
-      "thread": "france-unrest",
-      "topic": "Politics",
-      "region": "Europe",
-      "city": "Paris",
-      "country": "France",
-      "tz": "Europe/Paris",
-      "lat": 48.86,
-      "lon": 2.35,
-      "title": "French unions plan protests in about 150 towns as a small minimum wage rise takes effect",
-      "summary": "French unions are planning demonstrations in around 150 towns and cities, saying a 1.6% rise in the national minimum wage that came into force on Tuesday is not enough, Euronews reports. Separately, DW reports President Emmanuel Macron has warned US President Donald Trump not to get involved in campaigning for France’s April presidential election; Trump has previously praised far-right candidate Marine Le Pen.",
-      "sources": [
-        {
-          "outlet": "Euronews",
-          "title": "France braces for major protests, as unions brand minimum wage increase insufficient",
-          "url": "https://www.euronews.com/2026/12/01/france-braces-for-major-protests-as-unions-brand-minimum-wage-increase-insufficient",
-          "time": "2026-12-01T11:37:00Z"
+          "title": "UAE withdraws from Quad group set up to end war in Sudan",
+          "url": "https://www.aljazeera.com/news/2026/12/2/uae-withdraws-from-quad-group-set-up-to-end-war-in-sudan?traffic_source=rss",
+          "time": "2026-12-02T08:59:00Z"
         },
         {
           "outlet": "DW",
-          "title": "France's Macron warns US President Trump not to interfere in election",
-          "url": "https://www.dw.com/en/france-s-macron-warns-us-president-trump-not-to-interfere-in-election/a-80102781?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T08:06:00Z"
-        }
-      ]
-    },
-    {
-      "id": "eu-agrees-stronger-carbon-border-levy",
-      "scale": "international",
-      "topic": "Climate",
-      "region": "Europe",
-      "city": "Brussels",
-      "country": "Belgium",
-      "tz": "Europe/Brussels",
-      "lat": 50.85,
-      "lon": 4.35,
-      "title": "EU countries and Parliament agree to expand the carbon border levy",
-      "summary": "EU governments reached a provisional deal with the European Parliament on Tuesday to strengthen the [[cbam|carbon border adjustment mechanism]], Reuters reports via Daily Maverick. The mechanism puts an emissions fee on imports of goods such as steel, cement and aluminium. Separately, Euronews says EU quotas on hybrid cars have come into force following the October trade deal with China.",
-      "sources": [
-        {
-          "outlet": "Daily Maverick",
-          "title": "EU agrees to expand and strengthen carbon emissions border levy",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-01-eu-agrees-to-expand-and-strengthen-carbon-emissions-border-levy/",
-          "time": "2026-12-01T10:40:00Z"
+          "title": "UAE pulls out of Sudan 'Quad' mediation group",
+          "url": "https://www.dw.com/en/uae-pulls-out-of-sudan-quad-mediation-group/a-80115079?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T10:39:00Z"
         },
         {
-          "outlet": "Euronews",
-          "title": "EU quotas on hybrid cars come into force following China trade deal",
-          "url": "https://www.euronews.com/2026/12/01/eu-quotas-on-hybrid-cars-come-into-force-following-china-trade-deal",
-          "time": "2026-12-01T10:41:00Z"
+          "outlet": "The National",
+          "title": "UAE withdraws from Sudan Quad mediation group, blaming inability to find consensus",
+          "url": "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/",
+          "time": "2026-12-02T08:15:00Z"
         }
       ]
     },
     {
-      "id": "ford-to-end-cologne-vehicle-production",
-      "scale": "international",
-      "topic": "Business",
-      "region": "Europe",
-      "city": "Cologne",
-      "country": "Germany",
-      "tz": "Europe/Berlin",
-      "lat": 50.94,
-      "lon": 6.96,
-      "title": "Ford to end vehicle production in Cologne, affecting about 2,300 jobs",
-      "summary": "Ford plans to end vehicle production at its Cologne plant, which would affect about 2,300 jobs, DW reports. DW calls it the latest setback for Germany’s struggling car industry.",
-      "sources": [
-        {
-          "outlet": "DW",
-          "title": "Germany: Ford to end Cologne vehicle production",
-          "url": "https://www.dw.com/en/germany-ford-to-end-cologne-vehicle-production/a-80104444?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T11:46:00Z"
-        }
-      ]
-    },
-    {
-      "id": "fort-hood-shooter-execution-paused",
+      "id": "israel-opposition-near-government",
       "scale": "national",
-      "topic": "Politics",
-      "region": "Americas",
-      "city": "Fort Hood, Texas",
-      "country": "United States",
-      "state": "Texas",
-      "places": [
-        "Kansas"
-      ],
-      "tz": "America/Chicago",
-      "lat": 31.13,
-      "lon": -97.78,
-      "title": "US judge pauses the planned firing squad execution of the Fort Hood shooter",
-      "summary": "A federal judge in Kansas on Monday temporarily halted this week’s planned execution by firing squad of Nidal Hasan, the former US Army major convicted of killing 13 people at Fort Hood in 2009, according to Reuters via Daily Maverick. DW says the delay lets him appeal his death sentence. The BBC says he had been due to be executed on Thursday.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "US judge pauses planned firing squad execution of Fort Hood attacker",
-          "url": "https://www.bbc.co.uk/news/articles/cw30gv1myq3vo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T09:58:00Z"
-        },
-        {
-          "outlet": "DW",
-          "title": "US judge pauses execution of Fort Hood shooter",
-          "url": "https://www.dw.com/en/us-judge-pauses-execution-of-fort-hood-shooter/a-80102571?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-01T01:14:00Z"
-        },
-        {
-          "outlet": "Daily Maverick",
-          "title": "US judge delays execution of Fort Hood shooter Nidal Hasan",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-01-us-judge-delays-execution-of-fort-hood-shooter-nidal-hasan/",
-          "time": "2026-12-01T04:41:00Z"
-        }
-      ]
-    },
-    {
-      "id": "israel-eisenkot-trump-call-coalition",
-      "scale": "national",
-      "thread": "israel-election",
       "topic": "Politics",
       "region": "Middle East",
       "city": "Jerusalem",
@@ -703,67 +288,454 @@
       "tz": "Asia/Jerusalem",
       "lat": 31.77,
       "lon": 35.21,
-      "title": "Israel’s Eisenkot speaks with Trump as he works to form a coalition",
-      "summary": "Gadi Eisenkot, the former military chief who hopes to form Israel’s next government within days, spoke by phone with US President Donald Trump on Tuesday, his office said, in what Daily Maverick calls their first known conversation. Dawn describes the call as friendly and says caretaker Prime Minister Benjamin Netanyahu has called supporters to a rally in what it calls a last stand.",
-      "background": "Israel held a general election on 27 October. Netanyahu and Eisenkot had tried to bridge “substantial differences” between them, the BBC reported at the weekend, with no further talks planned.",
+      "thread": "israel-election",
+      "title": "Israel's opposition leader looks close to forming a new government",
+      "summary": "Opposition leader Gadi Eisenkot appears to be on the verge of forming a government and unseating Benjamin Netanyahu, RTÉ reports. The Japan Times refers to Netanyahu as caretaker prime minister.",
+      "sources": [
+        {
+          "outlet": "RTÉ News",
+          "title": "Opposition leader on verge of forming new govt in Israel",
+          "url": "https://www.rte.ie/news/world/2026/1202/1601429-israel-election/",
+          "time": "2026-12-02T11:06:00Z"
+        },
+        {
+          "outlet": "The Japan Times",
+          "title": "Israeli settler attacks on West Bank churches spark outcry",
+          "url": "https://www.japantimes.co.jp/news/2026/12/02/world/israel-west-bank-churches/",
+          "time": "2026-12-02T05:49:00Z"
+        }
+      ]
+    },
+    {
+      "id": "pope-condemns-west-bank-church-attacks",
+      "scale": "international",
+      "topic": "Conflict",
+      "region": "Middle East",
+      "city": "Taybeh",
+      "country": "Palestinian territories",
+      "places": [
+        "Israel",
+        "West Bank"
+      ],
+      "tz": "Asia/Hebron",
+      "lat": 31.95,
+      "lon": 35.28,
+      "title": "Pope Leo condemns settler arson attacks on West Bank churches",
+      "summary": "Pope Leo XIV called the arson attacks by Israeli settlers on Palestinian churches “racist and anti-Christian” and said Palestinians should have the right to live in peace, according to France 24 and Al Jazeera. The BBC says two churches were damaged, one heavily, with graffiti reading “holy war”, and that a US envoy condemned the attacks. The Japan Times says Israel's caretaker prime minister called on police to find those responsible, and ABC reports Christians in the village of Taybeh are fearful.",
+      "background": "The [[west-bank|West Bank]] is territory Israel has occupied since 1967 and where Palestinians live alongside Israeli settlements.",
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Pope condemns 'racist' Israeli settler attacks on Christian churches in occupied West Bank",
+          "url": "https://www.france24.com/en/middle-east/20261202-live-saudi-arabia-strikes-cities-across-yemen-houthi-media-reports",
+          "time": "2026-12-02T06:52:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Israeli extremists set fire to West Bank churches as US envoy condemns 'disgusting acts'",
+          "url": "https://www.bbc.co.uk/news/articles/cmn907005893o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T13:46:00Z"
+        },
+        {
+          "outlet": "ABC News",
+          "title": "Christians fearful after church attack in West Bank",
+          "url": "https://www.abc.net.au/news/2026-12-02/christians-fearful-after-church-attack-in-west-bank-taybeh/107453644",
+          "time": "2026-12-02T09:13:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Pope Leo condemns ‘racist’ settler attacks on Palestinian churches",
+          "url": "https://www.aljazeera.com/news/2026/12/2/pope-leo-condemns-racist-settler-attacks-on-palestinian-churches?traffic_source=rss",
+          "time": "2026-12-02T11:56:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lebanon-hezbollah-explosives-referral",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Middle East",
+      "city": "Beirut",
+      "country": "Lebanon",
+      "places": [
+        "Israel"
+      ],
+      "tz": "Asia/Beirut",
+      "lat": 33.89,
+      "lon": 35.5,
+      "title": "Lebanon sends a Hezbollah explosives case to a special court as supporters block roads",
+      "summary": "Lebanon's cabinet on Tuesday referred the seizure of explosives belonging to Hezbollah to an exceptional judicial body, France 24 reports. The group condemned a “decision of discord” and its supporters blocked streets around Beirut. Al Jazeera says Hezbollah is under pressure from Israel and the Lebanese government, which have restricted its freedom of movement.",
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Lebanon govt hardens stance on Hezbollah despite street protests",
+          "url": "https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests",
+          "time": "2026-12-02T11:40:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Pressure on Hezbollah as Beirut refers explosives case to Judicial Council",
+          "url": "https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss",
+          "time": "2026-12-02T11:31:00Z"
+        }
+      ]
+    },
+    {
+      "id": "nvidia-huang-congress-hearing",
+      "scale": "national",
+      "topic": "Tech",
+      "region": "Americas",
+      "city": "Washington",
+      "country": "United States",
+      "places": [
+        "China"
+      ],
+      "tz": "America/New_York",
+      "lat": 38.9,
+      "lon": -77.04,
+      "title": "Nvidia's Jensen Huang is questioned for about 12 hours by US lawmakers",
+      "summary": "Nvidia chief Jensen Huang, recently reinstated as chief executive, spent about 12 hours in closed-door questioning over a relationship with a woman accused of working with Chinese intelligence, the BBC and France 24 report. He denied giving away secrets. Republicans accused him of “willful blindness” to national security, while a senior Democrat said he acknowledged some chips were diverted to China, according to France 24.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Republicans say Huang was evasive in testimony and had 'wilful blindness' in China spy scandal",
+          "url": "https://www.bbc.co.uk/news/articles/ckjrej1x8zdno?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T10:51:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "Nvidia's Jensen Huang wraps 12-hour congressional hearing, leaves lawmakers frustrated",
+          "url": "https://www.france24.com/en/video/20261202-nvidia-s-jensen-huang-wraps-12-hour-congressional-hearing-leaves-lawmakers-frustrated",
+          "time": "2026-12-02T11:44:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "US lawmaker says Nvidia chief acknowledged some chips 'diverted' to China",
+          "url": "https://www.france24.com/en/video/20261202-us-lawmaker-says-nvidia-chief-acknowledged-some-chips-diverted-to-china",
+          "time": "2026-12-02T09:48:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Nvidia’s Huang denies sharing secrets: Key takeaways from Congress hearing",
+          "url": "https://www.aljazeera.com/news/2026/12/2/nvidias-huang-denies-sharing-secrets-key-takeaways-from-congress-hearing?traffic_source=rss",
+          "time": "2026-12-02T10:36:00Z"
+        }
+      ]
+    },
+    {
+      "id": "southern-california-storm-floods",
+      "scale": "national",
+      "topic": "Weather",
+      "region": "Americas",
+      "city": "Los Angeles",
+      "country": "United States",
+      "state": "California",
+      "places": [
+        "Mexico",
+        "Tijuana"
+      ],
+      "tz": "America/Los_Angeles",
+      "lat": 34.05,
+      "lon": -118.24,
+      "title": "A powerful storm floods southern California and northern Mexico",
+      "summary": "An intense storm brought torrential rain, flash floods, evacuations, rescues and school closures to southern California on Tuesday, according to Reuters via Daily Maverick. DW says one person was missing and feared dead, and millions of residents were under flood warnings. Al Jazeera reports floods and landslides in Tijuana, Mexico, too, and the BBC says some areas could receive a month's worth of rain in 24 hours.",
       "sources": [
         {
           "outlet": "Daily Maverick",
-          "title": "Israel’s Eisenkot speaks with Trump as coalition talks gain steam",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-01-israels-eisenkot-speaks-with-trump-as-coalition-talks-gain-steam/",
-          "time": "2026-12-01T10:40:00Z"
+          "title": "Powerful storm hits Southern California, spawning widespread flash floods",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-powerful-storm-hits-southern-california-spawning-widespread-flash-floods/",
+          "time": "2026-12-02T11:35:00Z"
         },
         {
-          "outlet": "Dawn",
-          "title": "Israel's Eisenkot speaks to Trump as Netanyahu plans last stand",
-          "url": "https://www.dawn.com/news/2048337/israels-eisenkot-speaks-to-trump-as-netanyahu-plans-last-stand",
-          "time": "2026-12-01T11:02:00Z"
+          "outlet": "DW",
+          "title": "California storm: At least one person missing, feared dead",
+          "url": "https://www.dw.com/en/california-storm-at-least-one-person-missing-feared-dead/a-80112786?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T04:03:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Deadly floods across southern California and northern Mexico",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss",
+          "time": "2026-12-02T08:49:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Watch: Storm brings torrential rain and flash flooding to southern California",
+          "url": "https://www.bbc.co.uk/news/videos/cwdd15ye27gyo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T20:00:00Z"
         }
       ]
     },
     {
-      "id": "iran-irgc-tankers-mines-oman",
-      "scale": "international",
-      "thread": "iran-gulf",
-      "topic": "Conflict",
-      "region": "Middle East",
-      "city": "Off the coast of Oman",
-      "country": "Oman",
-      "places": [
-        "Iran",
-        "United States"
-      ],
-      "tz": "Asia/Muscat",
-      "lat": 24.5,
-      "lon": 58.5,
-      "title": "Iran’s IRGC says three oil tankers hit naval mines off Oman",
-      "summary": "The National’s live blog reports that Iran’s [[irgc|IRGC]] says three oil tankers struck naval mines off Oman. Africanews says Iran called seized Starlink equipment “legitimate spoils” of war, without confirming or denying US media reports that it used the internet service in drone operations against US bases. The National also reports that Turkey has suspended some flights to Iran, which Tehran says is due to “political pressure”.",
-      "background": "A US–Israeli war on Iran that began in February has spread across the region and disrupted shipping, according to this site’s earlier coverage.",
+      "id": "india-delimitation-rajya-sabha",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Asia-Pacific",
+      "city": "New Delhi",
+      "country": "India",
+      "tz": "Asia/Kolkata",
+      "lat": 28.61,
+      "lon": 77.21,
+      "thread": "india-delimitation",
+      "title": "India's upper house debates the bills to expand parliament and redraw seats",
+      "summary": "Rajya Sabha is debating the bills on [[delimitation|delimitation]] and women's reservation a day after the Lok Sabha passed them by 363 votes to 166, The Hindu and DW report. Law Minister Arjun Ram Meghwal urged members to pass them by consensus, while Congress chief Mallikarjun Kharge accused the government of manufacturing a majority. Congress's youth wing protested in Delhi, and The Hindu reports that its workers daubed “traitor” on the home of DMK MP Kanimozhi, who backed the bills. Scroll reports more resignations in the NCP (SP) over its support.",
       "sources": [
         {
-          "outlet": "The National",
-          "title": "Middle East latest: Iran's IRGC says three oil tankers hit naval mines off Oman",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/01/live-iran-war-oman-tankers/",
-          "time": "2026-12-01T11:38:00Z"
+          "outlet": "The Hindu",
+          "title": "Meghwal tables three bills on women’s reservation and delimitation in Rajya Sabha",
+          "url": "https://www.thehindu.com/news/national/meghwal-on-womens-reservation/article71768617.ece",
+          "time": "2026-12-02T11:39:00Z"
+        },
+        {
+          "outlet": "DW",
+          "title": "India news: Rajya Sabha debates parliament expansion after Lok Sabha nod",
+          "url": "https://www.dw.com/en/india-news-rajya-sabha-debates-parliament-expansion-after-lok-sabha-nod/live-80112968?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T06:48:00Z"
+        },
+        {
+          "outlet": "Scroll",
+          "title": "Updates: In RS, Kharge accuses Modi government of manufacturing majority to pass delimitation bill",
+          "url": "https://scroll.in/latest/1097464/updates-delimitation-bills-tabled-in-rajya-sabha-day-after-lok-sabha-votes-in-favour?utm_source=rss&utm_medium=public",
+          "time": "2026-12-02T10:39:00Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Indian Youth Congress protest against DMK’s Kanimozhi outside her Delhi residence",
+          "url": "https://www.thehindu.com/news/national/indian-youth-congress-protest-against-dmks-kanimozhi-outside-her-delhi-residence/article71768873.ece",
+          "time": "2026-12-02T11:54:00Z"
+        }
+      ]
+    },
+    {
+      "id": "spain-feijoo-seeks-stable-government",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Europe",
+      "city": "Madrid",
+      "country": "Spain",
+      "tz": "Europe/Madrid",
+      "lat": 40.42,
+      "lon": -3.7,
+      "thread": "spain-election",
+      "title": "Spain's election winner promises a “stable government” but needs Vox",
+      "summary": "Conservative People's Party leader Alberto Núñez Feijóo vowed on Tuesday to form a stable government after winning Sunday's election, but gave no details on how he would win the far-right backing he needs, The Local reports. The BBC says the party cannot command a majority without the anti-immigration party Vox. The Local also reports that attention is turning to who will succeed Pedro Sánchez as Socialist leader after he resigned that post.",
+      "sources": [
+        {
+          "outlet": "The Local Spain",
+          "title": "Spain's conservative leader vows 'stable government' after election win",
+          "url": "https://www.thelocal.es/20261201/spains-conservative-leader-vows-stable-government-after-election-win",
+          "time": "2026-12-01T14:16:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Spain's vote-winner vows to govern but not cling to power at all costs",
+          "url": "https://www.bbc.co.uk/news/articles/cm1ew48pzg1jo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T15:36:00Z"
+        },
+        {
+          "outlet": "The Local Spain",
+          "title": "Who will succeed Sánchez as Spain's Socialist leader?",
+          "url": "https://www.thelocal.es/20261202/who-will-succeed-sanchez-as-spains-socialist-leader",
+          "time": "2026-12-02T09:19:00Z"
+        }
+      ]
+    },
+    {
+      "id": "mauritania-migrant-boat-deaths",
+      "scale": "international",
+      "topic": "Community",
+      "region": "Africa",
+      "city": "Nouadhibou",
+      "country": "Mauritania",
+      "places": [
+        "Spain",
+        "Canary Islands"
+      ],
+      "tz": "Africa/Nouakchott",
+      "lat": 20.93,
+      "lon": -17.03,
+      "title": "Hundreds of migrants feared dead after a boat capsizes off Mauritania",
+      "summary": "An official says more than 220 migrants died when a boat capsized off Mauritania, the BBC reports, in the latest tragedy on the route to Spain's Canary Islands. The UN migration agency said on Wednesday that more than 100 people were feared dead, according to The Local Spain.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "More than 220 migrants die after boat capsizes off Mauritania, official says",
+          "url": "https://www.bbc.co.uk/news/articles/cqkg7d1z4yv1o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T17:24:00Z"
+        },
+        {
+          "outlet": "The Local Spain",
+          "title": "More than 100 migrants feared dead en route to Spain's Canaries",
+          "url": "https://www.thelocal.es/20261202/more-than-100-migrants-feared-dead-en-route-to-spains-canaries",
+          "time": "2026-12-02T11:47:00Z"
+        }
+      ]
+    },
+    {
+      "id": "congolese-flee-to-burundi",
+      "scale": "international",
+      "topic": "Conflict",
+      "region": "Africa",
+      "city": "Uvira",
+      "country": "DR Congo",
+      "places": [
+        "Burundi"
+      ],
+      "tz": "Africa/Lubumbashi",
+      "lat": -3.38,
+      "lon": 29.14,
+      "title": "Thousands of Congolese flee into Burundi as fighting near Uvira grows",
+      "summary": "Rebels allied with former Congolese President Joseph Kabila have seized a town in eastern DR Congo as fighting intensifies near government-held Uvira, and thousands of people have crossed into Burundi, Africanews reports. Kabila, who leads the Front for Refounding the Nation, spoke to the press in Goma, voicing ambitions for peace but with a warning.",
+      "sources": [
+        {
+          "outlet": "Africanews",
+          "title": "Thousands of Congolese flee into Burundi amid renewed fighting",
+          "url": "https://www.africanews.com/2026/12/02/thousands-of-congolese-flee-into-burundi-amid-renewed-fighting/",
+          "time": "2026-12-02T09:09:00Z"
         },
         {
           "outlet": "Africanews",
-          "title": "Iran calls seized Starlink equipment 'legitimate spoils' of war",
-          "url": "https://www.africanews.com/2026/12/01/iran-calls-seized-starlink-equipment-legitimate-spoils-of-war/",
-          "time": "2026-12-01T08:39:00Z"
-        },
-        {
-          "outlet": "The National",
-          "title": "Turkey blocks flights to Iran under 'political pressure', Tehran official says",
-          "url": "https://www.thenationalnews.com/news/mena/2026/12/01/turkey-blocks-flights-to-iran-under-political-pressure-tehran-official-says/",
-          "time": "2026-12-01T11:52:00Z"
+          "title": "From Goma, Joseph Kabila expresses ambitions for peace, but with a warning",
+          "url": "https://www.africanews.com/2026/12/01/from-goma-joseph-kabila-expresses-ambitions-for-peace-but-with-a-warning/",
+          "time": "2026-12-01T17:21:00Z"
         }
       ]
     },
     {
-      "id": "duterte-icc-defence-opening",
+      "id": "bundibugyo-vaccine-trial-begins",
       "scale": "international",
-      "thread": "duterte-icc",
+      "topic": "Health",
+      "region": "Africa",
+      "city": "Kinshasa",
+      "country": "DR Congo",
+      "tz": "Africa/Kinshasa",
+      "lat": -4.44,
+      "lon": 15.27,
+      "thread": "ebola-2026",
+      "title": "A trial of an experimental vaccine against the Bundibugyo strain of Ebola begins",
+      "summary": "A trial of an experimental vaccine against the Bundibugyo strain of [[ebola-bundibugyo|Ebola]] has begun in Congo-Kinshasa, Premium Times reports via AllAfrica. It will first target people who have had contact with confirmed cases and others considered at high risk of infection.",
+      "sources": [
+        {
+          "outlet": "AllAfrica",
+          "title": "Congo-Kinshasa: Trial of Experimental Vaccine Against Deadly Bundibugyo Strain Begins",
+          "url": "https://allafrica.com/stories/202612020190.html",
+          "time": "2026-12-02T10:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "dangote-ipo-shares-jump",
+      "scale": "national",
+      "topic": "Business",
+      "region": "Africa",
+      "city": "Lagos",
+      "country": "Nigeria",
+      "tz": "Africa/Lagos",
+      "lat": 6.52,
+      "lon": 3.38,
+      "title": "Dangote shares jump about 30% after a historic Nigerian share offer",
+      "summary": "Shares in Aliko Dangote's company rose around 30 per cent after its [[ipo|IPO]], Africanews reports. Dangote says he plans to double the capacity of the Lagos refinery, which now produces around 700,000 barrels a day.",
+      "sources": [
+        {
+          "outlet": "Africanews",
+          "title": "Nigeria's Dangote shares jump around 30 per cent after historic IPO",
+          "url": "https://www.africanews.com/2026/12/02/nigerias-dangote-shares-jump-around-30-per-cent-after-historic-ipo/",
+          "time": "2026-12-02T06:21:00Z"
+        }
+      ]
+    },
+    {
+      "id": "unesco-intangible-heritage-additions",
+      "scale": "international",
+      "topic": "Culture",
+      "region": "Global",
+      "city": "Paris",
+      "country": "France",
+      "places": [
+        "China",
+        "Greece",
+        "Haiti",
+        "Poland",
+        "Japan"
+      ],
+      "tz": "UTC",
+      "lat": null,
+      "lon": null,
+      "title": "UNESCO adds Chinese cuisine, Greek cheesemaking and Haitian metal art to its heritage list",
+      "summary": "UNESCO added Chinese cuisine to its list of [[intangible-heritage|intangible cultural heritage]] on Tuesday, France 24 and the BBC report, with Lanzhou beef noodles, fermented tofu and steamed buns part of China's submission. Euronews says Cycladic cheesemaking in Greece was also recognised, Africanews reports the Haitian craft of fer découpé, and Notes from Poland says Christmas Eve traditions shared by Poland, Lithuania and Ukraine were added. The Japan Times says calligraphy gained the status too.",
+      "sources": [
+        {
+          "outlet": "France 24",
+          "title": "Chinese cuisine gains landmark UNESCO recognition",
+          "url": "https://www.france24.com/en/video/20261202-chinese-cuisine-gains-landmark-unesco-recognition",
+          "time": "2026-12-02T11:55:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Chinese cuisine gains Unesco cultural heritage status",
+          "url": "https://www.bbc.co.uk/news/articles/cqd01k4znkpko?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T08:23:00Z"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "Protecting the method: Greek traditional cheesemaking joins UNESCO intangible cultural heritage list",
+          "url": "https://www.euronews.com/2026/12/02/protecting-the-method-greek-traditional-cheesemaking-joins-unesco-intangible-cultural-heri",
+          "time": "2026-12-02T11:55:00Z"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "Haiti's efforts to save traditional metal art earns UNESCO recognition",
+          "url": "https://www.africanews.com/2026/12/02/haitis-efforts-to-save-traditional-metal-art-earns-unesco-recognition/",
+          "time": "2026-12-02T10:42:00Z"
+        },
+        {
+          "outlet": "Notes from Poland",
+          "title": "UNESCO adds Poland, Lithuania and Ukraine’s Christmas Eve traditions to heritage list",
+          "url": "https://notesfrompoland.com/2026/12/01/unesco-adds-poland-lithuania-and-ukraines-christmas-eve-traditions-to-heritage-list/",
+          "time": "2026-12-01T19:07:00Z"
+        }
+      ]
+    },
+    {
+      "id": "world-aids-day-progress-and-gaps",
+      "scale": "international",
+      "topic": "Health",
+      "region": "Global",
+      "city": "New York",
+      "country": "United States",
+      "places": [
+        "Brazil",
+        "Mozambique"
+      ],
+      "tz": "America/New_York",
+      "lat": 40.75,
+      "lon": -73.97,
+      "title": "World AIDS Day: progress in Brazil, calls for better treatment access elsewhere",
+      "summary": "World leaders and scientists marked World AIDS Day at UN headquarters, 30 years after a breakthrough in HIV treatment, with a call for improved access to treatment, Africanews reports. Agência Brasil says Brazil recorded falls in new infections, new cases and deaths for the first time in 40 years. Mozambique's health authorities recorded about 38,000 HIV/AIDS-related deaths in 2025, according to AIM via AllAfrica.",
+      "sources": [
+        {
+          "outlet": "Africanews",
+          "title": "UN marks World AIDS Day with call for improved access to treatment",
+          "url": "https://www.africanews.com/2026/12/02/un-marks-world-aids-day-with-call-for-improved-access-to-treatment/",
+          "time": "2026-12-02T09:11:00Z"
+        },
+        {
+          "outlet": "Agência Brasil",
+          "title": "Brazil marks 40-year low in AIDS infections, cases, and deaths",
+          "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-12/brazil-marks-40-year-low-aids-infections-cases-and-deaths",
+          "time": "2026-12-01T17:17:00Z"
+        },
+        {
+          "outlet": "AllAfrica",
+          "title": "Mozambique: About 38,000 Deaths Related to HIV/Aids Recorded in 2025",
+          "url": "https://allafrica.com/stories/202612020173.html",
+          "time": "2026-12-02T10:06:00Z"
+        }
+      ]
+    },
+    {
+      "id": "duterte-icc-trial-first-witness",
+      "scale": "international",
       "topic": "Politics",
       "region": "Asia-Pacific",
       "city": "The Hague",
@@ -774,847 +746,1009 @@
       "tz": "Europe/Amsterdam",
       "lat": 52.08,
       "lon": 4.31,
-      "title": "Duterte’s lawyer tells the ICC he made the Philippines safer; Maria Ressa is due as a witness",
-      "summary": "Former Philippine president Rodrigo Duterte’s lawyer told judges at the [[icc|International Criminal Court]] that Duterte did not carry out a widespread attack on the population and instead made Filipinos “healthier and wealthier”, the Straits Times reports. The defence argued the killings he is accused of do not reach the threshold of crimes against humanity, and that the Philippines, not the ICC, should try him. Rappler says journalist Maria Ressa is listed as an expert witness expected to speak about interviews she had with Duterte between 1987 and 2016.",
-      "background": "Duterte pleaded not guilty when his trial opened on 30 November, accused of crimes against humanity over killings during his “war on drugs”.",
+      "thread": "duterte-icc",
+      "title": "Duterte's trial at the ICC begins with journalist Maria Ressa as first witness",
+      "summary": "The trial of former Philippine president Rodrigo Duterte at the [[icc|International Criminal Court]] is under way, with Rappler reporting that journalist Maria Ressa was the first witness. The BBC says defence lawyers dismissed accusations of a death squad in the city where he was once mayor as “folklore”. Rappler also notes the Palace says his lawyers are using the wrong strategy.",
       "sources": [
         {
-          "outlet": "The Straits Times",
-          "title": "Duterte made Philippine population safer, defence lawyer tells ICC trial",
-          "url": "https://www.straitstimes.com/asia/duterte-made-philippine-population-safer-defence-lawyer-tells-icc-trial",
-          "time": "2026-12-01T11:02:00Z"
+          "outlet": "Rappler",
+          "title": "Why Maria Ressa is — and should be — the first witness in Duterte’s ICC trial",
+          "url": "https://www.rappler.com/voices/thought-leaders/maria-ressa-first-witness-rodrigo-duterte-icc-trial-reason-relevance/",
+          "time": "2026-12-02T11:18:00Z"
         },
         {
-          "outlet": "The Straits Times",
-          "title": "Philippines, not ICC, should try Duterte for his ‘crimes’, defence argues",
-          "url": "https://www.straitstimes.com/asia/se-asia/philippines-not-icc-should-try-duterte-for-his-crimes-defence-argues",
-          "time": "2026-12-01T11:17:00Z"
+          "outlet": "BBC News",
+          "title": "Ex-president Duterte defence dismiss death squad accusations as 'folklore'",
+          "url": "https://www.bbc.co.uk/news/articles/ckjwjy312ql3o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T14:11:00Z"
         },
         {
           "outlet": "Rappler",
-          "title": "Maria Ressa stands as witness in Rodrigo Duterte’s ICC trial",
-          "url": "https://www.rappler.com/philippines/maria-ressa-witness-rodrigo-duterte-icc-trial/",
-          "time": "2026-12-01T10:54:00Z"
+          "title": "Duterte, not Marcos, is the expert at planting evidence – Palace",
+          "url": "https://www.rappler.com/philippines/malacanang-response-duterte-claim-icc-witnesses-paid-off/",
+          "time": "2026-12-02T08:58:00Z"
         }
       ]
     },
     {
-      "id": "myanmar-military-strikes-central-heartland",
-      "scale": "international",
-      "topic": "Conflict",
-      "region": "Asia-Pacific",
-      "city": "Central Myanmar",
-      "country": "Myanmar",
-      "tz": "Asia/Yangon",
-      "lat": 21.9,
-      "lon": 96.1,
-      "title": "Myanmar’s military strikes the central heartland, with nearly 80 killed since 26 November",
-      "summary": "Myanmar’s military is attacking the country’s central heartland to crush resistance, the Straits Times reports. Strikes across the country have killed nearly 80 people since 26 November, including children.",
-      "background": "The UN estimates at least 100,000 people have been killed and millions displaced since the military ousted the elected civilian government of Nobel laureate Aung San Suu Kyi, according to the Kathmandu Post.",
-      "sources": [
-        {
-          "outlet": "The Straits Times",
-          "title": "Myanmar military strikes central heartland to crush resistance",
-          "url": "https://www.straitstimes.com/asia/se-asia/myanmar-military-strikes-central-heartland-to-crush-resistance",
-          "time": "2026-12-01T08:52:00Z"
-        },
-        {
-          "outlet": "The Kathmandu Post",
-          "title": "Myanmar military strikes central heartland to crush resistance",
-          "url": "https://kathmandupost.com/world/2026/12/01/myanmar-military-strikes-central-heartland-to-crush-resistance",
-          "time": "2026-12-01T08:52:00Z"
-        }
-      ]
-    },
-    {
-      "id": "port-sudan-cost-of-living-protests",
-      "scale": "international",
-      "thread": "sudan-war",
-      "topic": "Politics",
-      "region": "Africa",
-      "city": "Port Sudan",
-      "country": "Sudan",
-      "tz": "Africa/Khartoum",
-      "lat": 19.62,
-      "lon": 37.22,
-      "title": "Sudan’s security forces disperse cost-of-living protests in Port Sudan",
-      "summary": "Security forces dispersed protests in Port Sudan on Tuesday, Africanews reports. Residents burned car tyres and blocked major roads for several hours, angry over soaring bread and fuel prices and worsening living conditions.",
-      "background": "Sudan’s army and the paramilitary [[rsf|RSF]] have fought for control of the country since April 2023.",
-      "sources": [
-        {
-          "outlet": "Africanews",
-          "title": "Sudan's security forces disperse cost-of-living protests in Port Sudan",
-          "url": "https://www.africanews.com/2026/12/01/sudans-security-forces-disperse-cost-of-living-protests-in-port-sudan/",
-          "time": "2026-12-01T08:35:00Z"
-        }
-      ]
-    },
-    {
-      "id": "cuba-hunger-us-oil-embargo",
-      "scale": "international",
-      "topic": "Community",
-      "region": "Americas",
-      "city": "Havana",
-      "country": "Cuba",
-      "places": [
-        "United States"
-      ],
-      "tz": "America/Havana",
-      "lat": 23.11,
-      "lon": -82.37,
-      "title": "Cuba slides into hunger nearly a year after the US cut off its fuel supply",
-      "summary": "Nearly a year after President Donald Trump cut off Havana’s fuel lifeline, blackouts and soaring inflation are leaving millions of Cubans without enough to eat, The New Humanitarian reports.",
-      "sources": [
-        {
-          "outlet": "The New Humanitarian",
-          "title": "Strangled by US oil embargo, Cuba spirals into full-blown hunger",
-          "url": "https://www.thenewhumanitarian.org/news-feature/2026/11/30/strangled-us-oil-embargo-cuba-spirals-full-blown-hunger",
-          "time": "2026-11-30T12:31:00Z"
-        }
-      ]
-    },
-    {
-      "id": "gambia-presidential-race-barrow-bensouda",
+      "id": "png-mps-reject-bougainville-vote",
       "scale": "national",
       "topic": "Politics",
-      "region": "Africa",
-      "city": "Banjul",
-      "country": "The Gambia",
+      "region": "Asia-Pacific",
+      "city": "Port Moresby",
+      "country": "Papua New Guinea",
       "places": [
-        "Nigeria"
+        "Bougainville"
       ],
-      "tz": "Africa/Banjul",
-      "lat": 13.45,
-      "lon": -16.58,
-      "title": "Gambia heads for a presidential election as Barrow seeks a third term",
-      "summary": "President Adama Barrow, a former security guard, is seeking a third term, and blames parliament for failing to pass a law that would have limited him to two, Nation reports. Africanews says ex-mayor Talib Ahmed Bensouda has gained traction after power cuts from June led to several nights of protests. Premium Times says former Nigerian president Goodluck Jonathan is leading an election mediation mission to talk to the government, electoral commission, parties and candidates.",
+      "tz": "Pacific/Port_Moresby",
+      "lat": -9.44,
+      "lon": 147.18,
+      "title": "PNG's parliament votes not to ratify Bougainville's independence referendum",
+      "summary": "Papua New Guinea's MPs voted not to ratify the result of Bougainville's independence referendum, but RNZ says the issue remains alive. The vote followed a “crunch day” in parliament on the future of Bougainville, RNZ reported earlier.",
       "sources": [
         {
-          "outlet": "Africanews",
-          "title": "Talib Ahmed Bensouda, the young ex-mayor shaking up Gambia's presidential race",
-          "url": "https://www.africanews.com/2026/11/30/talib-ahmed-bensouda-the-young-ex-mayor-shaking-up-gambias-presidential-race/",
-          "time": "2026-12-01T09:05:00Z"
+          "outlet": "RNZ",
+          "title": "PNG MPs reject ratification of Bougainville independence vote",
+          "url": "https://www.rnz.co.nz/news/pacific/2953407/png-mps-reject-ratification-of-bougainville-independence-vote",
+          "time": "2026-12-02T08:19:00Z"
         },
         {
-          "outlet": "Nation",
-          "title": "Gambia's Barrow, security guard turned president, seeks third term",
-          "url": "https://nation.africa/kenya/news/africa/gambia-s-barrow-security-guard-turned-president-seeks-third-term-5690332",
-          "time": "2026-12-01T08:00:00Z"
+          "outlet": "RNZ",
+          "title": "Crunch day for PNG MPs on future of Bougainville",
+          "url": "https://www.rnz.co.nz/news/pacific/2934166/crunch-day-for-png-mps-on-future-of-bougainville",
+          "time": "2026-12-01T17:57:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lahore-hanoi-smog",
+      "scale": "international",
+      "topic": "Climate",
+      "region": "Asia-Pacific",
+      "city": "Lahore",
+      "country": "Pakistan",
+      "places": [
+        "Vietnam",
+        "Hanoi",
+        "Punjab"
+      ],
+      "tz": "Asia/Karachi",
+      "lat": 31.52,
+      "lon": 74.36,
+      "title": "Lahore tops the world's most-polluted list as haze also grips Hanoi",
+      "summary": "Lahore topped the global ranking of most polluted major cities on Wednesday with an [[aqi|air quality index]] of 552, Dawn reports, as hazardous smog affected large parts of Punjab. In Vietnam, VnExpress says milky haze hid high-rises in Hanoi, and earlier reported the city's air was third-worst among major cities, behind Lahore and Delhi.",
+      "sources": [
+        {
+          "outlet": "Dawn",
+          "title": "Lahore's AQI crosses 500 as provincial capital tops list of most polluted major cities worldwide",
+          "url": "https://www.dawn.com/news/2048515/lahores-aqi-crosses-500-as-provincial-capital-tops-list-of-most-polluted-major-cities-worldwide",
+          "time": "2026-12-02T06:31:00Z"
         },
         {
-          "outlet": "Premium Times",
-          "title": "Jonathan leads election mediation mission to Gambia ahead of presidential election",
-          "url": "https://www.premiumtimesng.com/news/top-news/929215-jonathan-leads-election-mediation-mission-to-gambia-ahead-of-presidential-election.html",
-          "time": "2026-12-01T09:20:00Z"
+          "outlet": "VnExpress International",
+          "title": "Haze so thick in Hanoi that drivers struggle to read road signs 10 m away",
+          "url": "https://e.vnexpress.net/photo/environment/haze-so-thick-in-hanoi-that-drivers-struggle-to-read-road-signs-10-m-away-5151408.html",
+          "time": "2026-12-02T04:49:00Z"
+        },
+        {
+          "outlet": "VnExpress International",
+          "title": "Hanoi's air ranked third-worst among world's major cities Tuesday morning",
+          "url": "https://e.vnexpress.net/news/news/environment/hanoi-s-air-ranked-third-worst-among-world-s-major-cities-tuesday-morning-5150988.html",
+          "time": "2026-12-01T06:58:00Z"
         }
       ]
     },
     {
-      "id": "lamu-armed-raiders-torch-homes",
-      "scale": "local",
-      "topic": "Conflict",
-      "region": "Africa",
-      "city": "Lamu",
-      "country": "Kenya",
-      "state": "Lamu County",
+      "id": "yen-rupee-weaken",
+      "scale": "international",
+      "topic": "Business",
+      "region": "Asia-Pacific",
+      "city": "Tokyo",
+      "country": "Japan",
       "places": [
-        "Lamu County"
+        "India"
       ],
-      "tz": "Africa/Nairobi",
-      "lat": -2.27,
-      "lon": 40.9,
-      "title": "Armed raiders burn homes and kill livestock in a fresh attack in Lamu",
-      "summary": "Armed raiders burned homes and slaughtered livestock in a fresh attack in Lamu county, Nation reports. A resident says the attackers warned locals that the land is not theirs and that they should stop farming it.",
+      "tz": "Asia/Tokyo",
+      "lat": 35.68,
+      "lon": 139.69,
+      "title": "The yen slips past 160 to the dollar and the rupee falls to nearly 93",
+      "summary": "The yen weakened past ¥160 to the dollar to its lowest since July, and Finance Minister Satsuki Katayama warned that authorities stand ready to act, the Japan Times reports. In India, The Hindu says the rupee dropped 55 paise to 92.97 against the dollar, weighed down by a rise in crude oil prices and the RBI's easing of forex curbs on state-owned oil refiners.",
       "sources": [
         {
-          "outlet": "Nation",
-          "title": "Armed raiders torch homes, slaughter livestock in fresh Lamu attack",
-          "url": "https://nation.africa/kenya/counties/lamu/armed-raiders-torch-homes-slaughter-livestock-in-fresh-lamu-attack-5690348",
-          "time": "2026-12-01T07:51:00Z"
+          "outlet": "The Japan Times",
+          "title": "Yen breaks ¥160 to the dollar and weakens to July levels",
+          "url": "https://www.japantimes.co.jp/business/2026/12/02/markets/yen-weak-july-intervention-risk/",
+          "time": "2026-12-02T07:53:00Z"
+        },
+        {
+          "outlet": "The Hindu",
+          "title": "Rupee drops 55 paise to settle at 92.97 against U.S. dollar",
+          "url": "https://www.thehindu.com/business/rupee-drops-55-paise-to-settle-at-9297-against-us-dollar/article71768820.ece",
+          "time": "2026-12-02T11:22:00Z"
         }
       ]
     },
     {
-      "id": "lamu-cultural-festival-bongo-flava",
-      "scale": "local",
-      "topic": "Culture",
-      "region": "Africa",
-      "city": "Lamu",
-      "country": "Kenya",
-      "state": "Lamu County",
+      "id": "eu-boards-shadow-fleet-tanker",
+      "scale": "international",
+      "topic": "Politics",
+      "region": "Middle East",
+      "city": "Arabian Sea",
+      "country": "Worldwide",
       "places": [
-        "Lamu County",
-        "Tanzania"
+        "Russia"
       ],
-      "tz": "Africa/Nairobi",
-      "lat": -2.27,
-      "lon": 40.9,
-      "title": "Tanzanian Bongo Flava stars take over the nights at Lamu’s cultural festival",
-      "summary": "Lamu guards its heritage by day and dances to Bongo Flava hits by night, Nation reports from the island’s cultural festival, where music from Tanzania has become a big draw.",
+      "tz": "UTC",
+      "lat": null,
+      "lon": null,
+      "title": "EU naval force boards a suspected Russian shadow-fleet tanker for the first time",
+      "summary": "The EU's naval force in the Middle East boarded a suspected Russian [[shadow-fleet|shadow-fleet]] tanker in the Arabian Sea for the first time, as Western allies consider stepping up operations against Moscow's unregistered tanker fleet, The National reports. The Kyiv Independent says the boarding was part of the EU's Operation Atalanta. Separately, the BBC reports the UK is sanctioning Russia's answer to the Starlink satellite system.",
       "sources": [
         {
-          "outlet": "Nation",
-          "title": "Bongo Flava: Inside Tanzanian invasion of Lamu's cultural festival",
-          "url": "https://nation.africa/kenya/counties/lamu/bongo-flava-invasion-of-lamu-s-cultural-festival-5690316",
-          "time": "2026-12-01T08:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "wajir-landowners-paid-first-per-acre",
-      "scale": "local",
-      "topic": "Community",
-      "region": "Africa",
-      "city": "Wajir",
-      "country": "Kenya",
-      "state": "Wajir County",
-      "places": [
-        "Wajir County"
-      ],
-      "tz": "Africa/Nairobi",
-      "lat": 1.75,
-      "lon": 40.06,
-      "title": "In Wajir, residents demand Sh5 million an acre as the governor says landowners must be paid first",
-      "summary": "Residents of Wajir are demanding at least Sh5 million an acre for land, while the county governor says landowners should be paid first, Nation reports. The Treasury has set aside Sh4.7 billion for settling landless people.",
-      "sources": [
+          "outlet": "The National",
+          "title": "EU naval force boards Russian shadow-fleet tanker in Arabian Sea for first time",
+          "url": "https://www.thenationalnews.com/news/europe/2026/12/02/eu-naval-force-boards-russian-shadow-fleet-tanker-in-arabian-sea-for-first-time/",
+          "time": "2026-12-02T11:28:00Z"
+        },
         {
-          "outlet": "Nation",
-          "title": "Pay landowners first: Wajir governor says as residents demand Sh5m per acre",
-          "url": "https://nation.africa/kenya/counties/lamu/pay-landowners-first-wajir-governor-says-as-residents-demand-sh5m-per-acre-5690294",
-          "time": "2026-12-01T08:00:00Z"
+          "outlet": "The Kyiv Independent",
+          "title": "EU naval operation boards Arabian Sea Russian shadow fleet ship for first time",
+          "url": "https://kyivindependent.com/eu-naval-operation-boards-russian-shadow-fleet-ship-in-arabian-sea-for-first-time/",
+          "time": "2026-12-01T22:11:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "UK to sanction 'Russia's answer' to Starlink satellite system",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9z7z4j81o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T11:20:00Z"
         }
       ]
     },
     {
-      "id": "orange-farm-creche-conviction-health-permit",
-      "scale": "local",
-      "topic": "Community",
-      "region": "Africa",
-      "city": "Orange Farm, Johannesburg",
-      "country": "South Africa",
-      "state": "Gauteng",
-      "places": [
-        "Johannesburg",
-        "Gauteng"
-      ],
-      "tz": "Africa/Johannesburg",
-      "lat": -26.47,
-      "lon": 27.85,
-      "title": "An Orange Farm crèche worker is convicted over a missing health permit",
-      "summary": "A 70-year-old crèche practitioner in Orange Farm, known as Mam Sweetness, has been convicted over a missing health permit, Daily Maverick reports. In an opinion piece, the paper argues the case shows how under-resourced early childhood centres risk being treated as criminals for administrative failures.",
+      "id": "us-house-epstein-files-bill",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Americas",
+      "city": "Washington",
+      "country": "United States",
+      "tz": "America/New_York",
+      "lat": 38.9,
+      "lon": -77.04,
+      "title": "The US House passes a bill to force release of more Epstein files",
+      "summary": "The US House of Representatives on Tuesday passed legislation to compel the release of more files related to the late convicted sex offender Jeffrey Epstein, Reuters reports via Daily Maverick and Dawn. It renews a fight that has dogged President Donald Trump's administration.",
       "sources": [
         {
           "outlet": "Daily Maverick",
-          "title": "MUNICIPAL RED TAPE: Bana Pele must mean supporting early education practitioners, not punishing them for administrative failures",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-01-bana-pele-must-mean-supporting-early-education-practitioners-not-punishing-them-for-administrative-failures/",
-          "time": "2026-12-01T12:04:00Z"
+          "title": "US House approves bill to force release of more Epstein files",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-us-house-approves-bill-to-force-release-of-more-epstein-files/",
+          "time": "2026-12-02T04:42:00Z"
+        },
+        {
+          "outlet": "Dawn",
+          "title": "US House approves bill to force release of more Epstein files",
+          "url": "https://www.dawn.com/news/2048531/us-house-approves-bill-to-force-release-of-more-epstein-files",
+          "time": "2026-12-02T08:29:00Z"
         }
       ]
     },
     {
-      "id": "lagos-west-senate-posters-adebule",
+      "id": "thaksin-royal-insult-acquittal-upheld",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Asia-Pacific",
+      "city": "Bangkok",
+      "country": "Thailand",
+      "tz": "Asia/Bangkok",
+      "lat": 13.76,
+      "lon": 100.5,
+      "title": "A Thai appeals court upholds Thaksin's acquittal in a royal insult case",
+      "summary": "Thailand's appeals court upheld a lower court's ruling that former prime minister Thaksin Shinawatra's 2015 remarks did not violate the country's strict lese majeste law, DW and the Kathmandu Post report. The law carries a prison sentence of up to 15 years.",
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Thai court upholds Thaksin Shinawatra's acquittal in royal insult case",
+          "url": "https://www.dw.com/en/thai-court-upholds-thaksin-shinawatra-s-acquittal-in-royal-insult-case/a-80113181?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-02T08:03:00Z"
+        },
+        {
+          "outlet": "The Kathmandu Post",
+          "title": "Thai court upholds acquittal of ex-PM Thaksin Shinawatra in royal insult case",
+          "url": "https://kathmandupost.com/world/2026/12/02/thai-court-upholds-acquittal-of-ex-pm-thaksin-shinawatra-in-royal-insult-case",
+          "time": "2026-12-02T09:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "eu-electric-cars-outsell-petrol",
+      "scale": "international",
+      "topic": "Climate",
+      "region": "Europe",
+      "city": "Brussels",
+      "country": "Belgium",
+      "places": [
+        "Denmark",
+        "Germany"
+      ],
+      "tz": "Europe/Brussels",
+      "lat": 50.85,
+      "lon": 4.35,
+      "title": "Fully electric cars now outsell petrol cars in the EU",
+      "summary": "Fully electric cars outsold petrol cars in the EU, Euronews reports, making up four in five new registrations in Denmark in the year to October, the highest share. Germany registered the most, about 809,000.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Fully electric cars outsell petrol cars in the EU: Which countries are leading the shift?",
+          "url": "https://www.euronews.com/2026/12/02/fully-electric-cars-outsell-petrol-cars-in-the-eu-which-countries-are-leading-the-shift",
+          "time": "2026-12-02T11:21:00Z"
+        }
+      ]
+    },
+    {
+      "id": "el-salvador-mass-gang-trial",
+      "scale": "international",
+      "topic": "Politics",
+      "region": "Americas",
+      "city": "San Salvador",
+      "country": "El Salvador",
+      "tz": "America/El_Salvador",
+      "lat": 13.69,
+      "lon": -89.19,
+      "title": "El Salvador begins a mass trial of more than 500 suspected gang members",
+      "summary": "More than 500 suspected Barrio 18 gang members face trial inside the CECOT prison as part of President Nayib Bukele's crackdown, Euronews reports. The BBC puts the number at more than 560 and says many defendants have been held for years without charge and without evidence being presented against them.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Mass trial of more than 560 alleged gang members begins in El Salvador",
+          "url": "https://www.bbc.co.uk/news/articles/cmn50lx161g2o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T22:32:00Z"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "El Salvador puts over 500 suspected Barrio 18 gang members on trial",
+          "url": "https://www.euronews.com/video/2026/12/02/el-salvador-puts-over-500-suspected-barrio-18-gang-members-on-trial",
+          "time": "2026-12-02T11:02:00Z"
+        }
+      ]
+    },
+    {
+      "id": "hungary-brussels-migration-fine-deal",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Europe",
+      "city": "Budapest",
+      "country": "Hungary",
+      "tz": "Europe/Budapest",
+      "lat": 47.5,
+      "lon": 19.04,
+      "title": "Hungary says it is close to a deal with Brussels to end a €1m daily fine",
+      "summary": "The European Commission could soon end its €1m daily migration fine on Hungary, a Tisza Party MP told Euronews. Prime Minister Péter Magyar wants strict border controls kept, while Brussels insists on full compliance.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Hungary nears deal with Brussels to end €1 million daily migration fine",
+          "url": "https://www.euronews.com/2026/12/02/hungary-nears-deal-with-brussels-to-end-1-million-daily-migration-fine",
+          "time": "2026-12-02T11:52:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lesotho-radio-owner-jailed-for-criticising-pm",
       "scale": "local",
       "topic": "Politics",
       "region": "Africa",
-      "city": "Lagos West",
-      "country": "Nigeria",
-      "state": "Lagos State",
-      "places": [
-        "Lagos"
-      ],
-      "tz": "Africa/Lagos",
-      "lat": 6.5,
-      "lon": 3.2,
-      "title": "In Lagos West, a politician disowns Senate campaign posters right after Adebule’s funeral",
-      "summary": "A politician named Ajose has disowned campaign posters for the Lagos West senatorial seat, Premium Times reports. He says it is “inhuman” to talk about filling the seat while the family of Adebule is still mourning and the body has only just been laid to rest.",
+      "city": "Lesotho",
+      "country": "Lesotho",
+      "tz": "Africa/Maseru",
+      "lat": -29.61,
+      "lon": 28.23,
+      "title": "A Lesotho radio owner is jailed after calling the prime minister a liar",
+      "summary": "Lebohang Maketa, owner of Mapholi FM, was charged with provoking public violence for criticising Prime Minister Samuel Matekane and is in prison, GroundUp reports via AllAfrica.",
       "sources": [
         {
-          "outlet": "Premium Times",
-          "title": "Adebule’s death: Ajose disowns Lagos West senatorial campaign posters",
-          "url": "https://www.premiumtimesng.com/regional/ssouth-west/929240-adebules-death-ajose-disowns-lagos-west-senatorial-campaign-posters.html",
-          "time": "2026-12-01T11:15:00Z"
+          "outlet": "AllAfrica",
+          "title": "Lesotho: Radio Presenter in Prison for Calling Lesotho PM a Liar",
+          "url": "https://allafrica.com/stories/202612020175.html",
+          "time": "2026-12-02T10:07:00Z"
         }
       ]
     },
     {
-      "id": "dado-benin-vodun-mangroves",
+      "id": "kagera-albinism-murder-death-sentences",
+      "scale": "local",
+      "topic": "Community",
+      "region": "Africa",
+      "city": "Kagera",
+      "country": "Tanzania",
+      "state": "Kagera Region",
+      "tz": "Africa/Dar_es_Salaam",
+      "lat": -1.9,
+      "lon": 31.4,
+      "title": "Five people, including the father and a priest, get death sentences for killing a child with albinism",
+      "summary": "A Tanzanian court sentenced five people to death over the killing of a two-year-old child with albinism, Africanews reports, among them the victim's father and a local priest. The BBC says the girl was taken from her home in the northern Kagera region and later found dead.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Father and priest sentenced to death over murder of girl with albinism in Tanzania",
+          "url": "https://www.bbc.co.uk/news/articles/c68x0drxwnzgo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T09:59:00Z"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "Tanzania: Priest among 5 sentenced to death for murdering albino child",
+          "url": "https://www.africanews.com/2026/12/01/tanzania-priest-among-5-sentenced-to-death-for-murdering-albino-child/",
+          "time": "2026-12-01T20:01:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ghana-banknote-wrong-sister",
+      "scale": "local",
+      "topic": "Culture",
+      "region": "Africa",
+      "city": "Accra",
+      "country": "Ghana",
+      "tz": "Africa/Accra",
+      "lat": 5.6,
+      "lon": -0.19,
+      "title": "Ghana will change a new banknote after a family says it shows the wrong woman",
+      "summary": "Ghana's new banknote is to be changed after complaints that it featured the wrong sister, the BBC reports. The nephew of Theodosia Okoh, who designed Ghana's national flag, says the image on the note was actually of his mother.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "New Ghana banknote to be changed after complaints it featured wrong sister",
+          "url": "https://www.bbc.co.uk/news/articles/cm62pd9ey59zo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-01T16:44:00Z"
+        }
+      ]
+    },
+    {
+      "id": "axum-st-mary-of-zion-festival",
+      "scale": "local",
+      "topic": "Culture",
+      "region": "Africa",
+      "city": "Axum",
+      "country": "Ethiopia",
+      "state": "Tigray",
+      "places": [
+        "Tigray"
+      ],
+      "tz": "Africa/Addis_Ababa",
+      "lat": 14.12,
+      "lon": 38.72,
+      "title": "Thousands gather in Axum for the St. Mary of Zion festival despite renewed fighting",
+      "summary": "Thousands of Ethiopian Orthodox Christians gathered in the historic city of Axum for the annual St. Mary of Zion festival, Africanews reports, as Ethiopia again faces conflict in its far north.",
+      "sources": [
+        {
+          "outlet": "Africanews",
+          "title": "In shadow of war, thousands gather in Ethiopia’s Axum for Orthodox festival",
+          "url": "https://www.africanews.com/2026/12/01/in-shadow-of-war-thousands-gather-in-ethiopias-axum-for-orthodox-festival/",
+          "time": "2026-12-01T15:37:00Z"
+        }
+      ]
+    },
+    {
+      "id": "londji-cameroon-smoked-fish-mangroves",
       "scale": "local",
       "topic": "Nature",
       "region": "Africa",
-      "city": "Dado",
-      "country": "Benin",
-      "places": [
-        "Benin"
-      ],
-      "tz": "Africa/Porto-Novo",
-      "lat": 6.3,
-      "lon": 1.8,
-      "title": "In Benin, activists turn to Vodun and the Zangbéto deity to protect mangroves",
-      "summary": "Environmental activists in Benin are drawing on West Africa’s Vodun religion to help protect fragile mangrove forests, Mongabay reports. In the coastal town of Dado, practitioners are using a deity known as Zangbéto to guard the trees.",
+      "city": "Londji",
+      "country": "Cameroon",
+      "tz": "Africa/Douala",
+      "lat": 3.05,
+      "lon": 9.95,
+      "title": "On Cameroon's coast, women who smoke fish also look to protect the mangroves",
+      "summary": "Bibiche, 43, makes a living smoking fish in Londji, working long nights beside a fire amid rising costs and days with barely enough fish, Mongabay reports. She also knows that the mangroves matter to her trade.",
       "sources": [
         {
           "outlet": "Mongabay",
-          "title": "We met a Vodun priestess while reporting in Benin",
-          "url": "https://news.mongabay.com/short-article/2026/12/we-met-a-vodun-priestess-while-reporting-in-benin/",
-          "time": "2026-12-01T07:23:00Z"
+          "title": "In coastal Cameroon, women depend on smoked fish, mangroves and conservation",
+          "url": "https://news.mongabay.com/2026/12/in-coastal-cameroon-women-depend-on-smoked-fish-mangroves-and-conservation/",
+          "time": "2026-12-01T17:42:00Z"
         }
       ]
     },
     {
-      "id": "kalaburagi-farmers-block-road-bhima-water",
+      "id": "cape-town-career-guidance-app",
       "scale": "local",
-      "topic": "Farming",
-      "region": "Asia-Pacific",
-      "city": "Kalaburagi",
-      "country": "India",
-      "state": "Karnataka",
-      "places": [
-        "Karnataka",
-        "Maharashtra"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 17.33,
-      "lon": 76.83,
-      "title": "Farmers in Kalaburagi block a road, seeking 15 tmcft of water from Maharashtra for the Bhima river",
-      "summary": "Farmers blocked a road in Kalaburagi and asked Maharashtra to release 15 [[tmcft|tmcft]] of water into the Bhima river, The Hindu reports. They say drought has caused a severe drinking water shortage, with borewells and lakes drying up and people, livestock and farming all affected.",
+      "topic": "Tech",
+      "region": "Africa",
+      "city": "Cape Town",
+      "country": "South Africa",
+      "state": "Western Cape",
+      "tz": "Africa/Johannesburg",
+      "lat": -33.92,
+      "lon": 18.42,
+      "title": "A student-built app helps South African matriculants choose their next step",
+      "summary": "A free mobile app developed by a University of Cape Town student helps learners in under-resourced communities see which courses they qualify for and how their choices fit their career interests, Daily Maverick reports.",
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "Farmers block road in Kalaburagi, KPRS seeks release of 15 tmcft water by Maharashtra to Bhima river",
-          "url": "https://www.thehindu.com/news/national/karnataka/farmers-block-road-in-kalaburagi-kprs-seeks-release-of-15-tmcft-water-by-maharashtra-to-bhima-river/article71764759.ece",
-          "time": "2026-12-01T10:26:00Z"
+          "outlet": "Daily Maverick",
+          "title": "EDUCATION INNOVATION: New career guidance app helps matriculants choose their next step",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-new-career-guidance-app-helps-matriculants-choose-their-next-step/",
+          "time": "2026-12-02T11:30:00Z"
         }
       ]
     },
     {
-      "id": "nalgonda-telangana-drought-relief-central-team",
-      "scale": "local",
-      "topic": "Farming",
-      "region": "Asia-Pacific",
-      "city": "Nalgonda",
-      "country": "India",
-      "state": "Telangana",
-      "places": [
-        "Telangana"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 17.05,
-      "lon": 79.27,
-      "title": "Telangana asks for ₹20,046 crore in drought relief as a central team visits Nalgonda",
-      "summary": "Telangana is seeking ₹20,046 [[crore|crore]] in drought relief as an inter-ministerial central team visited Nalgonda district, The Hindu reports.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Telangana seeks ₹20,046 crore drought relief as Inter-ministerial central team visits Nalgonda",
-          "url": "https://www.thehindu.com/news/national/telangana/telangana-seeks-20046-crore-drought-relief-as-inter-ministerial-central-team-visits-nalgonda/article71762331.ece",
-          "time": "2026-11-30T17:44:00Z"
-        }
-      ]
-    },
-    {
-      "id": "andhra-urban-local-body-polls-nda-sweep",
+      "id": "bauchi-shettima-kolmani-oil-pledge",
       "scale": "local",
       "topic": "Politics",
-      "region": "Asia-Pacific",
-      "city": "Srikakulam",
-      "country": "India",
-      "state": "Andhra Pradesh",
-      "places": [
-        "Andhra Pradesh",
-        "Anantapur",
-        "Kadapa"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 18.3,
-      "lon": 83.9,
-      "title": "The NDA alliance sweeps Andhra Pradesh’s town and city council elections",
-      "summary": "The NDA alliance won 16 of 17 corporations and 99 of 106 municipalities in Andhra Pradesh’s [[urban-local-body|urban local body]] polls, The Hindu reports. The TDP took 11 mayoral posts, Jana Sena four and the BJP one, and the YSRCP won Anantapur corporation and two municipalities. In Kadapa district, the YSRCP questions how NDA-backed candidates won unopposed in 184 of 235 panchayats.",
+      "region": "Africa",
+      "city": "Bauchi",
+      "country": "Nigeria",
+      "state": "Bauchi State",
+      "tz": "Africa/Lagos",
+      "lat": 10.31,
+      "lon": 9.84,
+      "title": "At a Bauchi rally, Nigeria's vice-president promises to restart Kolmani oil exploration",
+      "summary": "Vice-President Kashim Shettima said at a rally in Bauchi State that oil exploration at the Kolmani field will resume if President Bola Tinubu is re-elected, Premium Times reports.",
       "sources": [
         {
-          "outlet": "The Hindu",
-          "title": "NDA sweeps Andhra urban local body polls, wins 16 of 17 corporations and 99 of 106 municipalities",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/nda-sweeps-andhra-urban-local-body-polls-wins-16-of-17-corporations-and-99-of-106-municipalities/article71763733.ece",
-          "time": "2026-12-01T07:14:00Z"
+          "outlet": "Premium Times Nigeria",
+          "title": "2027: Shettima promises resumption of Kolmani oil exploration at Bauchi rally",
+          "url": "https://www.premiumtimesng.com/news/top-news/929457-2027-shettima-promises-resumption-of-kolmani-oil-exploration-at-bauchi-rally.html",
+          "time": "2026-12-02T08:30:00Z"
+        }
+      ]
+    },
+    {
+      "id": "jose-chameleone-dies-uganda",
+      "scale": "local",
+      "topic": "Culture",
+      "region": "Africa",
+      "city": "Kampala",
+      "country": "Uganda",
+      "tz": "Africa/Kampala",
+      "lat": 0.35,
+      "lon": 32.58,
+      "title": "Ugandan music star Jose Chameleone dies aged 47",
+      "summary": "Ugandan singer Jose Chameleone has died at 47, the BBC reports. No official cause has been announced, and he had been in poor health in recent years. The Nile Post, via AllAfrica, recalls that anyone in Uganda in 2005 could sing along to his hit Kipepeo.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Ugandan music legend Jose Chameleone dies aged 47",
+          "url": "https://www.bbc.co.uk/news/articles/c6rrgk2vvgdpo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T09:25:00Z"
         },
         {
-          "outlet": "The Hindu",
-          "title": "YSRCP questions unanimous wins for NDA-backed candidates in 184 of 235 Kadapa panchayats",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/ysrcp-questions-unanimous-wins-for-nda-backed-candidates-in-184-of-235-kadapa-panchayats/article71764424.ece",
-          "time": "2026-12-01T11:27:00Z"
+          "outlet": "AllAfrica",
+          "title": "East Africa: The Songs That Made Chameleone",
+          "url": "https://allafrica.com/stories/202612020195.html",
+          "time": "2026-12-02T10:46:00Z"
         }
       ]
     },
     {
-      "id": "kotia-villages-panchayat-polls-odisha-dispute",
-      "scale": "local",
-      "topic": "Politics",
-      "region": "Asia-Pacific",
-      "city": "Kotia villages, Parvathipuram Manyam",
-      "country": "India",
-      "state": "Andhra Pradesh",
-      "places": [
-        "Odisha",
-        "Parvathipuram Manyam"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 18.75,
-      "lon": 83.4,
-      "title": "Andhra Pradesh readies heavy police cover for village polls in disputed Kotia villages",
-      "summary": "Andhra Pradesh plans to hold [[gram-panchayat|panchayat]] elections on Wednesday in the disputed Kotia villages despite resistance from Odisha, The Hindu reports. Parvathipuram Manyam’s police chief says polling staff and voters will get heavy police protection.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Holding panchayat polls in disputed Kotia villages a tough task for Andhra amid Odisha’s resistance",
-          "url": "https://www.thehindu.com/news/national/andhra-pradesh/holding-panchayat-polls-in-disputed-kotia-villages-a-tough-task-for-andhra-amid-odishas-resistance/article71763695.ece",
-          "time": "2026-12-01T06:20:00Z"
-        }
-      ]
-    },
-    {
-      "id": "thamarassery-ghat-bypass-demand-kerala",
+      "id": "salumber-bal-vivah-mukti-rath",
       "scale": "local",
       "topic": "Community",
       "region": "Asia-Pacific",
-      "city": "Thamarassery Ghat",
+      "city": "Salumber",
+      "country": "India",
+      "state": "Rajasthan",
+      "places": [
+        "Rajasthan",
+        "Salumber district"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 24.14,
+      "lon": 74.05,
+      "title": "A “Bal Vivah Mukti Rath” tours Rajasthan's Salumber district to tackle child marriage",
+      "summary": "A five-day awareness drive against child marriage has been launched in Salumber district under the Beti Bachao Beti Padhao campaign, with a vehicle called the Bal Vivah Mukti Rath, The Hindu reports.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "‘Bal Vivah Mukti Rath’ hits the road in Rajasthan to tackle child marriage",
+          "url": "https://www.thehindu.com/news/national/rajasthan/bal-vivah-mukti-rath-hits-the-road-in-rajasthan-to-tackle-child-marriage/article71768638.ece",
+          "time": "2026-12-02T11:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lbp-canal-farmers-protest",
+      "scale": "local",
+      "topic": "Farming",
+      "region": "Asia-Pacific",
+      "city": "LBP canal ayacut",
+      "country": "India",
+      "state": "Tamil Nadu",
+      "places": [
+        "Tamil Nadu",
+        "Coimbatore"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 11.3,
+      "lon": 77.5,
+      "title": "Farmers on the LBP canal begin an indefinite protest over irrigation water",
+      "summary": "Farmers served by the LBP canal entered a second day of an indefinite protest, The Hindu reports. They want water released for 15 days to save standing crops in the first zone, water for punjai cultivation in the second zone from December 15, and steps to stop illegal water use.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "LBP canal ayacut farmers’ indefinite protest enters second day",
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/lbp-canal-ayacut-farmers-indefinite-protest-enters-second-day/article71768536.ece",
+          "time": "2026-12-02T11:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "saroornagar-lake-restoration",
+      "scale": "local",
+      "topic": "Nature",
+      "region": "Asia-Pacific",
+      "city": "Saroornagar Lake, Hyderabad",
+      "country": "India",
+      "state": "Telangana",
+      "places": [
+        "Hyderabad",
+        "Telangana"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 17.35,
+      "lon": 78.52,
+      "title": "A year of restoration at Hyderabad's Saroornagar lake",
+      "summary": "The Hindu reports that, in one year of restoration work, encroachments around Hyderabad's Saroornagar lake have shrunk its 150.8-acre full tank level area to 71.2 acres.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Hyderabad’s Saroornagar lake restoration in 1 year; Encroachments shrunk 150.8-acre FTL to 71.2 acres",
+          "url": "https://www.thehindu.com/news/cities/Hyderabad/hyderabads-saroornagar-lake-restoration-in-1-year-encroachments-shrunk-1508-acre-ftl-to-712-acres/article71768773.ece",
+          "time": "2026-12-02T11:53:00Z"
+        }
+      ]
+    },
+    {
+      "id": "kattakkada-school-food-poisoning",
+      "scale": "local",
+      "topic": "Health",
+      "region": "Asia-Pacific",
+      "city": "Kattakkada, Thiruvananthapuram",
       "country": "India",
       "state": "Kerala",
       "places": [
         "Kerala",
-        "Keralam"
+        "Thiruvananthapuram"
       ],
       "tz": "Asia/Kolkata",
-      "lat": 11.41,
-      "lon": 75.93,
-      "title": "Calls grow for a bypass as traffic jams persist on Kerala’s Thamarassery Ghat",
-      "summary": "People are calling for a Chippilithode–Maruthilavu–Thalippuzha bypass in Kerala (spelled Keralam by The Hindu) as traffic troubles continue on the Thamarassery Ghat road. The National Highways Authority invited tenders months ago to prepare a detailed project report for the bypass but has not yet picked an agency.",
+      "lat": 8.51,
+      "lon": 77.08,
+      "title": "About 40 schoolchildren near Thiruvananthapuram fall ill after eating chicken biryani",
+      "summary": "About 40 schoolchildren fell ill with suspected food poisoning after eating chicken biryani served at a fundraising event at a school near Kattakkada, The Hindu reports. Police say none of the children is in danger.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Calls grow for Chippilithode-Maruthilavu-Thalippuzha bypass in Keralam as Thamarassery Ghat traffic woes persist",
-          "url": "https://www.thehindu.com/news/national/kerala/calls-grow-for-chippilithode-maruthilavu-thalippuzha-bypass-in-keralam-as-thamarassery-ghat-traffic-woes-persist/article71764977.ece",
-          "time": "2026-12-01T11:51:00Z"
+          "title": "About 40 schoolchildren fall ill in Keralam due to suspected food poisoning after eating chicken biryani",
+          "url": "https://www.thehindu.com/news/national/kerala/about-40-schoolchildren-fall-ill-in-keralam-due-to-suspected-food-poisoning-after-eating-chicken-biryani/article71768723.ece",
+          "time": "2026-12-02T11:00:00Z"
         }
       ]
     },
     {
-      "id": "vijayawada-slum-no-tap-toilet-electricity",
+      "id": "kerala-triplets-sma-crowdfunding",
       "scale": "local",
       "topic": "Community",
       "region": "Asia-Pacific",
-      "city": "Vijayawada",
+      "city": "Kerala",
+      "country": "India",
+      "state": "Kerala",
+      "places": [
+        "Kerala"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 10.85,
+      "lon": 76.27,
+      "title": "Kerala rallies and raises ₹48 crore in 50 days for triplets who need gene therapy",
+      "summary": "A photo and a QR code helped raise [[crore|₹48 crore]] in 50 days for 18-month-old triplets who need [[sma|SMA]] gene therapy, The Indian Express reports.",
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "title": "A photo, a QR code and Rs 48 crore: Keralam rallies behind triplets who needed gene therapy",
+          "url": "https://indianexpress.com/article/india/keralam-crowdfunding-raises-rs-48-crore-in-50-days-for-18-month-old-triplets-with-sma-gene-therapy-10988524/",
+          "time": "2026-12-02T11:48:00Z"
+        }
+      ]
+    },
+    {
+      "id": "panvel-drought-drinking-water-curbs",
+      "scale": "local",
+      "topic": "Weather",
+      "region": "Asia-Pacific",
+      "city": "Panvel",
+      "country": "India",
+      "state": "Maharashtra",
+      "places": [
+        "Maharashtra",
+        "Navi Mumbai"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 18.99,
+      "lon": 73.11,
+      "title": "Panvel bans drinking water for construction and car washing as drought deepens",
+      "summary": "Panvel's civic body has prohibited using drinking water for construction and vehicle washing, The Hindu reports. It says the water crisis is expected to worsen in coming months, and the state government has declared drought in 310 talukas.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Maharashtra drought: Panvel civic body prohibits use of drinking water for construction, vehicle washing",
+          "url": "https://www.thehindu.com/news/national/maharashtra/maharashtra-drought-panvel-civic-body-prohibits-use-of-drinking-water-for-construction-vehicle-washing/article71766583.ece",
+          "time": "2026-12-01T21:33:00Z"
+        }
+      ]
+    },
+    {
+      "id": "yadgir-farm-loan-drought-relief",
+      "scale": "local",
+      "topic": "Farming",
+      "region": "Asia-Pacific",
+      "city": "Yadgir",
+      "country": "India",
+      "state": "Karnataka",
+      "places": [
+        "Karnataka"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 16.77,
+      "lon": 77.14,
+      "title": "Yadgir banks told not to pressure farmers over loans during drought",
+      "summary": "The Zilla Panchayat chief executive in Yadgir has told all banks and branches not to take coercive steps to recover farm loans because of drought and to extend relief to eligible customers under government guidelines, The Hindu reports.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Don’t take coercive steps to recover farm loans in view of drought in Karnataka, banks in Yadgir told",
+          "url": "https://www.thehindu.com/news/national/karnataka/dont-take-coercive-steps-to-recover-farm-loans-in-view-of-drought-in-karnataka-banks-in-yadgir-told/article71765019.ece",
+          "time": "2026-12-02T06:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "teesta-sandbars-farmers-elephants",
+      "scale": "local",
+      "topic": "Nature",
+      "region": "Asia-Pacific",
+      "city": "Teesta River sandbars",
+      "country": "India",
+      "state": "West Bengal",
+      "places": [
+        "West Bengal"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 26.6,
+      "lon": 88.7,
+      "title": "On Teesta River sandbars, migrant farmers and elephants try to share the land",
+      "summary": "In West Bengal, the shifting sandbars of the Teesta River attract both migrant farmers and wild elephants, bringing them close together and sometimes into conflict, Mongabay reports.",
+      "sources": [
+        {
+          "outlet": "Mongabay",
+          "title": "On India’s islands in the stream, farmers and elephants try to get along",
+          "url": "https://news.mongabay.com/short-article/2026/12/on-indias-islands-in-the-stream-farmers-and-elephants-try-to-get-along/",
+          "time": "2026-12-02T09:13:00Z"
+        }
+      ]
+    },
+    {
+      "id": "tripura-civic-polls-bjp-sweep",
+      "scale": "local",
+      "topic": "Politics",
+      "region": "Asia-Pacific",
+      "city": "Tripura",
+      "country": "India",
+      "state": "Tripura",
+      "places": [
+        "Tripura"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 23.84,
+      "lon": 91.28,
+      "title": "The BJP wins 302 of 311 wards in Tripura's civic body elections",
+      "summary": "The BJP is set for a landslide in Tripura's civic body polls, winning 302 of 311 wards, The Indian Express reports.",
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "title": "BJP set for landslide victory in Tripura civic body polls, wins 302 of 311 wards",
+          "url": "https://indianexpress.com/article/india/bjp-victory-tripura-civic-body-elections-wins-total-wards-10987956/",
+          "time": "2026-12-02T08:43:00Z"
+        }
+      ]
+    },
+    {
+      "id": "andhra-foot-and-mouth-vaccination-drive",
+      "scale": "local",
+      "topic": "Farming",
+      "region": "Asia-Pacific",
+      "city": "Andhra Pradesh",
       "country": "India",
       "state": "Andhra Pradesh",
       "places": [
         "Andhra Pradesh"
       ],
       "tz": "Asia/Kolkata",
-      "lat": 16.51,
-      "lon": 80.65,
-      "title": "Over 150 families in a Vijayawada slum have lived without taps, toilets or electricity for 60 years",
-      "summary": "More than 150 families with Tamil roots live in a slum opposite the State Housing Corporation’s headquarters in Vijayawada with no tap, toilet or electricity, The Hindu reports. They finish dinner before dark and their children finish homework before 7 p.m.",
+      "lat": 16.3,
+      "lon": 80.44,
+      "title": "Andhra Pradesh to begin a free foot-and-mouth vaccination drive for livestock on December 4",
+      "summary": "A free foot-and-mouth disease vaccination drive for livestock begins across Andhra Pradesh on December 4, The Hindu reports, with 45,71,100 vaccine doses supplied to all districts under the National Animal Disease Control Programme.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "No tap, no toilet, no electricity: families with Tamil roots left behind in a Vijayawada slum for 60 years",
-          "url": "https://www.thehindu.com/news/cities/Vijayawada/no-tap-no-toilet-no-electricity-families-with-tamil-roots-left-behind-in-a-vijayawada-slum-for-60-years/article71761746.ece",
-          "time": "2026-12-01T09:25:00Z"
+          "title": "Free foot and mouth disease vaccination drive for livestock across Andhra Pradesh from December 4",
+          "url": "https://www.thehindu.com/news/national/andhra-pradesh/free-foot-and-mouth-disease-vaccination-drive-for-livestock-across-andhra-pradesh-from-december-4/article71765432.ece",
+          "time": "2026-12-02T06:11:00Z"
         }
       ]
     },
     {
-      "id": "delhi-november-air-quality-best-in-years",
-      "scale": "local",
-      "topic": "Climate",
-      "region": "Asia-Pacific",
-      "city": "Delhi",
-      "country": "India",
-      "state": "Delhi",
-      "places": [
-        "Delhi"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 28.61,
-      "lon": 77.21,
-      "title": "Delhi’s air in November was its cleanest in several years, the air quality panel says",
-      "summary": "Delhi’s November air quality was the best in the last few years, the Commission for Air Quality Management says, The Hindu reports. The monthly average reading was 299, down from 354 last year.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Air quality this November the best in last few years: CAQM",
-          "url": "https://www.thehindu.com/news/cities/Delhi/air-quality-this-november-the-best-in-last-few-years-caqm/article71761591.ece",
-          "time": "2026-11-30T19:23:00Z"
-        }
-      ]
-    },
-    {
-      "id": "chennai-november-rain-deficit-no-cyclone",
-      "scale": "local",
-      "topic": "Weather",
-      "region": "Asia-Pacific",
-      "city": "Chennai",
-      "country": "India",
-      "state": "Tamil Nadu",
-      "places": [
-        "Tamil Nadu"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 13.08,
-      "lon": 80.27,
-      "title": "Chennai ends November with a 34% rain shortfall and no cyclone in sight",
-      "summary": "Chennai finished November with a 34% rainfall shortfall, the Times of India reports. The India Meteorological Department forecasts below-normal rain and above-normal temperatures for December, with no cyclone in sight.",
-      "sources": [
-        {
-          "outlet": "The Times of India",
-          "title": "Tamil Nadu weather: No cyclone in sight, Chennai faces another month of rain deficit",
-          "url": "https://timesofindia.indiatimes.com/city/chennai/tami-nadu-weahter-no-cyclone-in-sight-chennai-may-face-another-month-of-rain-deficit/articleshow/136312205.cms",
-          "time": "2026-12-01T03:12:00Z"
-        },
-        {
-          "outlet": "The Times of India",
-          "title": "IMD forecasts below-normal Dec rainfall for Chennai, Tamil Nadu",
-          "url": "https://timesofindia.indiatimes.com/city/chennai/imd-forecasts-below-normal-dec-rainfall-for-chennai-tamil-nadu/articleshow/136306879.cms",
-          "time": "2026-12-01T03:17:00Z"
-        }
-      ]
-    },
-    {
-      "id": "adilabad-telangana-cold-snap-9-degrees",
-      "scale": "local",
-      "topic": "Weather",
-      "region": "Asia-Pacific",
-      "city": "Adilabad",
-      "country": "India",
-      "state": "Telangana",
-      "places": [
-        "Telangana",
-        "Hyderabad"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 19.67,
-      "lon": 78.53,
-      "title": "Adilabad shivers at 9.2°C as Telangana’s minimum temperatures fall below normal",
-      "summary": "Adilabad recorded a minimum temperature of 9.2°C on 30 November and Rajendranagar near Hyderabad 9.5°C, The Hindu reports. The India Meteorological Department’s Hyderabad centre expects minimums to stay markedly below normal for the next two days.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Telangana winter 2026 | 9.2°C in Adilabad on November 30; 9.5°C in Rajendranagar",
-          "url": "https://www.thehindu.com/news/national/telangana/telangana-winter-2026-92c-in-adilabad-95c-in-rajendranagar/article71764339.ece",
-          "time": "2026-12-01T09:15:00Z"
-        }
-      ]
-    },
-    {
-      "id": "guruvayur-temple-special-darshan-queue-women",
-      "scale": "local",
-      "topic": "Culture",
-      "region": "Asia-Pacific",
-      "city": "Guruvayur",
-      "country": "India",
-      "state": "Kerala",
-      "places": [
-        "Kerala",
-        "Keralam"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 10.59,
-      "lon": 76.04,
-      "title": "Guruvayur Temple opens a special darshan queue for women",
-      "summary": "A special queue for women opened at Guruvayur Temple in Kerala, The Hindu reports. Hundreds of women used it in the first hour, and mothers with children under five are also eligible.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Special darshan queue for women opens at Keralam’s Guruvayur Temple",
-          "url": "https://www.thehindu.com/news/national/kerala/special-darshan-queue-for-women-opens-at-guruvayur-temple/article71764943.ece",
-          "time": "2026-12-01T11:44:00Z"
-        }
-      ]
-    },
-    {
-      "id": "rameswaram-ornamental-tarantula-highway",
-      "scale": "local",
-      "topic": "Nature",
-      "region": "Asia-Pacific",
-      "city": "Rameswaram",
-      "country": "India",
-      "state": "Tamil Nadu",
-      "places": [
-        "Tamil Nadu"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 9.29,
-      "lon": 79.31,
-      "title": "A new highway threatens a critically endangered tarantula in Rameswaram",
-      "summary": "A highway road endangers the Rameshwaram ornamental tarantula, which is listed as critically endangered on the IUCN Red List and is already on the verge of extinction, The Hindu reports.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "A highway endangers ornamental tarantula already on the verge of extinction in Rameswaram",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/a-highway-road-endangers-ornamental-tarantula-already-on-the-verge-of-extinction-in-rameswaram/article71715662.ece",
-          "time": "2026-12-01T10:15:00Z"
-        }
-      ]
-    },
-    {
-      "id": "mumbai-bmc-open-space-policy-mayor",
-      "scale": "local",
-      "topic": "Politics",
-      "region": "Asia-Pacific",
-      "city": "Mumbai",
-      "country": "India",
-      "state": "Maharashtra",
-      "places": [
-        "Maharashtra"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 19.08,
-      "lon": 72.88,
-      "title": "Mumbai’s mayor asks for an open space policy within 60 days",
-      "summary": "BMC Mayor Ritu Tawde has asked for Mumbai’s open space policy to be presented within 60 days, The Hindu reports. Under the policy, the municipal corporation would take full control of gardens and sports grounds.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Present open space policy within 60 days: BMC Mayor Ritu Tawde",
-          "url": "https://www.thehindu.com/news/cities/mumbai/present-open-space-policy-within-60-days-bmc-mayor-ritu-tawde/article71763638.ece",
-          "time": "2026-12-01T02:58:00Z"
-        }
-      ]
-    },
-    {
-      "id": "tonga-kava-carwash-restrictions-drought",
-      "scale": "local",
-      "topic": "Weather",
-      "region": "Asia-Pacific",
-      "city": "Nuku’alofa",
-      "country": "Tonga",
-      "tz": "Pacific/Tongatapu",
-      "lat": -21.14,
-      "lon": -175.2,
-      "title": "Tonga restricts kava gatherings and car-washing as drought worsens",
-      "summary": "Tonga’s government has announced restrictions on kava gatherings and car-washing, with nationwide water use under tight monitoring as an [[el-nino|El Niño]] drought worsens, RNZ reports.",
-      "sources": [
-        {
-          "outlet": "RNZ",
-          "title": "Tonga restricts kava gatherings, car-washing as El Niño drought worsens",
-          "url": "https://www.rnz.co.nz/news/pacific/2903957/tonga-restricts-kava-gatherings-car-washing-as-el-nino-drought-worsens",
-          "time": "2026-11-30T02:59:00Z"
-        }
-      ]
-    },
-    {
-      "id": "chambri-lakes-png-drought-waterways",
-      "scale": "local",
-      "topic": "Climate",
-      "region": "Asia-Pacific",
-      "city": "Kandinge village, East Sepik",
-      "country": "Papua New Guinea",
-      "state": "East Sepik",
-      "places": [
-        "East Sepik"
-      ],
-      "tz": "Pacific/Port_Moresby",
-      "lat": -4.3,
-      "lon": 143.2,
-      "title": "Drought dries up the waterways at the heart of life for Papua New Guinea’s Chambri people",
-      "summary": "Drought has dried up waterways that the Chambri people of East Sepik depend on, Mongabay reports. Jeremiah, a local environmentalist and farmer from Kandinge village, says residents can no longer easily reach the neighbouring community of Timbun.",
-      "sources": [
-        {
-          "outlet": "Mongabay",
-          "title": "Drought dries up waterways at the heart of life for Papua New Guinea’s Chambri people",
-          "url": "https://news.mongabay.com/2026/11/drought-dries-up-waterways-at-the-heart-of-life-for-papua-new-guineas-chambri-people/",
-          "time": "2026-11-30T06:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "kok-river-thailand-farmers-toxic-pollution",
-      "scale": "local",
-      "topic": "Nature",
-      "region": "Asia-Pacific",
-      "city": "Kok River",
-      "country": "Thailand",
-      "places": [
-        "Myanmar"
-      ],
-      "tz": "Asia/Bangkok",
-      "lat": 20.0,
-      "lon": 99.8,
-      "title": "Farmers shun Thailand’s Kok River over toxic pollution",
-      "summary": "Farmers are avoiding the Kok River in northern Thailand because of toxic pollution, the Straits Times reports. Toxic chemicals, allegedly from mining across the border in Myanmar, have poisoned the water.",
-      "sources": [
-        {
-          "outlet": "The Straits Times",
-          "title": "Farmers shun Thailand’s Kok River over toxic pollution",
-          "url": "https://www.straitstimes.com/asia/se-asia/farmers-shun-thailands-kok-river-over-toxic-pollution",
-          "time": "2026-12-01T10:02:00Z"
-        }
-      ]
-    },
-    {
-      "id": "gulmi-syangja-bridge-unfinished-14-years",
+      "id": "ashok-nagar-food-street-chennai",
       "scale": "local",
       "topic": "Community",
       "region": "Asia-Pacific",
-      "city": "Gulmi–Syangja",
-      "country": "Nepal",
+      "city": "Ashok Nagar, Chennai",
+      "country": "India",
+      "state": "Tamil Nadu",
       "places": [
-        "Gulmi",
-        "Syangja"
+        "Chennai",
+        "Tamil Nadu"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 13.04,
+      "lon": 80.21,
+      "title": "Chennai's Ashok Nagar 11th Avenue may become a “healthy and hygienic food street”",
+      "summary": "Ashok Nagar 11th Avenue is likely to become the city's “Healthy and Hygienic Food Street”, The Hindu reports, with hand washing, safe drinking water, toilets, proper flooring, dustbins and waste disposal planned.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Ashok Nagar 11th Avenue likely to be city’s ‘Healthy and Hygienic Food Street’",
+          "url": "https://www.thehindu.com/news/cities/chennai/ashok-nagar-11th-avenue-likely-to-be-citys-healthy-and-hygienic-food-street/article71765644.ece",
+          "time": "2026-12-01T18:58:00Z"
+        }
+      ]
+    },
+    {
+      "id": "pichavaram-electric-boats",
+      "scale": "local",
+      "topic": "Nature",
+      "region": "Asia-Pacific",
+      "city": "Pichavaram mangroves",
+      "country": "India",
+      "state": "Tamil Nadu",
+      "places": [
+        "Tamil Nadu"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 11.43,
+      "lon": 79.78,
+      "title": "Pichavaram mangrove boat rides to go greener with five electric boats",
+      "summary": "The Tamil Nadu government has sanctioned ₹2 crore to buy five electric boats for rides in the Pichavaram mangroves, The Times of India reports.",
+      "sources": [
+        {
+          "outlet": "The Times of India",
+          "title": "Boat rides along Pichavaram mangroves to get greener as govt sanctions ₹2 crore to buy 5 electric boats",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/boat-rides-along-pichavaram-mangroves-to-get-greener-as-govt-sanctions-2-crore-to-buy-5-electric-boats/articleshow/136345677.cms",
+          "time": "2026-12-02T00:14:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bandipur-school-bus-crash-nepal",
+      "scale": "local",
+      "topic": "Community",
+      "region": "Asia-Pacific",
+      "city": "Bandipur, Tanahun",
+      "country": "Nepal",
+      "state": "Gandaki Province",
+      "places": [
+        "Tanahun",
+        "Kathmandu"
       ],
       "tz": "Asia/Kathmandu",
-      "lat": 27.95,
-      "lon": 83.45,
-      "title": "A Nepal bridge between Gulmi and Syangja is still unfinished after 14 years",
-      "summary": "The Gulmi–Syangja bridge is 83 percent complete after 14 years, the Kathmandu Post reports. A decade-long wait for approval of a revised foundation design held up the Rs205.3 million project.",
+      "lat": 27.94,
+      "lon": 84.41,
+      "title": "One student dies and 11 are hurt as a school-trip bus overturns in Nepal",
+      "summary": "A bus carrying students and teachers from a Kathmandu school overturned on an inner road in Tanahun district on Wednesday afternoon, killing one student and injuring 11, the Kathmandu Post reports.",
       "sources": [
         {
           "outlet": "The Kathmandu Post",
-          "title": "Design delay leaves Gulmi-Syangja bridge unfinished after 14 years",
-          "url": "https://kathmandupost.com/national/2026/12/01/design-delay-leaves-gulmi-syangja-bridge-unfinished-after-14-years",
-          "time": "2026-12-01T08:00:00Z"
+          "title": "One student killed, 11 injured in school trip bus crash in Bandipur",
+          "url": "https://kathmandupost.com/gandaki-province/2026/12/02/one-student-killed-11-injured-in-school-trip-bus-crash-in-bandipur",
+          "time": "2026-12-02T10:00:00Z"
         }
       ]
     },
     {
-      "id": "can-gio-vung-tau-sea-crossing-lotus-structures",
+      "id": "lumbini-leprosy-cases-rise",
       "scale": "local",
-      "topic": "Culture",
+      "topic": "Health",
       "region": "Asia-Pacific",
-      "city": "Can Gio, Ho Chi Minh City",
-      "country": "Vietnam",
+      "city": "Lumbini Province",
+      "country": "Nepal",
+      "state": "Lumbini Province",
       "places": [
-        "Ho Chi Minh City",
-        "Vung Tau"
+        "Banke",
+        "Rupandehi",
+        "Kapilvastu"
       ],
-      "tz": "Asia/Ho_Chi_Minh",
-      "lat": 10.41,
-      "lon": 106.95,
-      "title": "Giant lotus-shaped structures rise along Vietnam’s first bridge-and-tunnel sea crossing",
-      "summary": "Lotus-shaped structures are rising along the Can Gio–Vung Tau sea crossing in Ho Chi Minh City, VnExpress reports. The crossing stretches more than 14 km, and the lotus flower inspired the design of its navigation bridge section and tunnel portals.",
+      "tz": "Asia/Kathmandu",
+      "lat": 27.7,
+      "lon": 83.4,
+      "title": "Leprosy cases are rising across Nepal's Lumbini Province",
+      "summary": "All 12 districts of Lumbini Province have reported leprosy cases, with Banke, Rupandehi and Kapilvastu each recording more than 100, the Kathmandu Post reports.",
       "sources": [
         {
-          "outlet": "VnExpress International",
-          "title": "Giant lotus-shaped structures rise along Vietnam's first bridge-and-tunnel sea crossing",
-          "url": "https://e.vnexpress.net/photo/traffic/giant-lotus-shaped-structures-rise-along-vietnams-first-bridge-and-tunnel-sea-crossing-5151011.html",
-          "time": "2026-12-01T10:24:00Z"
+          "outlet": "The Kathmandu Post",
+          "title": "Leprosy cases rise across Lumbini Province",
+          "url": "https://kathmandupost.com/province-no-5/2026/12/02/leprosy-cases-rise-across-lumbini-province",
+          "time": "2026-12-02T09:00:00Z"
         }
       ]
     },
     {
-      "id": "karachi-baloch-colony-collapse-builder-bail",
+      "id": "sindh-adb-water-sanitation-loan",
       "scale": "local",
-      "topic": "Community",
+      "topic": "Health",
       "region": "Asia-Pacific",
-      "city": "Baloch Colony, Karachi",
+      "city": "Sindh",
       "country": "Pakistan",
       "state": "Sindh",
       "places": [
         "Sindh"
       ],
       "tz": "Asia/Karachi",
-      "lat": 24.87,
-      "lon": 67.05,
-      "title": "Karachi builder gets 10-day protective bail after a building collapse that killed 16",
-      "summary": "The Sindh High Court has granted 10 days’ protective bail to builder Zeeshan Aslam after an under-construction building collapsed in Karachi’s Baloch Colony last week, Dawn reports. Sixteen people were killed.",
+      "lat": 25.9,
+      "lon": 68.5,
+      "title": "A $150m ADB loan will improve water and sanitation in 10 Sindh districts",
+      "summary": "The Asian Development Bank approved a $150 million concessional loan to improve rural water supply, sanitation and hygiene for about 1.5 million people in 10 districts of Sindh, Dawn reports.",
       "sources": [
         {
           "outlet": "Dawn",
-          "title": "Baloch Colony building collapse: SHC grants 10-day protective bail to builder",
-          "url": "https://www.dawn.com/news/2048339/baloch-colony-building-collapse-shc-grants-10-day-protective-bail-to-builder",
-          "time": "2026-12-01T11:40:00Z"
+          "title": "ADB approves $150m concessional loan to help improve water supply, sanitation in 10 Sindh districts",
+          "url": "https://www.dawn.com/news/2048543/adb-approves-150m-concessional-loan-to-help-improve-water-supply-sanitation-in-10-sindh-districts",
+          "time": "2026-12-02T11:04:00Z"
         }
       ]
     },
     {
-      "id": "khyber-polio-case-2026-tally-11",
+      "id": "netherby-grassfire-victoria",
       "scale": "local",
-      "topic": "Health",
+      "topic": "Weather",
       "region": "Asia-Pacific",
-      "city": "Khyber district",
-      "country": "Pakistan",
-      "state": "Khyber Pakhtunkhwa",
-      "places": [
-        "Khyber Pakhtunkhwa"
-      ],
-      "tz": "Asia/Karachi",
-      "lat": 33.9,
-      "lon": 71.2,
-      "title": "A new polio case in Khyber district brings Pakistan’s 2026 tally to 11",
-      "summary": "Pakistan’s polio emergency centre has confirmed another case of wild poliovirus type 1 in Khyber district of Khyber Pakhtunkhwa, Dawn reports. It takes the national count for 2026 to 11.",
-      "sources": [
-        {
-          "outlet": "Dawn",
-          "title": "Fresh polio case from KP’s Khyber district takes nationwide tally for 2026 to 11",
-          "url": "https://www.dawn.com/news/2048312/fresh-polio-case-from-kps-khyber-district-takes-nationwide-tally-for-2026-to-11",
-          "time": "2026-12-01T08:05:00Z"
-        }
-      ]
-    },
-    {
-      "id": "great-barrier-reef-coral-spawn-before-el-nino",
-      "scale": "local",
-      "topic": "Nature",
-      "region": "Asia-Pacific",
-      "city": "Great Barrier Reef",
+      "city": "Netherby, Victoria",
       "country": "Australia",
-      "state": "Queensland",
-      "places": [
-        "Queensland"
-      ],
-      "tz": "Australia/Brisbane",
-      "lat": -18.29,
-      "lon": 147.7,
-      "title": "Scientists and traditional owners record coral spawn on the Great Barrier Reef ahead of an expected El Niño",
-      "summary": "Conservationists, scientists and traditional owners are gathering data during the reef’s annual coral spawn, ahead of an expected [[el-nino|El Niño]]-driven decline, ABC reports.",
+      "state": "Victoria",
+      "tz": "Australia/Melbourne",
+      "lat": -35.9,
+      "lon": 141.5,
+      "title": "A grassfire near Netherby, in western Victoria, has burned more than 1,175 hectares",
+      "summary": "About 120 volunteer firefighters are responding to a grassfire outside the township of Netherby that has burned more than 1,175 hectares, ABC reports. It was likely sparked during harvest operations.",
       "sources": [
         {
           "outlet": "ABC News",
-          "title": "Researchers capture Great Barrier Reef coral spawn data ahead of Super El Niño",
-          "url": "https://www.abc.net.au/news/2026-12-01/scientists-monitor-great-barrier-reef-coral-spawn/107448024",
-          "time": "2026-12-01T06:31:00Z"
+          "title": "Grassfire near western Victorian town likely sparked during harvest operations",
+          "url": "https://www.abc.net.au/news/2026-12-02/grassfire-burning-near-netherby/107453500",
+          "time": "2026-12-02T06:58:00Z"
         }
       ]
     },
     {
-      "id": "montreal-property-tax-hike-cut-6-5",
+      "id": "burnie-health-hub-tasmania",
       "scale": "local",
-      "topic": "Politics",
+      "topic": "Health",
+      "region": "Asia-Pacific",
+      "city": "Burnie, Tasmania",
+      "country": "Australia",
+      "state": "Tasmania",
+      "tz": "Australia/Hobart",
+      "lat": -41.06,
+      "lon": 145.91,
+      "title": "Two brothers' dream of a one-stop health hub opens in north-west Tasmania",
+      "summary": "The dream of two Tasmanian brothers, both health professionals, to turn an unused university campus into a health hub for their north-west community has become a reality, ABC reports.",
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "title": "Brothers' dream of a one-stop shop for health becomes reality",
+          "url": "https://www.abc.net.au/news/2026-12-02/albanese-rockliff-burnie-health-hub-medical-services-centre/107450592",
+          "time": "2026-12-02T07:26:00Z"
+        }
+      ]
+    },
+    {
+      "id": "fiji-rugby-halts-daytime-training-drought",
+      "scale": "local",
+      "topic": "Weather",
+      "region": "Asia-Pacific",
+      "city": "Fiji",
+      "country": "Fiji",
+      "tz": "Pacific/Fiji",
+      "lat": -17.71,
+      "lon": 178.07,
+      "title": "Fiji Rugby halts daytime outdoor training because of El Niño drought",
+      "summary": "Fiji Rugby has stopped outdoor training between 10am and 4pm for all teams and programmes because of the [[el-nino|El Niño]] drought, RNZ reports.",
+      "sources": [
+        {
+          "outlet": "RNZ",
+          "title": "Fiji Rugby halts daytime outdoor training due to El Niño drought",
+          "url": "https://www.rnz.co.nz/news/pacific/2939557/fiji-rugby-halts-daytime-outdoor-training-due-to-el-nino-drought",
+          "time": "2026-12-01T20:25:00Z"
+        }
+      ]
+    },
+    {
+      "id": "chinese-village-online-produce-market",
+      "scale": "local",
+      "topic": "Farming",
+      "region": "Asia-Pacific",
+      "city": "Southwestern China",
+      "country": "China",
+      "tz": "Asia/Shanghai",
+      "lat": null,
+      "lon": null,
+      "title": "A woman who left her city job helps her village's elderly farmers sell $1.2m of produce online",
+      "summary": "A woman in southwestern China who moved back to her home village after losing her city job now helps its elderly farmers sell more than 8 million yuan (US$1.2 million) of produce a year online, VnExpress reports.",
+      "sources": [
+        {
+          "outlet": "VnExpress International",
+          "title": "Chinese woman turns village of elderly farmers into $1.2M online market",
+          "url": "https://e.vnexpress.net/news/news/chinese-woman-turns-village-of-elderly-farmers-into-1-2m-online-market-5150990.html",
+          "time": "2026-12-01T08:35:00Z"
+        }
+      ]
+    },
+    {
+      "id": "nunavik-seal-hunt-program",
+      "scale": "local",
+      "topic": "Health",
       "region": "Americas",
-      "city": "Montreal",
+      "city": "Kuujjuaq, Nunavik",
       "country": "Canada",
       "state": "Quebec",
       "places": [
-        "Quebec"
+        "Quebec",
+        "Nunavik"
       ],
       "tz": "America/Toronto",
-      "lat": 45.5,
-      "lon": -73.57,
-      "title": "Montreal’s mayor cuts a proposed property tax rise to 6.5% after backlash",
-      "summary": "Montreal Mayor Soraya Martinez Ferrada has cut a proposed property tax increase from 9.8 per cent to 6.5 per cent, CBC reports, saying she heard the concerns of residents, organisations and her own caucus.",
+      "lat": 58.1,
+      "lon": -68.4,
+      "title": "Traditional seal hunts help Inuit youth in northern Quebec cope with a mental health crisis",
+      "summary": "An on-the-land programme in Nunavik led by the non-profit Saqijuq is bringing participants back to traditional activities such as seal hunting at a time when the region faces a mental health crisis, CBC reports.",
       "sources": [
         {
           "outlet": "CBC News",
-          "title": "Montreal mayor reduces property tax hike to 6.5% after backlash",
-          "url": "https://www.cbc.ca/news/canada/montreal/montreal-mayor-property-tax-9.7442740?cmp=rss",
-          "time": "2026-12-01T01:04:00Z"
+          "title": "How traditional seal hunts are helping fight the mental health crisis in northern Quebec",
+          "url": "https://www.cbc.ca/news/canada/montreal/saqijuq-kuujjuaq-on-the-land-program-inuit-youth-hunting-tradition-9.7436086?cmp=rss",
+          "time": "2026-12-02T09:00:00Z"
         }
       ]
     },
     {
-      "id": "texas-rural-justice-initiative-legal-aid",
+      "id": "whitefield-nh-rural-libraries",
+      "scale": "local",
+      "topic": "Community",
+      "region": "Americas",
+      "city": "Whitefield, New Hampshire",
+      "country": "United States",
+      "state": "New Hampshire",
+      "tz": "America/New_York",
+      "lat": 44.37,
+      "lon": -71.61,
+      "title": "A New Hampshire town lost its town hall and now relies on a library for gathering space",
+      "summary": "The Daily Yonder reports that Whitefield lost one of its few large gathering spaces when its condemned historic town hall was torn down in 2013. It argues that rural libraries need more support than pop-culture attention can provide.",
+      "sources": [
+        {
+          "outlet": "The Daily Yonder",
+          "title": "Heated Rivalry and Dolly Parton Can’t Save Rural Libraries on Their Own",
+          "url": "https://dailyyonder.com/heated-rivalry-and-dolly-parton-cant-save-rural-libraries-on-their-own/2026/12/02/",
+          "time": "2026-12-02T11:00:00Z"
+        }
+      ]
+    },
+    {
+      "id": "texas-rural-justice-initiative",
       "scale": "local",
       "topic": "Community",
       "region": "Americas",
       "city": "Rural Texas",
       "country": "United States",
       "state": "Texas",
-      "places": [
-        "Texas"
-      ],
       "tz": "America/Chicago",
       "lat": 31.0,
-      "lon": -99.9,
-      "title": "Seven Texas legal aid groups team up to reach rural communities",
-      "summary": "Seven Texas legal aid organisations have launched the Rural Justice Initiative, with $26.7 million in first-year funding set up by the Supreme Court of Texas, The Daily Yonder reports. It aims to widen access to civil legal help in rural areas.",
+      "lon": -100.0,
+      "title": "Seven Texas legal aid groups join forces to reach rural communities",
+      "summary": "Seven Texas legal aid organisations have launched the Rural Justice Initiative to expand civil legal services and build lasting legal infrastructure in rural communities across the state, The Daily Yonder reports.",
       "sources": [
         {
           "outlet": "The Daily Yonder",
@@ -1625,468 +1759,426 @@
       ]
     },
     {
-      "id": "mexico-highlands-snow-weekend",
-      "scale": "local",
-      "topic": "Weather",
-      "region": "Americas",
-      "city": "Durango",
-      "country": "Mexico",
-      "state": "Durango",
-      "places": [
-        "Colima",
-        "Nuevo León",
-        "Mexico City"
-      ],
-      "tz": "America/Mexico_City",
-      "lat": 24.02,
-      "lon": -104.67,
-      "title": "Snow falls on highlands in Durango, Colima, México state and Nuevo León",
-      "summary": "Snow covered highlands in Durango, Colima, México state and Nuevo León over the weekend, and even the highest parts of Mexico City saw flakes, Mexico News Daily reports.",
-      "sources": [
-        {
-          "outlet": "Mexico News Daily",
-          "title": "What parts of Mexico saw snow over the weekend?",
-          "url": "https://mexiconewsdaily.com/news/what-parts-mexico-snow-over-weekend/",
-          "time": "2026-11-30T20:10:00Z"
-        }
-      ]
-    },
-    {
-      "id": "zapatistas-pilgrimage-mothers-searching-missing",
-      "scale": "local",
-      "topic": "Community",
-      "region": "Americas",
-      "city": "Chiapas",
-      "country": "Mexico",
-      "state": "Chiapas",
-      "places": [
-        "Mexico City"
-      ],
-      "tz": "America/Mexico_City",
-      "lat": 16.75,
-      "lon": -93.1,
-      "title": "Zapatistas set out on a pilgrimage to Mexico City to support mothers searching for the missing",
-      "summary": "The Zapatista Army of National Liberation, known for autonomous communities built on collective decision-making, has begun a pilgrimage to Mexico City to support mothers searching for missing relatives, Mexico News Daily reports. It comes a month before the 33rd anniversary of the group’s uprising.",
-      "sources": [
-        {
-          "outlet": "Mexico News Daily",
-          "title": "Zapatistas embark on pilgrimage to Mexico City to support mothers searching for the missing",
-          "url": "https://mexiconewsdaily.com/news/zapatistas-pilgrimage-searching-mothers/",
-          "time": "2026-11-30T22:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "atacama-giant-french-athletes-detained",
-      "scale": "local",
-      "topic": "Culture",
-      "region": "Americas",
-      "city": "Atacama Desert, Tarapacá",
-      "country": "Chile",
-      "state": "Tarapacá",
-      "places": [
-        "Atacama Desert",
-        "France"
-      ],
-      "tz": "America/Santiago",
-      "lat": -19.9,
-      "lon": -69.5,
-      "title": "Chile detains 14 French athletes over possible damage at the Atacama Giant",
-      "summary": "Chilean authorities have detained 14 French athletes accused of entering a protected archaeological site in the Atacama Desert, the BBC and Colombia One report. The site holds the Atacama Giant, a [[geoglyph|geoglyph]] thought to be 600 to 1,000 years old.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Chile arrests 14 French athletes for allegedly desecrating archaeological site",
-          "url": "https://www.bbc.co.uk/news/articles/cwe9kdjzex99o?at_medium=RSS&at_campaign=rss",
-          "time": "2026-11-30T06:29:00Z"
-        },
-        {
-          "outlet": "Colombia One",
-          "title": "Chile Detains 14 French Athletes Over Possible Damage to Atacama Archaeological Site",
-          "url": "https://colombiaone.com/2026/11/30/chile-french-athletes-atacama-desert-giant-tarapaca-geoglyph/",
-          "time": "2026-11-30T22:45:00Z"
-        }
-      ]
-    },
-    {
-      "id": "pointe-au-chien-oyster-reef-restoration",
+      "id": "monarch-butterflies-survive-early-snow",
       "scale": "local",
       "topic": "Nature",
       "region": "Americas",
-      "city": "Pointe-au-Chien, Louisiana",
-      "country": "United States",
-      "state": "Louisiana",
-      "places": [
-        "Louisiana"
-      ],
-      "tz": "America/Chicago",
-      "lat": 29.4,
-      "lon": -90.5,
-      "title": "In a Louisiana fishing community, small projects are bringing oyster reefs back",
-      "summary": "In Pointe-au-Chien, a coastal fishing community in Louisiana, families once crushed oyster shells and mixed them into the mud walls of their palmetto huts, Mongabay reports. Small community projects there are now helping to restore lost oyster reefs.",
+      "city": "Monarch winter reserves",
+      "country": "Mexico",
+      "tz": "America/Mexico_City",
+      "lat": 19.6,
+      "lon": -100.3,
+      "title": "Monarch butterflies in Mexico mostly survived an early winter storm",
+      "summary": "Mexico's protected areas commission says only a small minority of monarchs failed to withstand the early snow, Mexico News Daily reports. Logging, invasive farming and spraying continue to threaten the butterflies.",
       "sources": [
         {
-          "outlet": "Mongabay",
-          "title": "Small community projects are helping bring the world’s lost oyster reefs back",
-          "url": "https://news.mongabay.com/2026/12/small-community-projects-are-helping-bring-the-worlds-lost-oyster-reefs-back/",
-          "time": "2026-12-01T09:30:00Z"
+          "outlet": "Mexico News Daily",
+          "title": "Monarch butterflies, settled into their Mexican winter homes, survived the early snow mostly unscathed",
+          "url": "https://mexiconewsdaily.com/news/monarch-butterflies-survived-early-snow-mostly-unscathed/",
+          "time": "2026-12-01T22:28:00Z"
         }
       ]
     },
     {
-      "id": "hull-auction-house-mortar-round-evacuation",
+      "id": "baja-california-el-nino-rain-alert",
+      "scale": "local",
+      "topic": "Weather",
+      "region": "Americas",
+      "city": "Baja California",
+      "country": "Mexico",
+      "state": "Baja California",
+      "places": [
+        "Tijuana"
+      ],
+      "tz": "America/Tijuana",
+      "lat": 30.8,
+      "lon": -115.3,
+      "title": "Baja California is on alert for heavy rain, high winds and rough seas",
+      "summary": "Baja California is on alert as El Niño brings heavy rain, high winds and rough seas, Mexico News Daily reports. If the forecast holds, two days of rain would equal the region's average annual rainfall of 230 to 260 millimetres.",
+      "sources": [
+        {
+          "outlet": "Mexico News Daily",
+          "title": "Baja California on alert as El Niño brings heavy rain, high winds and rough seas",
+          "url": "https://mexiconewsdaily.com/news/baja-california-rain-el-nino/",
+          "time": "2026-12-01T17:14:00Z"
+        }
+      ]
+    },
+    {
+      "id": "santarem-indigenous-air-pollution-alerts",
+      "scale": "local",
+      "topic": "Health",
+      "region": "Americas",
+      "city": "Santarém, Pará",
+      "country": "Brazil",
+      "state": "Pará",
+      "places": [
+        "Pará"
+      ],
+      "tz": "America/Belem",
+      "lat": -2.44,
+      "lon": -54.71,
+      "title": "Air pollution alerts are being introduced in Brazil's Indigenous villages",
+      "summary": "Air pollution alerts are being introduced in Brazil's Indigenous villages, Agência Brasil reports. The problem, which can irritate eyes and throats and worsen asthma, affects residents of cities such as Santarém in Pará state because of forest fires.",
+      "sources": [
+        {
+          "outlet": "Agência Brasil",
+          "title": "Air pollution alerts being introduced in Brazil’s indigenous villages",
+          "url": "https://agenciabrasil.ebc.com.br/en/saude/noticia/2026-12/air-pollution-alerts-being-introduced-brazils-indigenous-villages",
+          "time": "2026-12-01T13:35:00Z"
+        }
+      ]
+    },
+    {
+      "id": "athens-students-refugee-housing-estate",
       "scale": "local",
       "topic": "Community",
       "region": "Europe",
-      "city": "Hull",
-      "country": "United Kingdom",
-      "state": "England",
-      "places": [
-        "England"
-      ],
-      "tz": "Europe/London",
-      "lat": 53.74,
-      "lon": -0.33,
-      "title": "A mortar round found at a Hull auction house prompts an evacuation",
-      "summary": "A projectile found among goods at an auction house in Hull during a property clearance prompted an evacuation, the BBC reports.",
+      "city": "Greece",
+      "country": "Greece",
+      "tz": "Europe/Athens",
+      "lat": 37.98,
+      "lon": 23.73,
+      "title": "Greek students move into a century-old refugee housing estate as rents soar",
+      "summary": "A century-old refugee housing estate in Greece is coming back to life as students, priced out by soaring rents, become its new tenants, Al Jazeera reports.",
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Bric-a-brac mortar round prompts evacuation",
-          "url": "https://www.bbc.co.uk/news/articles/c9x2edyrjv6ko?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T11:08:00Z"
+          "outlet": "Al Jazeera",
+          "title": "Greek students solve housing problems by becoming ‘refugees’",
+          "url": "https://www.aljazeera.com/news/2026/12/2/greece-housing-challenges-students?traffic_source=rss",
+          "time": "2026-12-02T10:02:00Z"
         }
       ]
     },
     {
-      "id": "didcot-power-station-collapse-charges",
+      "id": "barcelona-building-fire",
       "scale": "local",
       "topic": "Community",
       "region": "Europe",
-      "city": "Didcot",
-      "country": "United Kingdom",
-      "state": "England",
+      "city": "Near Barcelona",
+      "country": "Spain",
+      "state": "Catalonia",
       "places": [
-        "Oxfordshire",
-        "England"
+        "Catalonia"
       ],
-      "tz": "Europe/London",
-      "lat": 51.62,
-      "lon": -1.26,
-      "title": "Charges announced over the fatal 2016 Didcot Power Station collapse",
-      "summary": "Charges have been brought over the fatal collapse of Didcot Power Station’s boiler house in 2016, the BBC reports. The A plant had been set for demolition when it came down.",
+      "tz": "Europe/Madrid",
+      "lat": 41.39,
+      "lon": 2.17,
+      "title": "A residential building fire near Barcelona kills at least four",
+      "summary": "At least four people were killed and 11 injured in a fire in a residential building near Barcelona, Catalonia's regional fire service said on Wednesday, Reuters reports via Daily Maverick.",
       "sources": [
         {
-          "outlet": "BBC News",
-          "title": "Charges over fatal Didcot Power Station collapse",
-          "url": "https://www.bbc.co.uk/news/articles/cqlykdg89g4jo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T12:05:00Z"
+          "outlet": "Daily Maverick",
+          "title": "At least 4 killed, 11 injured in building fire near Spain’s Barcelona",
+          "url": "https://www.dailymaverick.co.za/article/2026-12-02-at-least-4-killed-11-injured-in-building-fire-near-spains-barcelona/",
+          "time": "2026-12-02T11:35:00Z"
         }
       ]
     },
     {
-      "id": "new-brighton-tollemache-street-tesco-christmas-ad",
-      "scale": "local",
-      "topic": "Culture",
-      "region": "Europe",
-      "city": "New Brighton",
-      "country": "United Kingdom",
-      "state": "England",
-      "places": [
-        "Wirral",
-        "England"
-      ],
-      "tz": "Europe/London",
-      "lat": 53.43,
-      "lon": -3.04,
-      "title": "A New Brighton street is the backdrop for a Tesco Christmas advert",
-      "summary": "Residents of Tollemache Street in New Brighton say Tesco chose their street for its Christmas ad, the BBC reports. The street has also been used as a backdrop for a Batman spin-off film.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "'Tesco chose our street for its Christmas ad'",
-          "url": "https://www.bbc.co.uk/news/articles/cvy0e8j6l73zo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T08:22:00Z"
-        }
-      ]
-    },
-    {
-      "id": "crete-migrant-arrivals-weekend-2000",
+      "id": "durham-christmas-tree-removal-charge",
       "scale": "local",
       "topic": "Politics",
       "region": "Europe",
-      "city": "Crete",
-      "country": "Greece",
-      "tz": "Europe/Athens",
-      "lat": 35.24,
-      "lon": 24.81,
-      "title": "About 2,000 migrants reach Crete by boat in a weekend, Greek officials say",
-      "summary": "About 2,000 migrants arrived in Crete by boat since Friday, Greek officials say, the BBC reports. Greece’s migration minister called it the most difficult weekend of the year.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "About 2,000 migrants arrive in Crete by boat since Friday, Greek officials say",
-          "url": "https://www.bbc.co.uk/news/articles/c60rk0kgxklzo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-11-29T17:36:00Z"
-        }
-      ]
-    },
-    {
-      "id": "chelmsford-first-test-match-ireland-bangladesh",
-      "scale": "local",
-      "topic": "Culture",
-      "region": "Europe",
-      "city": "Chelmsford",
+      "city": "County Durham",
       "country": "United Kingdom",
       "state": "England",
       "places": [
-        "Essex",
         "England"
       ],
       "tz": "Europe/London",
-      "lat": 51.73,
-      "lon": 0.48,
-      "title": "Chelmsford will host Test cricket for the first time",
-      "summary": "Essex’s Ambassador Cruise Line Ground in Chelmsford will host a one-off Test match between Ireland and Bangladesh next year, the BBC reports. It will be the first Test played at the ground.",
+      "lat": 54.78,
+      "lon": -1.57,
+      "title": "Durham County Council will charge £10 to remove Christmas trees",
+      "summary": "Durham County Council says it faces “significant challenges” and needs help covering costs, so Christmas tree removals will cost £10, the BBC reports.",
       "sources": [
         {
           "outlet": "BBC News",
-          "title": "Chelmsford to host Test match cricket for first time",
-          "url": "https://www.bbc.co.uk/sport/cricket/articles/cm0evxdrvvqqo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-01T09:05:00Z"
+          "title": "Christmas tree removals to cost £10, council says",
+          "url": "https://www.bbc.co.uk/news/articles/c6m2588dy8vgo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T09:01:00Z"
         }
       ]
     },
     {
-      "id": "dubai-residency-visas-whatsapp-december-7",
+      "id": "community-pub-ten-years",
       "scale": "local",
-      "topic": "Tech",
+      "topic": "Community",
+      "region": "Europe",
+      "city": "England",
+      "country": "United Kingdom",
+      "state": "England",
+      "tz": "Europe/London",
+      "lat": 52.5,
+      "lon": -1.5,
+      "title": "Ten years on, a village community pub with bingo and bunny racing is thriving",
+      "summary": "It is 10 years since villagers chipped in to buy their local pub, which is now a thriving community hub with bingo and bunny racing, the BBC reports.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Bingo and bunny racing: The secrets of a community pub's success",
+          "url": "https://www.bbc.co.uk/news/articles/cq2d9zgpl9d2o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-02T08:46:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ireland-short-term-letting-register",
+      "scale": "local",
+      "topic": "Politics",
+      "region": "Europe",
+      "city": "Dublin",
+      "country": "Ireland",
+      "tz": "Europe/Dublin",
+      "lat": 53.35,
+      "lon": -6.26,
+      "title": "Ireland opens a register for short-term lets to free up housing",
+      "summary": "A new short-term letting register has opened in Ireland, and the Minister for Enterprise says the changes will free up accommodation in areas with acute housing needs, RTÉ reports.",
+      "sources": [
+        {
+          "outlet": "RTÉ News",
+          "title": "New letting rules will ease acute housing needs - Burke",
+          "url": "https://www.rte.ie/news/business/2026/1202/1601421-new-short-term-letting-register-opens/",
+          "time": "2026-12-02T09:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "gaza-winter-storm-tents-flooded",
+      "scale": "local",
+      "topic": "Weather",
       "region": "Middle East",
-      "city": "Dubai",
-      "country": "United Arab Emirates",
+      "city": "Gaza",
+      "country": "Palestinian territories",
       "places": [
-        "UAE"
+        "Gaza Strip"
       ],
+      "tz": "Asia/Gaza",
+      "lat": 31.5,
+      "lon": 34.47,
+      "title": "A winter storm floods at least 20,000 tents in Gaza and raises meningitis fears",
+      "summary": "A winter storm has exposed Gaza's fragile shelters, with displaced Palestinians in torn tarpaulins and at least 20,000 tents flooded, Al Jazeera reports, and a meningitis outbreak is feared.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "Winter storm exposes Gaza’s fragile shelters, risks meningitis outbreak",
+          "url": "https://www.aljazeera.com/news/2026/12/2/winter-storm-exposes-gazas-fragile-shelters-risks-meningitis-outbreak?traffic_source=rss",
+          "time": "2026-12-02T10:10:00Z"
+        }
+      ]
+    },
+    {
+      "id": "abu-dhabi-eid-al-etihad-parade",
+      "scale": "local",
+      "topic": "Culture",
+      "region": "Middle East",
+      "city": "Abu Dhabi",
+      "country": "United Arab Emirates",
       "tz": "Asia/Dubai",
-      "lat": 25.2,
-      "lon": 55.27,
-      "title": "Dubai residents will be able to renew or cancel residency visas on WhatsApp from 7 December",
-      "summary": "From 7 December, Dubai residents can renew or cancel their residency visas through WhatsApp as the emirate expands its use of artificial intelligence in government services, The National reports.",
+      "lat": 24.45,
+      "lon": 54.38,
+      "title": "Abu Dhabi marks the UAE's 55th Eid Al Etihad with a parade",
+      "summary": "Thousands of people joined military and security personnel in a parade in Abu Dhabi for Eid Al Etihad, the UAE's national day, The National reports, with the message of unity and strength during the regional war.",
       "sources": [
         {
           "outlet": "The National",
-          "title": "Dubai residents can renew or cancel residency visas through WhatsApp",
-          "url": "https://www.thenationalnews.com/news/uae/2026/12/01/dubai-residents-can-renew-or-cancel-residency-visas-through-whatsapp/",
-          "time": "2026-12-01T11:32:00Z"
-        }
-      ]
-    },
-    {
-      "id": "lebanon-syrian-refugees-hospital-coverage-year",
-      "scale": "local",
-      "topic": "Health",
-      "region": "Middle East",
-      "city": "Lebanon",
-      "country": "Lebanon",
-      "places": [
-        "Syria"
-      ],
-      "tz": "Asia/Beirut",
-      "lat": 33.85,
-      "lon": 35.86,
-      "title": "A year after losing hospital cover, Syrian refugees in Lebanon still struggle to get care",
-      "summary": "UNHCR ended hospital coverage for Syrian refugees in Lebanon a year ago, and families now rely on debt and delay to get care, Global Voices reports. No lasting solution is in sight.",
-      "sources": [
-        {
-          "outlet": "Global Voices",
-          "title": "A year after losing hospital coverage, Syrian refugees in Lebanon still struggle for care",
-          "url": "https://globalvoices.org/2026/12/01/a-year-after-losing-hospital-coverage-syrian-refugees-in-lebanon-still-struggle-for-care/",
-          "time": "2026-12-01T05:30:00Z"
+          "title": "Spectacular Eid Al Etihad parade in Abu Dhabi celebrates UAE unity and strength",
+          "url": "https://www.thenationalnews.com/news/uae/2026/12/02/spectacular-eid-al-etihad-parade-in-abu-dhabi-celebrates-uae-unity-and-strength/",
+          "time": "2026-12-02T10:49:00Z"
         }
       ]
     }
   ],
   "lighter": [
     {
-      "id": "frog-last-seen-1985-himalayan-stream",
-      "big": true,
-      "topic": "Nature",
-      "city": "Indian Himalaya",
-      "country": "India",
+      "id": "gaia-dr4-2-8-billion-objects",
+      "topic": "Science",
+      "city": "Darmstadt",
+      "country": "Germany",
       "places": [
-        "Himalayas"
+        "Milky Way"
       ],
-      "tz": "Asia/Kolkata",
+      "tz": "Europe/Berlin",
       "lat": null,
       "lon": null,
-      "title": "A frog last recorded in 1985 turns up in a Himalayan stream",
-      "summary": "Researchers searching among boulders and crevices along a Himalayan stream have found a frog species last recorded in 1985, Mongabay India reports. The team included Saurav Chaudhary of the Wildlife Institute of India and Amit Badola of the Biodiversity Research and Conservation Foundation.",
+      "title": "Europe's Gaia telescope releases a map of 2.8 billion objects in our galaxy",
+      "summary": "The European Space Agency's Gaia space telescope has released data on the position and movement of 2.8 billion space objects in the Milky Way, which ABC calls a “transformative” sky survey built over five years.",
       "sources": [
         {
-          "outlet": "Mongabay India",
-          "title": "A frog last recorded in 1985 turns up in a Himalayan stream",
-          "url": "https://india.mongabay.com/2026/12/a-frog-last-recorded-in-1985-turns-up-in-a-himalayan-stream/",
-          "time": "2026-12-01T09:59:00Z"
+          "outlet": "ABC News",
+          "title": "Billions of stars mapped over five years in new 'transformative' sky survey",
+          "url": "https://www.abc.net.au/news/science/2026-12-02/gaia-telescope-dr4-detections/107445682",
+          "time": "2026-12-02T09:00:00Z"
         }
       ]
     },
     {
-      "id": "warsaw-zoo-chimp-painting-national-museum",
-      "topic": "Culture",
-      "city": "Warsaw",
-      "country": "Poland",
-      "tz": "Europe/Warsaw",
-      "lat": 52.23,
-      "lon": 21.01,
-      "title": "A painting by a Warsaw Zoo chimpanzee goes on display at Poland’s National Museum",
-      "summary": "Poland’s National Museum is showing an abstract painting called Butterfly in Flight, made a decade ago by a chimpanzee from Warsaw Zoo, Notes from Poland reports.",
-      "sources": [
-        {
-          "outlet": "Notes from Poland",
-          "title": "Poland’s National Museum displays painting by chimpanzee from Warsaw Zoo",
-          "url": "https://notesfrompoland.com/2026/12/01/polands-national-museum-displays-painting-by-chimpanzee-from-warsaw-zoo/",
-          "time": "2026-12-01T10:35:00Z"
-        }
-      ]
-    },
-    {
-      "id": "darwins-rheas-return-patagonia-national-park",
+      "id": "jamaican-iguana-1000-released",
       "topic": "Nature",
-      "city": "Patagonia National Park",
-      "country": "Chile",
-      "tz": "America/Santiago",
-      "lat": -47.1,
-      "lon": -72.0,
-      "title": "A women-led team reintroduces Darwin’s rheas to Chile’s Patagonia National Park",
-      "summary": "A women-led conservation team released more than a dozen Darwin’s rheas, Chile’s flightless birds, into Patagonia National Park this year, Mongabay reports.",
+      "city": "Jamaica",
+      "country": "Jamaica",
+      "tz": "America/Jamaica",
+      "lat": 18.11,
+      "lon": -77.3,
+      "title": "More than 1,000 Jamaican rock iguanas have been returned to the wild",
+      "summary": "Once thought extinct, Jamaica's native iguana has been reintroduced in numbers above 1,000 under a conservation programme lasting more than a decade, Mongabay reports, with a new release on November 14.",
       "sources": [
         {
           "outlet": "Mongabay",
-          "title": "Chile’s Darwin’s rheas make a comeback through a women-led rewilding effort",
-          "url": "https://news.mongabay.com/short-article/2026/12/chiles-darwins-rheas-make-a-comeback-through-a-women-led-rewilding-effort/",
-          "time": "2026-12-01T08:41:00Z"
+          "title": "Jamaica celebrates milestone in effort to bring its native iguana back from extinction",
+          "url": "https://news.mongabay.com/short-article/2026/12/jamaica-celebrates-milestone-in-effort-to-bring-its-native-iguana-back-from-extinction/",
+          "time": "2026-12-02T10:15:00Z"
         }
       ]
     },
     {
-      "id": "colombia-three-new-climbing-plants-western-cordillera",
-      "topic": "Science",
-      "city": "Western Cordillera",
-      "country": "Colombia",
-      "tz": "America/Bogota",
-      "lat": 5.0,
-      "lon": -76.0,
-      "title": "Three new species of climbing plant are found in Colombia’s western mountains",
-      "summary": "Researchers exploring cloud forests in Colombia’s western mountain range have discovered three new climbing plant species, Colombia One reports. The scientists say plants that most people see as weeds deserve more attention.",
-      "sources": [
-        {
-          "outlet": "Colombia One",
-          "title": "Three New Species of Climbing Plants Discovered in Colombia’s Western Mountain Range",
-          "url": "https://colombiaone.com/2026/11/30/three-new-species-of-climbing-plants-discovered-in-colombias-western-mountain-range/",
-          "time": "2026-12-01T01:40:00Z"
-        }
-      ]
-    },
-    {
-      "id": "japan-shodo-calligraphy-unesco-list",
+      "id": "begum-akhtar-grave-restored",
       "topic": "Culture",
-      "city": "Tokyo",
-      "country": "Japan",
-      "tz": "Asia/Tokyo",
-      "lat": 35.68,
-      "lon": 139.69,
-      "title": "Japanese calligraphy is added to UNESCO’s cultural heritage list",
-      "summary": "Shodō, Japan’s traditional calligraphy, has been added to UNESCO’s cultural heritage list, the Japan Times reports. It is Japan’s 24th entry, after traditional sake-making was added in 2024.",
+      "city": "Lucknow",
+      "country": "India",
+      "places": [
+        "Uttar Pradesh"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 26.85,
+      "lon": 80.95,
+      "title": "Begum Akhtar's grave, once left in ruins, becomes a place of song",
+      "summary": "A campaign led by music lovers and cultural activists has turned an overgrown, encroached plot into a place of tribute to the singer Begum Akhtar, Scroll reports.",
       "sources": [
         {
-          "outlet": "The Japan Times",
-          "title": "Japanese calligraphy added to UNESCO cultural heritage list",
-          "url": "https://www.japantimes.co.jp/news/2026/12/01/japan/calligraphy-unesco/",
-          "time": "2026-12-01T08:57:00Z"
+          "outlet": "Scroll",
+          "title": "Once left in ruins, Begum Akhtar’s grave is now a sanctuary of song",
+          "url": "https://scroll.in/magazine/1097418/once-left-in-ruins-begum-akhtars-grave-is-now-a-sanctuary-of-song?utm_source=rss&utm_medium=public",
+          "time": "2026-12-02T10:24:00Z"
         }
       ]
     },
     {
-      "id": "beauval-zoo-two-new-pandas-january-2027",
-      "topic": "Culture",
-      "city": "Beauval Zoo",
-      "country": "France",
-      "tz": "Europe/Paris",
-      "lat": 47.25,
-      "lon": 1.37,
-      "title": "Two new giant pandas will arrive in France from China in January",
-      "summary": "France will receive two new giant pandas from China in January 2027 to replace those leaving this month, Beauval Zoo said, France 24 reports. For a few weeks there will be no pandas on French soil.",
-      "sources": [
-        {
-          "outlet": "France 24",
-          "title": "China continues 'panda diplomacy' with two new bears for France in January 2027",
-          "url": "https://www.france24.com/en/france/20261201-france-to-recieve-two-new-pandas-from-china-in-january",
-          "time": "2026-12-01T10:29:00Z"
-        }
-      ]
-    },
-    {
-      "id": "indigenous-rangers-cultural-burning-australian-desert",
-      "topic": "Nature",
-      "city": "Australian desert",
+      "id": "grinch-malamute-heads-home",
+      "topic": "Community",
+      "city": "Perth",
       "country": "Australia",
-      "tz": "Australia/Darwin",
-      "lat": -25.3,
-      "lon": 131.0,
-      "title": "Indigenous rangers use ‘cultural burning’ and aircraft to restore Australian desert land",
-      "summary": "Nearly a thousand Indigenous rangers are helping restore millions of acres of Australian desert through [[cultural-burning|cultural burning]], which chief executive Samantha Murray calls the world’s largest Indigenous-led conservation initiative, Mongabay reports.",
+      "places": [
+        "Western Australia",
+        "Italy"
+      ],
+      "tz": "Australia/Perth",
+      "lat": -31.95,
+      "lon": 115.86,
+      "title": "A rescued Alaskan malamute named Grinch begins his journey home to Europe",
+      "summary": "Grinch, an Alaskan malamute pulled from a crash by WA Police Sergeant David Worcester, has begun his journey home to his family in Europe, ABC reports.",
+      "sources": [
+        {
+          "outlet": "ABC News",
+          "title": "Kind police sergeant bids farewell to 'best mate' he rescued from horror crash",
+          "url": "https://www.abc.net.au/news/2026-12-02/rescued-dog-grinch-returning-home-to-italy-wa-police/107449102",
+          "time": "2026-12-02T08:24:00Z"
+        }
+      ]
+    },
+    {
+      "id": "london-gingerbread-city-tenth-year",
+      "topic": "Culture",
+      "city": "London",
+      "country": "United Kingdom",
+      "tz": "Europe/London",
+      "lat": 51.51,
+      "lon": -0.13,
+      "title": "London architects rebuild the capital in gingerbread for a tenth year",
+      "summary": "London architects have swapped bricks and mortar for gingerbread, icing and sugar to make a miniature festive city for the 10th anniversary of The Gingerbread City, Euronews reports.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "Spice city: Architects recreate festive London entirely from gingerbread",
+          "url": "https://www.euronews.com/video/2026/12/02/spice-city-architects-recreate-festive-london-entirely-from-gingerbread",
+          "time": "2026-12-02T10:54:00Z"
+        }
+      ]
+    },
+    {
+      "id": "white-fronted-goose-tiruppur-lake",
+      "topic": "Nature",
+      "city": "Tiruppur",
+      "country": "India",
+      "places": [
+        "Tamil Nadu"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 11.11,
+      "lon": 77.34,
+      "title": "A goose that breeds in the Arctic makes a rare stop at a Tiruppur lake",
+      "summary": "A greater white-fronted goose, which breeds in the Arctic, has made a rare landing at a lake in Tiruppur, The Hindu reports.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Greater white-fronted goose breeding in the Arctic makes a rare touchdown in a Tiruppur lake",
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/greater-white-fronted-goose-breeding-in-the-arctic-makes-a-rare-touchdown-in-a-tiruppur-lake/article71765219.ece",
+          "time": "2026-12-01T14:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bajau-freediving-tradition",
+      "topic": "Culture",
+      "city": "Southeast Asia",
+      "country": "Worldwide",
+      "tz": null,
+      "lat": null,
+      "lon": null,
+      "title": "The Bajau return to traditional freediving",
+      "summary": "The sea is at the heart of life for the Bajau people, who developed remarkable freediving skills to earn a living, Mongabay reports. A recent shift towards air compressors to dive longer and catch more is now prompting a return to the traditional way.",
       "sources": [
         {
           "outlet": "Mongabay",
-          "title": "Indigenous nonprofit uses ‘cultural burning’ and aviation to restore Australian desert land",
-          "url": "https://news.mongabay.com/short-article/2026/12/indigenous-nonprofit-uses-cultural-burning-and-aviation-to-restore-australian-desert-land/",
-          "time": "2026-12-01T03:47:00Z"
+          "title": "Bajau return to traditional freediving",
+          "url": "https://news.mongabay.com/short-article/2026/12/bajau-return-to-traditional-freediving/",
+          "time": "2026-12-02T11:54:00Z"
         }
       ]
     }
   ],
   "sport": [
     {
-      "result": "Uzbekistan’s Javokhir Sindarov leads India’s Gukesh Dommaraju 4–2 in the World Chess Championship",
-      "note": "Sindarov won game six, his second win in two days, ABC says; Al Jazeera notes the match is in Switzerland.",
+      "result": "Lani Pallister breaks the world record to win the 400m freestyle at the short course world championships in Beijing",
+      "note": "ABC says she was one of two gold medallists for Australia as the championships got under way.",
       "outlet": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-12-01/sindarov-gukesh-world-chess-championship-game-6/107446874"
+      "url": "https://www.abc.net.au/news/2026-12-02/swimming-pallister-sets-400m-record-short-course-champs/107449886"
     },
     {
-      "result": "Fiji men win the Dubai Sevens as Japan beat Australia’s women in the third-place match",
-      "note": "RNZ says drought at home inspired Fiji’s men; ABC says Australia’s women, the world champions, took bronze after a shock loss to Japan.",
-      "outlet": "RNZ",
-      "url": "https://www.rnz.co.nz/news/pacific/2898470/rugby-7s-drought-at-home-inspires-fiji-to-win-in-dubai"
-    },
-    {
-      "result": "Manchester City to complain to officials after a missed penalty against Arsenal",
-      "note": "ABC says City were denied a late, game-winning penalty after VAR ruled against an apparent Arsenal handball.",
+      "result": "Matildas 1–1 Colombia in Geelong",
+      "note": "Linda Caicedo scored a late strike to earn Colombia the draw, ABC reports.",
       "outlet": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-11-30/football-man-city-vs-arsenal-var-drama-premier-league/107441278"
+      "url": "https://www.abc.net.au/news/2026-12-02/matildas-draw-with-colombia-after-late-caicedo-goal/107453158"
     },
     {
-      "result": "Neymar passes 500 career goals in Santos’s 3–2 win",
-      "note": "He scored twice, the BBC reports, and said 500 goals for a winger or midfielder is no easy feat.",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/ckge35g3945yo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "result": "Sabastian Sawe’s sub-two-hour London Marathon is named World Athletics’ Moment of the Year",
-      "note": "The BBC says the record run came in April.",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/athletics/articles/cje39x7y57n2o?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "result": "Morocco and Senegal dominate the men’s categories at Wednesday’s CAF awards in Lagos",
-      "note": "The BBC previews the 2026 Confederation of African Football awards.",
-      "outlet": "BBC News",
-      "url": "https://www.bbc.co.uk/sport/football/articles/c6808d2krmelo?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "result": "Nathan Lyon, dropped from Australia’s Test squad, wants to play on for New South Wales",
-      "note": "ABC says he missed a squad for the first time in 15 years and hopes to play Sheffield Shield cricket to save his international career.",
+      "result": "Brisbane Heat beat Melbourne Renegades in a WBBL super over",
+      "note": "ABC says 16-year-old Aya Stafford took four wickets before Lucy Hamilton held her nerve in the super over.",
       "outlet": "ABC News",
-      "url": "https://www.abc.net.au/news/2026-11-30/nathan-lyon-australia-test-cricket-new-zealand/107444224"
+      "url": "https://www.abc.net.au/news/2026-12-02/cricket-aya-stafford-brisbane-heat-renegades-wbbl-result/107450994"
+    },
+    {
+      "result": "Italy win the Davis Cup for a fourth year in a row",
+      "note": "The Italians beat a Carlos Alcaraz-led Spain in the final in Bologna, which came down to a deciding doubles match, The National reports.",
+      "outlet": "The National",
+      "url": "https://www.thenationalnews.com/sport/tennis/2026/12/02/davis-cup-at-a-crossroads-can-tennis-find-the-right-formula-for-its-historic-competition/"
+    },
+    {
+      "result": "MLB lockout begins after owners and players fail to agree a new deal",
+      "note": "The BBC says the start of the 2027 season is now in doubt.",
+      "outlet": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "result": "Jason Wilcox quits as Manchester United's director of football",
+      "note": "ABC says the club is 19th in the Premier League table and he had faced fan abuse.",
+      "outlet": "ABC News",
+      "url": "https://www.abc.net.au/news/2026-12-02/football-man-united-director-jason-wilcox-quits-relegation-zone/107450384"
+    },
+    {
+      "result": "Premier League panel backs the red card shown to Manchester United's Leny Yoro against Liverpool",
+      "note": "The Key Match Incidents Panel ruled that referee Sam Barrott was correct, the BBC reports.",
+      "outlet": "BBC Sport",
+      "url": "https://www.bbc.co.uk/sport/football/articles/cqm2jv435g2po?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
