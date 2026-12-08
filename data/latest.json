@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "snapshot": "2026-12-08T12:11:39Z",
+  "snapshot": "2026-12-08T16:39:39Z",
   "outlets": [
     "ABC News",
     "Africanews",
@@ -12,9 +12,12 @@
     "DW",
     "Daily Maverick",
     "Dawn",
+    "Euronews",
     "France 24",
+    "MercoPress",
     "Mexico News Daily",
     "Mongabay",
+    "NPR",
     "Nation",
     "Notes from Poland",
     "Premium Times",
@@ -29,6 +32,7 @@
     "The National",
     "The Straits Times",
     "The Times of India",
+    "The Times of Israel",
     "VnExpress International",
     "rural US"
   ],
@@ -47,14 +51,26 @@
       "lead": "main",
       "thread": "germany-afd",
       "title": "Far-right AfD's Ulrich Siegmund becomes premier of Saxony-Anhalt, a first for Germany since 1945",
-      "summary": "Ulrich Siegmund, 36, of the far-right [[afd|Alternative for Germany]] (AfD), won a second round of voting in Saxony-Anhalt's state parliament and became state premier, DW and RTÉ report. BBC News says it is the first time the far right has taken power in a German state since World War Two. Al Jazeera says he fell one vote short of a majority in the first round, with 41 votes in the 83-seat assembly. Africanews says hundreds of people marched in Magdeburg against the prospect of an AfD-led government.",
+      "summary": "Ulrich Siegmund, 36, of the far-right [[afd|Alternative for Germany]] (AfD), won a second round of voting in Saxony-Anhalt's state parliament and became state premier, DW and RTÉ report. BBC News says it is the first time the far right has taken power in a German state since World War Two, and that Germany's chancellor warned of a \"profound turning-point\". The Times of Israel says more than 2,000 people protested outside the parliament, and that the post gives the AfD power over policing, schools and deportation.",
       "background": "Saxony-Anhalt is an eastern German state. France 24 says the AfD won nearly 40% there in a September state election, and Daily Maverick calls it a record victory. Opponents had tried to stop the party forming a government.",
       "sources": [
         {
           "outlet": "BBC News",
           "title": "Far right takes power in German state for first time since World War Two",
           "url": "https://www.bbc.co.uk/news/articles/cj5y177legd0o?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-08T12:00:00Z"
+          "time": "2026-12-08T15:00:00Z"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "Far-right AfD party to lead a German state for the first time since Nazi era",
+          "url": "https://www.timesofisrael.com/far-right-afd-party-to-lead-a-german-state-for-the-first-time-since-nazi-era/",
+          "time": "2026-12-08T13:09:00Z"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "How AfD’s rise ended Germany’s post-Nazi ‘firewall’ against far-right rule",
+          "url": "https://www.timesofisrael.com/how-afds-rise-ended-germanys-post-nazi-firewall-against-far-right-rule/",
+          "time": "2026-12-08T13:09:00Z"
         },
         {
           "outlet": "DW",
@@ -67,18 +83,6 @@
           "title": "Far-Right AfD’s Ulrich Siegmund elected premier in Germany’s Saxony-Anhalt",
           "url": "https://www.aljazeera.com/news/2026/12/8/far-right-afds-ulrich-siegmund-elected-premier-in-germanys-saxony-anhalt?traffic_source=rss",
           "time": "2026-12-08T11:43:00Z"
-        },
-        {
-          "outlet": "RTÉ News",
-          "title": "Far-right politician elected premier of east German state",
-          "url": "https://www.rte.ie/news/world/2026/1208/1602118-germany-politics/",
-          "time": "2026-12-08T10:42:00Z"
-        },
-        {
-          "outlet": "Africanews",
-          "title": "Germany: Hundreds rally against prospect of first AfD-led state government",
-          "url": "https://www.africanews.com/2026/12/08/germany-hundreds-rally-against-prospect-of-first-afd-led-state-government/",
-          "time": "2026-12-08T08:39:00Z"
         }
       ]
     },
@@ -147,39 +151,39 @@
       "lon": 78.91,
       "lead": "side",
       "thread": "nipah-telangana",
-      "title": "Suspected Nipah virus deaths in Telangana put southern India on alert",
-      "summary": "At least two people have died of a suspected [[nipah|Nipah]] virus infection in Jagtial district, Telangana, and more samples are being tested, The Hindu reports; Daily Maverick, citing two officials, puts the toll at four. The Hindu says 428 contacts are under watch, and that the district has banned toddy collection, sale and drinking for a week. Authorities advise people to avoid palm toddy, fruit bitten by bats and sick animals. The Straits Times says quarantine has been imposed, and the Union Health Minister has called for national-level help, The Hindu reports.",
+      "title": "Two Nipah deaths confirmed in Telangana as officials widen surveillance",
+      "summary": "Two deaths from the [[nipah|Nipah]] virus have been confirmed in Jagtial district, Telangana, and surveillance has been stepped up, The Hindu reports. It says toddy collection, sale and drinking are banned for a week in Jagtial and Karimnagar districts, a 24-hour helpline is open, and the High Court has asked the government what it is doing to stop the spread. The 21 samples tested at Gandhi Hospital so far were negative. Authorities advise people to avoid palm toddy, fruit bitten by bats, fallen fruit and sick animals.",
       "background": "Nipah is a virus that spreads from fruit bats to people and can be fatal. It was first identified in 1998 in an outbreak among pig farmers in Malaysia and Singapore.",
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Two Nipah-related deaths in Telangana’s Jagtial; results of two more deceased awaited, 428 contacts under watch",
+          "title": "Two Nipah deaths confirmed in Jagtial district, surveillance stepped up",
           "url": "https://www.thehindu.com/news/national/telangana/two-nipah-related-deaths-in-telanganas-jagtial-results-of-two-more-deceased-awaited-428-contacts-under-watch/article71790471.ece",
-          "time": "2026-12-08T09:47:00Z"
+          "time": "2026-12-08T16:22:00Z"
         },
         {
           "outlet": "The Hindu",
-          "title": "Week-long ban on toddy collection, sale and consumption in Telangana’s Jagtial district amid Nipah cases",
-          "url": "https://www.thehindu.com/news/national/telangana/week-long-ban-on-toddy-collection-sale-and-consumption-in-telanganas-jagtial-district-amid-nipah-cases/article71790587.ece",
-          "time": "2026-12-08T10:17:00Z"
+          "title": "Nipah: week-long ban on toddy collection, sale and consumption in Jagtial and Karimnagar districts",
+          "url": "https://www.thehindu.com/news/national/telangana/nipah-week-long-ban-on-toddy-collection-sale-and-consumption-in-jagtial-and-karimnagar-districts/article71792475.ece",
+          "time": "2026-12-08T15:44:00Z"
         },
         {
           "outlet": "The Hindu",
-          "title": "Centre mobilises national response as Nipah cases reported in Telangana",
-          "url": "https://www.thehindu.com/news/national/telangana/centre-mobilises-national-response-as-nipah-cases-reported-in-telangana/article71787002.ece",
-          "time": "2026-12-08T05:25:00Z"
+          "title": "Telangana sets up 24x7 helpline on Nipah outbreak",
+          "url": "https://www.thehindu.com/news/national/telangana/telangana-sets-up-24x7-helpline-on-nipah-outbreak/article71792552.ece",
+          "time": "2026-12-08T15:58:00Z"
         },
         {
-          "outlet": "Daily Maverick",
-          "title": "At least 4 dead in southern India in suspected Nipah outbreak",
-          "url": "https://www.dailymaverick.co.za/article/2026-12-08-at-least-4-dead-in-southern-india-in-suspected-nipah-outbreak/",
-          "time": "2026-12-08T09:32:00Z"
+          "outlet": "The Hindu",
+          "title": "Inform steps taken to check Nipah virus spread: HC to government",
+          "url": "https://www.thehindu.com/news/national/telangana/inform-steps-taken-to-check-nipah-virus-spread-hc-to-government/article71792483.ece",
+          "time": "2026-12-08T15:37:00Z"
         },
         {
-          "outlet": "The Straits Times",
-          "title": "Quarantine in Indian state after suspected Nipah outbreak kills 2",
-          "url": "https://www.straitstimes.com/asia/south-asia/quarantine-in-indian-state-after-suspected-nipah-outbreak-kills-2",
-          "time": "2026-12-08T07:55:00Z"
+          "outlet": "The Hindu",
+          "title": "Nipah Virus | Telangana Health Dept issues precautions to be taken",
+          "url": "https://www.thehindu.com/news/national/telangana/nipah-virus-telangana-health-dept-issues-precautions-to-be-taken/article71791177.ece",
+          "time": "2026-12-08T13:45:00Z"
         }
       ]
     },
@@ -194,8 +198,8 @@
         "Iran"
       ],
       "tz": "Asia/Qatar",
-      "lat": 26.0,
-      "lon": 52.0,
+      "lat": 26,
+      "lon": 52,
       "thread": "iran-gulf",
       "title": "Qatar says an Iranian attack struck one of its gas tankers in the Gulf",
       "summary": "Qatar's foreign ministry says a Qatari tanker carrying [[lng|liquefied natural gas]] was hit in an Iranian attack in the Gulf, The National reports. Doha called the incident a threat to the stability of global energy supplies. Separately, Africanews says Iran's foreign ministry mocked the crash of the US F-16 near the [[strait-of-hormuz|Strait of Hormuz]], which the US military says followed incorrect targeting by another American aircraft.",
@@ -229,20 +233,20 @@
       "lat": 50.45,
       "lon": 30.52,
       "thread": "ukraine-talks",
-      "title": "Zelensky seeks more US pressure on Russia as strikes hit Ukraine and London promises missiles",
-      "summary": "Speaking in London, Ukrainian President Volodymyr Zelensky said US pressure on Russia could end the war and that Russia is the weakest on the battlefield it has been in years, DW reports. The Kyiv Independent says UK Prime Minister Andy Burnham announced new Storm Shadow long-range missiles for Ukraine from January. Zelensky then went to Finland for an international summit, RTÉ says, and urged partners to shoot down Russian missiles heading for western Ukraine, the Kyiv Independent reports. Ukrainian officials say Russian attacks killed seven people and injured 49 in a day, and damaged more than 200 flats in Poltava region.",
+      "title": "Zelensky wins new support in Finland as Russian strikes hit 11 Ukrainian regions",
+      "summary": "Ukrainian President Volodymyr Zelensky secured funding for shelters and air defence on a visit to Finland, the Kyiv Independent reports. He urged partners to shoot down Russian missiles heading for western Ukraine. Euronews says three people were killed and 13 injured in a strike on central Ukraine, and that Prime Minister Sergii Koretskyi said Russia targeted 11 regions overnight, mostly energy sites. A day earlier in London, UK Prime Minister Andy Burnham announced more Storm Shadow long-range missiles.",
       "sources": [
         {
-          "outlet": "DW",
-          "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
-          "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
-          "time": "2026-12-08T09:14:00Z"
+          "outlet": "The Kyiv Independent",
+          "title": "Ukraine secures funding for shelters, air defense during Zelensky's visit to Finland",
+          "url": "https://kyivindependent.com/ukraine-secures-funding-for-shelters-air-defense-during-zelenskys-visit-to-finland/",
+          "time": "2026-12-08T13:22:00Z"
         },
         {
-          "outlet": "The Kyiv Independent",
-          "title": "Ukraine war latest: UK to supply Ukraine with new Storm Shadow missiles from January, Burnham says",
-          "url": "https://kyivindependent.com/ukraine-war-latest-uk-to-supply-ukraine-with-new-storm-shadow-missiles-from-january-burnham-says/",
-          "time": "2026-12-07T19:04:00Z"
+          "outlet": "Euronews",
+          "title": "Three killed and 13 injured in Russian strike on central Ukraine",
+          "url": "https://www.euronews.com/2026/12/08/three-killed-and-13-injured-in-russian-strike-on-central-ukraine",
+          "time": "2026-12-08T15:07:00Z"
         },
         {
           "outlet": "The Kyiv Independent",
@@ -251,16 +255,16 @@
           "time": "2026-12-08T10:55:00Z"
         },
         {
-          "outlet": "The Kyiv Independent",
-          "title": "Russian attacks kill 7, injure 49 across Ukraine over past day, damage over 200 apartments in Poltava Oblast",
-          "url": "https://kyivindependent.com/russian-attacks-kill-7-injure-49-across-ukraine-over-past-day-damage-over-200-apartments-in-poltava-oblast/",
-          "time": "2026-12-08T10:21:00Z"
+          "outlet": "MercoPress",
+          "title": "UK to send more Storm Shadow missiles to Ukraine as Zelensky visits London",
+          "url": "https://en.mercopress.com/2026/12/07/uk-to-send-more-storm-shadow-missiles-to-ukraine-as-zelensky-visits-london?utm_source=feed&utm_medium=rss&utm_content=main&utm_campaign=rss",
+          "time": "2026-12-07T18:34:00Z"
         },
         {
-          "outlet": "RTÉ News",
-          "title": "Zelensky in Finland for summit on Ukraine supports",
-          "url": "https://www.rte.ie/news/2026/1208/1602077-ukraine-russia/",
-          "time": "2026-12-08T04:31:00Z"
+          "outlet": "DW",
+          "title": "Ukraine: Zelenskyy says US 'pressure' on Russia can stop the war",
+          "url": "https://www.dw.com/en/ukraine-zelenskyy-says-us-pressure-on-russia-can-stop-the-war/live-80164143?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-08T09:14:00Z"
         }
       ]
     },
@@ -275,9 +279,27 @@
       "lat": 31.77,
       "lon": 35.21,
       "thread": "israel-election",
-      "title": "Israel's Eisenkot works to hold a new coalition together before a confidence vote",
-      "summary": "Gadi Eisenkot, a former general, must ask the [[knesset|Knesset]] to approve his new government within days and is trying to settle disputes in a broad coalition, France 24 reports. BBC News says the vote will be precarious. France 24 and Al Jazeera say military exemptions for the ultra-Orthodox remain a divisive issue, and that the United Torah Judaism party is in talks to join the government.",
+      "title": "Ultra-Orthodox party moves toward Eisenkot's coalition before Israel confidence vote",
+      "summary": "A leading rabbi of the United Torah Judaism party has told it to advance talks with Gadi Eisenkot, opening the way for it to join his coalition, The Times of Israel reports. It says Eisenkot aims to swear in his government on Thursday while talks continue on military draft exemptions, education and ministry posts, and that dissent inside his own party could still sink it. He needs the [[knesset|Knesset]] to approve the government, in a vote BBC News calls precarious.",
       "sources": [
+        {
+          "outlet": "The Times of Israel",
+          "title": "Top UTJ rabbi tells party to advance talks with Eisenkot, paving its way into coalition",
+          "url": "https://www.timesofisrael.com/top-utj-rabbi-tells-party-to-advance-talks-with-eisenkot-paving-way-into-coalition/",
+          "time": "2026-12-08T12:23:00Z"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "Beset by internal dissent, Eisenkot’s own party could yet sink his hoped-for government",
+          "url": "https://www.timesofisrael.com/beset-by-internal-dissent-eisenkots-own-party-may-yet-sink-his-hoped-for-government/",
+          "time": "2026-12-08T12:14:00Z"
+        },
+        {
+          "outlet": "BBC News",
+          "title": "Eisenkot's plan could make him Israel's next PM - but it's a gamble",
+          "url": "https://www.bbc.co.uk/news/articles/c6n839em4570o?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-07T13:10:00Z"
+        },
         {
           "outlet": "France 24",
           "title": "Military exemption remains divise issue as Israel's Eisenkot strives to keep coalition together",
@@ -289,12 +311,6 @@
           "title": "Israel is on the verge of a new government. What next?",
           "url": "https://www.bbc.co.uk/news/articles/cmkgv00kdye3o?at_medium=RSS&at_campaign=rss",
           "time": "2026-12-07T19:41:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "How Israel’s ultra-Orthodox parties hold spotlight in new government",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/how-israels-ultra-orthodox-parties-hold-spotlight-in-new-government?traffic_source=rss",
-          "time": "2026-12-08T10:35:00Z"
         }
       ]
     },
@@ -718,59 +734,6 @@
       ]
     },
     {
-      "id": "wall-street-near-24-hour-trading",
-      "scale": "international",
-      "topic": "Business",
-      "region": "Americas",
-      "city": "New York",
-      "country": "United States",
-      "state": "New York",
-      "places": [
-        "Asia"
-      ],
-      "tz": "America/New_York",
-      "lat": 40.71,
-      "lon": -74.01,
-      "title": "Wall Street moves toward 23-hour trading to attract investors in Asia",
-      "summary": "BBC News says new 23-hour-a-day trading has begun on Wall Street, making it easier for investors in key Asian hubs to trade US shares during their own working day. Al Jazeera says five US stock exchanges are moving towards 23 hours a day, five days a week.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "New 23-hour-a-day Wall Street trading kicks off",
-          "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-07T11:56:00Z"
-        },
-        {
-          "outlet": "Al Jazeera",
-          "title": "Wall Street extends trading hours in appeal to international investors",
-          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/wall-street-extends-trading-hours-in-appeal-to-international-investors?traffic_source=rss",
-          "time": "2026-12-08T09:19:00Z"
-        }
-      ]
-    },
-    {
-      "id": "airline-profits-fuel-bill",
-      "scale": "international",
-      "topic": "Business",
-      "region": "Global",
-      "city": "Worldwide",
-      "country": "Worldwide",
-      "tz": "UTC",
-      "lat": null,
-      "lon": null,
-      "thread": "iran-gulf",
-      "title": "Airlines expect profits to fall by more than a third as fuel costs hit a record",
-      "summary": "Global airline profit is projected to fall by more than a third next year as record fuel bills squeeze margins, even though travel demand keeps growing, Bloomberg reports via The National.",
-      "sources": [
-        {
-          "outlet": "The National",
-          "title": "Airline profits to drop by more than a third as fuel bill hits record",
-          "url": "https://www.thenationalnews.com/business/2026/12/08/airline-profits-to-drop-by-more-than-a-third-as-fuel-bill-hits-record/",
-          "time": "2026-12-08T10:23:00Z"
-        }
-      ]
-    },
-    {
       "id": "duterte-icc-trial-sanctions",
       "scale": "international",
       "topic": "Politics",
@@ -785,9 +748,15 @@
       "lat": 52.08,
       "lon": 4.31,
       "thread": "duterte-icc",
-      "title": "Duterte's ICC trial continues as court backers push back on US sanctions",
-      "summary": "Rappler is following live updates from former president Rodrigo Duterte's trial at the [[icc|International Criminal Court]]. Rappler says states that back the court adopted a resolution to reduce or delay US sanctions and will create a contact group to seek their lifting, and Africanews says hundreds marched in The Hague with chants of \"Hands off the ICC!\". Rappler also says a viral video of an ICC judge is a deepfake.",
+      "title": "Photojournalist testifies as Duterte's ICC trial continues",
+      "summary": "Raffy Lerma, a photojournalist known for a \"Pieta\" picture, has testified at former president Rodrigo Duterte's trial at the [[icc|International Criminal Court]]; Rappler says he is the fourth witness and the third Filipino to take the stand. Rappler also reports that states that back the court adopted a resolution to reduce or delay US sanctions on it.",
       "sources": [
+        {
+          "outlet": "Rappler",
+          "title": "‘Pieta’ photojournalist Raffy Lerma testifies in Duterte’s ICC case",
+          "url": "https://www.rappler.com/philippines/photojournalist-raffy-lerma-witness-rodrigo-duterte-icc-case/",
+          "time": "2026-12-08T13:37:00Z"
+        },
         {
           "outlet": "Rappler",
           "title": "LIVE UPDATES: Rodrigo Duterte on trial at the ICC",
@@ -819,26 +788,42 @@
       "scale": "international",
       "topic": "Politics",
       "region": "Middle East",
-      "city": "Homs",
+      "city": "Damascus",
       "country": "Syria",
       "tz": "Asia/Damascus",
-      "lat": 34.73,
-      "lon": 36.72,
-      "title": "Two years after Assad's fall, Syrians weigh security, justice and rising costs",
-      "summary": "President Ahmed al-Sharaa prayed in Homs on the second anniversary of Bashar al-Assad's ouster and vowed to build a Syria worthy of its \"sacrifices\", France 24 reports. BBC News says the country may be more stable and secure, but many Syrians say life is harder than it was under the Assads.",
+      "lat": 33.51,
+      "lon": 36.29,
+      "title": "Tens of thousands in Syria mark two years since Assad's fall",
+      "summary": "Tens of thousands of Syrians gathered in major cities to mark two years since Bashar al-Assad was overthrown, ending 13 years of civil war, France 24 reports. Africanews says crowds filled Umayyad Square in Damascus. BBC News says the country may be more stable and secure, but many Syrians say life is harder than before. NPR reports that some minorities on the Mediterranean coast are mourning relatives lost to violence and worry about their future.",
       "sources": [
         {
           "outlet": "France 24",
-          "title": "Syria, two years after Assad's fall: Security, justice, economy top new govt challenges",
-          "url": "https://www.france24.com/en/video/20261208-syria-two-years-after-assad-s-fall-security-justice-economy-top-new-govt-challenges",
-          "time": "2026-12-08T11:07:00Z"
+          "title": "Thousands of Syrians rally in streets to celebrate two years since fall of Assad",
+          "url": "https://www.france24.com/en/middle-east/20261208-thousands-of-syrians-rally-in-streets-to-celebrate-two-years-since-fall-of-assad",
+          "time": "2026-12-08T15:17:00Z"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "Syrians celebrate second anniversary of Assad regime's fall",
+          "url": "https://www.africanews.com/2026/12/08/syrians-celebrate-second-anniversary-of-fall-of-assad-regime/",
+          "time": "2026-12-08T15:02:00Z"
         },
         {
           "outlet": "BBC News",
           "title": "Two years after Assad, optimism gives way to realism in Syria",
           "url": "https://www.bbc.co.uk/news/articles/c6kgremdd4rdo?at_medium=RSS&at_campaign=rss",
           "time": "2026-12-08T05:53:00Z"
+        },
+        {
+          "outlet": "NPR",
+          "title": "Two years after the fall of Assad regime, some Syrian minorities worry for the future",
+          "url": "https://www.npr.org/2026/12/06/nx-s1-6054885/two-years-after-the-fall-of-assad-regime-some-syrian-minorities-worry-for-the-future",
+          "time": "2026-12-06T22:49:00Z"
         }
+      ],
+      "places": [
+        "Homs",
+        "Syria"
       ]
     },
     {
@@ -930,6 +915,172 @@
       ]
     },
     {
+      "id": "us-iran-oil-sanctions",
+      "scale": "international",
+      "topic": "Politics",
+      "region": "Middle East",
+      "city": "Washington, DC",
+      "country": "United States",
+      "places": [
+        "Iran",
+        "China"
+      ],
+      "tz": "America/New_York",
+      "lat": 38.9,
+      "lon": -77.04,
+      "thread": "iran-gulf",
+      "title": "US announces new sanctions on Iran's oil network and predicts economic collapse",
+      "summary": "US Treasury Secretary Scott Bessent said Iran's economic collapse has entered an \"acceleration phase\" as Washington announced sanctions on a global network accused of moving its oil, The National reports. Euronews says Iranian officials mocked him. Al Jazeera reports that Iran restated its commitment to a civilian nuclear programme while saying it is open to diplomacy, and separately asks why the US is lifting sanctions on part of Iran's [[shadow-fleet|shadow fleet]].",
+      "sources": [
+        {
+          "outlet": "The National",
+          "title": "US Treasury's Bessent says Iran economic collapse in 'acceleration phase'",
+          "url": "https://www.thenationalnews.com/news/us/2026/12/08/us-vows-iran-wont-sell-a-single-drop-of-oil-as-it-announces-new-sanctions/",
+          "time": "2026-12-08T15:02:00Z"
+        },
+        {
+          "outlet": "Euronews",
+          "title": "US threatens Iran with 'devastating response' as it targets oil network",
+          "url": "https://www.euronews.com/2026/12/08/bessent-threatens-iran-with-devastating-response-as-us-targets-oil-network",
+          "time": "2026-12-08T15:45:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Iran reaffirms nuclear red lines amid calls for diplomacy",
+          "url": "https://www.aljazeera.com/news/2026/12/8/iran-reaffirms-nuclear-red-lines-amid-calls-for-diplomacy?traffic_source=rss",
+          "time": "2026-12-08T14:33:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Why is the US lifting sanctions on some of Iran’s ‘shadow’ fleet?",
+          "url": "https://www.aljazeera.com/news/2026/12/8/why-is-the-us-lifting-sanctions-on-some-of-irans-shadow-fleet?traffic_source=rss",
+          "time": "2026-12-08T15:51:00Z"
+        }
+      ]
+    },
+    {
+      "id": "lebanon-hezbollah-protests-week",
+      "scale": "international",
+      "topic": "Politics",
+      "region": "Middle East",
+      "city": "Beirut",
+      "country": "Lebanon",
+      "tz": "Asia/Beirut",
+      "lat": 33.89,
+      "lon": 35.5,
+      "thread": "lebanon-hezbollah-protests",
+      "title": "Hezbollah protests pass a week, testing Lebanon's government",
+      "summary": "Supporters of [[hezbollah|Hezbollah]] have been protesting in Lebanon for more than a week, blocking roads, burning tyres and injuring security officers, DW reports. Africanews says protesters threw fireworks at security forces, who fired tear gas, in a dispute over possible legal action against the group. The Times of Israel reports that President Joseph Aoun says there is \"no going back\" on enforcement in a case about seized weapons.",
+      "sources": [
+        {
+          "outlet": "DW",
+          "title": "Chaotic Hezbollah protests in Beirut: Another Lebanese civil war?",
+          "url": "https://www.dw.com/en/chaotic-hezbollah-protests-in-beirut-another-lebanese-civil-war/a-80170157?maca=en-rss-en-all-1573-rdf",
+          "time": "2026-12-08T16:20:00Z"
+        },
+        {
+          "outlet": "Africanews",
+          "title": "Supporters of Hezbollah throw fireworks at police during demonstrations in Beirut",
+          "url": "https://www.africanews.com/2026/12/08/supporters-of-hezbollah-throw-fireworks-at-police-during-demonstrations-in-beirut/",
+          "time": "2026-12-08T11:55:00Z"
+        },
+        {
+          "outlet": "The Times of Israel",
+          "title": "Continued Hezbollah protests are testing resolve of defiant Lebanese government",
+          "url": "https://www.timesofisrael.com/continued-hezbollah-protests-are-testing-resolve-of-defiant-lebanese-government/",
+          "time": "2026-12-08T16:13:00Z"
+        }
+      ]
+    },
+    {
+      "id": "france-nuclear-expansion",
+      "scale": "international",
+      "topic": "Business",
+      "region": "Europe",
+      "city": "Paris",
+      "country": "France",
+      "tz": "Europe/Paris",
+      "lat": 48.85,
+      "lon": 2.35,
+      "title": "Macron announces plans for up to 20 new nuclear reactors in France",
+      "summary": "President Emmanuel Macron has announced plans to build up to 20 new nuclear reactors, calling it a \"real revolution\" in France's energy system, Al Jazeera reports.",
+      "background": "France has long relied on nuclear power for most of its electricity, one of the highest shares of any country.",
+      "sources": [
+        {
+          "outlet": "Al Jazeera",
+          "title": "France’s Macron announces major nuclear energy expansion",
+          "url": "https://www.aljazeera.com/news/2026/12/8/frances-macron-announces-major-nuclear-energy-expansion?traffic_source=rss",
+          "time": "2026-12-08T16:08:00Z"
+        }
+      ]
+    },
+    {
+      "id": "ocasio-cortez-senate-2028",
+      "scale": "national",
+      "topic": "Politics",
+      "region": "Americas",
+      "city": "New York",
+      "country": "United States",
+      "state": "New York",
+      "tz": "America/New_York",
+      "lat": 40.71,
+      "lon": -74.01,
+      "title": "Ocasio-Cortez says she will run for Chuck Schumer's Senate seat in 2028",
+      "summary": "Representative Alexandria Ocasio-Cortez of New York says she will run for the US Senate in 2028 for the seat of Chuck Schumer, the Democratic Senate leader, who is retiring. France 24 says this ends speculation that the progressive Democrat would run for president that year. Rappler says she will formally launch the campaign in the new year.",
+      "sources": [
+        {
+          "outlet": "BBC News",
+          "title": "Alexandria Ocasio-Cortez to run for Senate in 2028",
+          "url": "https://www.bbc.co.uk/news/articles/c6rmgpnrznwmo?at_medium=RSS&at_campaign=rss",
+          "time": "2026-12-08T15:59:00Z"
+        },
+        {
+          "outlet": "France 24",
+          "title": "US congresswoman Ocasio-Cortez announces 2028 campaign for Senate, passing on a presidential run",
+          "url": "https://www.france24.com/en/americas/20261208-us-congresswoman-ocasio-cortez-announces-2028-campaign-for-senate-passing-on-a-presidential-run",
+          "time": "2026-12-08T15:06:00Z"
+        },
+        {
+          "outlet": "Rappler",
+          "title": "Progressive Ocasio-Cortez launches bid to succeed Schumer in US Senate",
+          "url": "https://www.rappler.com/world/us-canada/alexandria-ocasio-cortez-senate-run-2028/",
+          "time": "2026-12-08T13:34:00Z"
+        }
+      ]
+    },
+    {
+      "id": "odisha-methanol-liquor-deaths",
+      "scale": "national",
+      "topic": "Health",
+      "region": "Asia-Pacific",
+      "city": "Odisha",
+      "country": "India",
+      "state": "Odisha",
+      "places": [
+        "Bihar"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 20.3,
+      "lon": 85.82,
+      "title": "Odisha orders judicial inquiry as deaths from toxic liquor reach 38",
+      "summary": "The death toll from poisoned liquor in Odisha has risen to 38 and a judicial commission will investigate, The Hindu reports. The Indian Express, which puts the toll at 37, says methanol poisoning was the cause and that police have issued a lookout notice for a trader from Bihar. Opposition parties want a minister to resign, and the BJD has called a statewide shutdown for Wednesday.",
+      "background": "[[spurious-liquor|Spurious liquor]] made or mixed with methanol, an industrial alcohol, can blind or kill. India has seen repeated mass poisonings of this kind.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Opposition steps up attack on Odisha government over hooch tragedy, calls for Minister to quit",
+          "url": "https://www.thehindu.com/news/national/congress-seeks-judicial-probe-into-odisha-hooch-deaths-demands-fair-compensation-for-victims/article71791714.ece",
+          "time": "2026-12-08T16:14:00Z"
+        },
+        {
+          "outlet": "The Indian Express",
+          "title": "Methanol poisoning behind Odisha hooch tragedy that killed 37; lookout circular against Bihar trader",
+          "url": "https://indianexpress.com/article/india/methanol-poisoning-odisha-hooch-tragedy-that-killed-lookout-circular-bihar-trader-10997341/",
+          "time": "2026-12-08T15:52:00Z"
+        }
+      ]
+    },
+    {
       "id": "nairobi-water-rationing",
       "scale": "local",
       "topic": "Community",
@@ -1005,18 +1156,32 @@
       "scale": "local",
       "topic": "Conflict",
       "region": "Africa",
-      "city": "Plateau state",
+      "city": "Barkin Ladi",
       "country": "Nigeria",
       "state": "Plateau",
       "places": [
-        "Jos"
+        "Plateau state",
+        "Jos Plateau",
+        "Nigeria"
       ],
       "tz": "Africa/Lagos",
       "lat": 9.22,
       "lon": 9.52,
-      "title": "Gun attacks empty villages in Nigeria's Plateau state",
-      "summary": "Africanews reports that a series of gun attacks in central Nigeria's Plateau state has killed dozens and displaced thousands. It describes houses reduced to rubble, villages abandoned and security checkpoints in place of everyday life.",
+      "title": "Death toll from village attacks in Nigeria's Plateau state reported at 106",
+      "summary": "The death toll from coordinated attacks on communities in Barkin Ladi local government area has risen to 106 after eight more bodies were found, a Berom youth group says, according to Vanguard via AllAfrica. Al Jazeera reports at least 80 dead. Africanews describes houses reduced to rubble, villages abandoned and thousands displaced.",
       "sources": [
+        {
+          "outlet": "AllAfrica",
+          "title": "Nigeria: Plateau Attacks - Death Toll Rises to 106",
+          "url": "https://allafrica.com/stories/202612080323.html",
+          "time": "2026-12-08T12:23:00Z"
+        },
+        {
+          "outlet": "Al Jazeera",
+          "title": "Gunmen kill dozens in coordinated attacks in Nigeria",
+          "url": "https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-kill-dozens-in-coordinated-attacks-in-nigeria?traffic_source=rss",
+          "time": "2026-12-08T15:09:00Z"
+        },
         {
           "outlet": "Africanews",
           "title": "Attacks kill dozens, displace thousands in Nigeria's Plateau state",
@@ -1109,7 +1274,7 @@
         "Nanyuki"
       ],
       "tz": "Africa/Nairobi",
-      "lat": 0.0,
+      "lat": 0,
       "lon": 36.9,
       "title": "Kenyan conservancy Ol Pejeta names an interim head after its chief executive's arrest",
       "summary": "Ol Pejeta has named its corporate affairs director, Ken Kimani, as interim leader two weeks after authorities arrested chief executive Justin Heath on suspicion of poaching, Mongabay says.",
@@ -1142,27 +1307,27 @@
       "sources": [
         {
           "outlet": "The Hindu",
-          "title": "Do not hunt down elusive tiger in Vandalur: Madras High Court orders Tamil Nadu forest department",
-          "url": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece",
-          "time": "2026-12-08T11:15:00Z"
-        },
-        {
-          "outlet": "The Times of India",
-          "title": "Do not kill missing tiger T37, capture it alive: Madras HC tells Tamil Nadu",
-          "url": "https://timesofindia.indiatimes.com/city/chennai/do-not-kill-missing-tiger-t37-capture-it-alive-madras-hc-tells-tamil-nadu/articleshow/136556607.cms",
-          "time": "2026-12-08T10:18:00Z"
+          "title": "Elusive tiger spotted on road in Vandalur, moves back into forest",
+          "url": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-in-vandalur-moves-back-into-forest-says-minister/article71789863.ece",
+          "time": "2026-12-08T13:09:00Z"
         },
         {
           "outlet": "The Hindu",
-          "title": "Elusive tiger spotted on road in Vandalur, moves back into forest",
-          "url": "https://www.thehindu.com/news/cities/chennai/missing-tiger-spotted-in-vandalur-moves-back-into-forest-says-minister/article71789863.ece",
-          "time": "2026-12-08T09:56:00Z"
+          "title": "No hunting of elusive man-eating tiger without tranquilisation efforts: Madras HC to T.N. forest department",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court-directs-tamil-nadu-forest-department/article71790834.ece",
+          "time": "2026-12-08T15:27:00Z"
         },
         {
           "outlet": "The Times of India",
           "title": "Vandalur tiger escape: Forest dept, CRPF personnel erecting casuarina poles with barbed wires to raise wall height, prevent animal from jumping over",
           "url": "https://timesofindia.indiatimes.com/city/chennai/vandalur-tiger-escape-forest-dept-crpf-personnel-erecting-casuarina-poles-with-barbed-wires-to-raise-wall-height-prevent-animal-from-jumping-over/articleshow/136557675.cms",
           "time": "2026-12-08T10:54:00Z"
+        },
+        {
+          "outlet": "The Times of India",
+          "title": "Do not kill missing tiger T37, capture it alive: Madras HC tells Tamil Nadu",
+          "url": "https://timesofindia.indiatimes.com/city/chennai/do-not-kill-missing-tiger-t37-capture-it-alive-madras-hc-tells-tamil-nadu/articleshow/136556607.cms",
+          "time": "2026-12-08T10:18:00Z"
         }
       ]
     },
@@ -1181,36 +1346,16 @@
       "summary": "Chennai households will receive metro water only once in two days from 10 December, The Times of India reports. It says the city's reservoirs hold 4,684 million cubic feet of their 13,222 capacity, after 34% less northeast monsoon rain than normal this year.",
       "sources": [
         {
+          "outlet": "The Hindu",
+          "title": "Chennai Metrowater to switch to alternate day supply from December 10",
+          "url": "https://www.thehindu.com/news/cities/chennai/chennai-metrowater-to-switch-to-alternate-day-supply-from-december-10/article71791503.ece",
+          "time": "2026-12-08T14:25:00Z"
+        },
+        {
           "outlet": "The Times of India",
           "title": "Deficient northeast monsoon rain: Chennaiites to get metro water only once in two days starting Dec 10",
           "url": "https://timesofindia.indiatimes.com/city/chennai/deficient-northeast-monsoon-rain-chennaiites-to-get-metro-water-only-once-in-two-days-starting-dec-10/articleshow/136558435.cms",
           "time": "2026-12-08T11:15:00Z"
-        }
-      ]
-    },
-    {
-      "id": "valparai-elephant-attack",
-      "scale": "local",
-      "topic": "Nature",
-      "region": "Asia-Pacific",
-      "city": "Valparai",
-      "country": "India",
-      "state": "Tamil Nadu",
-      "places": [
-        "Kerala",
-        "Coimbatore"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 10.33,
-      "lon": 76.96,
-      "title": "A man is killed by a wild elephant near Valparai on the Kerala-Tamil Nadu border",
-      "summary": "A 56-year-old man named as Arumugham, from Sholayar, died after a wild tusker attacked him at Valparai, The Hindu reports. It says he was thrown off his motorcycle and suffered serious head injuries while returning home after work.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "56-year-old man killed in wild elephant attack at Valparai along Keralam-Tamil Nadu border",
-          "url": "https://www.thehindu.com/news/national/kerala/56-year-old-man-killed-in-wild-elephant-attack-at-valparai-along-keralam-tamil-nadu-border/article71790101.ece",
-          "time": "2026-12-08T05:53:00Z"
         }
       ]
     },
@@ -1347,8 +1492,8 @@
       "country": "India",
       "state": "Maharashtra",
       "tz": "Asia/Kolkata",
-      "lat": 19.0,
-      "lon": 75.0,
+      "lat": 19,
+      "lon": 75,
       "title": "Rohit Pawar leads a tractor rally for drought relief for Maharashtra farmers",
       "summary": "Rohit Pawar has launched a tractor rally demanding drought relief for farmers, The Hindu reports. He said the farmers' demands have gone unheard and that \"it is time to take to the streets\".",
       "sources": [
@@ -1379,32 +1524,6 @@
           "title": "A five-year study followed elephants across Assam. The findings could help save lives",
           "url": "https://scroll.in/article/1097350/a-five-year-study-followed-elephants-across-assam-the-findings-could-help-save-lives?utm_source=rss&utm_medium=public",
           "time": "2026-12-08T03:30:00Z"
-        }
-      ]
-    },
-    {
-      "id": "western-ghats-butterfly-migration",
-      "scale": "local",
-      "topic": "Nature",
-      "region": "Asia-Pacific",
-      "city": "Coimbatore",
-      "country": "India",
-      "state": "Tamil Nadu",
-      "places": [
-        "Western Ghats",
-        "Nilgiris"
-      ],
-      "tz": "Asia/Kolkata",
-      "lat": 11.0,
-      "lon": 76.96,
-      "title": "Naturalists follow a mass butterfly migration across the Western Ghats",
-      "summary": "Naturalists tracking butterflies across the Western Ghats describe the animals moving together in bright, dramatic surges, The Hindu reports.",
-      "sources": [
-        {
-          "outlet": "The Hindu",
-          "title": "Naturalists track the fascinating butterfly migration across the Western Ghats",
-          "url": "https://www.thehindu.com/sci-tech/energy-and-environment/naturalists-track-the-fascinating-butterfly-migration-across-the-western-ghats/article69798880.ece",
-          "time": "2026-12-08T12:03:00Z"
         }
       ]
     },
@@ -1497,30 +1616,6 @@
           "title": "On Indonesia’s Kabaena Island, women bear the cost of the global nickel boom",
           "url": "https://news.mongabay.com/2026/12/on-indonesias-kabaena-island-women-bear-the-cost-of-the-global-nickel-boom/",
           "time": "2026-12-08T10:08:00Z"
-        }
-      ]
-    },
-    {
-      "id": "nepal-small-fires-winter-fog",
-      "scale": "local",
-      "topic": "Climate",
-      "region": "Asia-Pacific",
-      "city": "Indo-Gangetic Plain, Nepal",
-      "country": "Nepal",
-      "places": [
-        "Terai"
-      ],
-      "tz": "Asia/Kathmandu",
-      "lat": 27.5,
-      "lon": 84.5,
-      "title": "Thousands of small fires worsen winter fog in Nepal's villages",
-      "summary": "Mongabay says a dense grey fog hangs over Nepali villages along the Indo-Gangetic Plain every winter, and that thousands of small fires add black carbon particles to the natural humid fog.",
-      "sources": [
-        {
-          "outlet": "Mongabay",
-          "title": "Photos: Thousands of small fires worsen winter fog in Nepal",
-          "url": "https://news.mongabay.com/short-article/2026/12/photos-thousands-of-small-fires-worsen-winter-fog-in-nepal/",
-          "time": "2026-12-07T12:09:00Z"
         }
       ]
     },
@@ -1692,7 +1787,7 @@
       "country": "Poland",
       "tz": "Europe/Warsaw",
       "lat": 52.2,
-      "lon": 21.0,
+      "lon": 21,
       "title": "Firefighters rescue nine bison stuck up to their necks in mud in Poland",
       "summary": "Nine bison were rescued over three hours by firefighters, police and conservationists after getting stuck in mud, Notes from Poland reports.",
       "sources": [
@@ -1738,7 +1833,7 @@
       "country": "Ireland",
       "tz": "Europe/Dublin",
       "lat": 53.3,
-      "lon": -8.0,
+      "lon": -8,
       "title": "Irish coastal communities fear winter storms as erosion threatens homes",
       "summary": "RTÉ reports that coastal erosion threatens thousands of homes around Ireland and that questions are growing over how vulnerable communities can be protected.",
       "sources": [
@@ -1747,31 +1842,6 @@
           "title": "Coastal communities living in fear of winter storms",
           "url": "https://www.rte.ie/news/primetime/2026/1208/1602035-coastal-erosion-ireland/",
           "time": "2026-12-08T06:00:00Z"
-        }
-      ]
-    },
-    {
-      "id": "leeds-flood-defences-2015",
-      "scale": "local",
-      "topic": "Weather",
-      "region": "Europe",
-      "city": "Leeds",
-      "country": "United Kingdom",
-      "state": "England",
-      "places": [
-        "Yorkshire"
-      ],
-      "tz": "Europe/London",
-      "lat": 53.8,
-      "lon": -1.55,
-      "title": "Will Leeds's £200m flood defences prevent a repeat of Boxing Day 2015?",
-      "summary": "BBC News asks whether new flood defences in Leeds, costing £200m, will stop a repeat of the Boxing Day 2015 floods. It says new defences have been installed to improve resilience.",
-      "sources": [
-        {
-          "outlet": "BBC News",
-          "title": "Will £200m plan avoid devastating 2015 flood repeat?",
-          "url": "https://www.bbc.co.uk/news/articles/cxyvd5zen9ryo?at_medium=RSS&at_campaign=rss",
-          "time": "2026-12-08T06:24:00Z"
         }
       ]
     },
@@ -1835,6 +1905,131 @@
           "title": "Iran says women can ride motorcycles - but only if they wear a hijab",
           "url": "https://www.bbc.co.uk/news/articles/cm9d74128nzpo?at_medium=RSS&at_campaign=rss",
           "time": "2026-12-06T16:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "johannesburg-eight-days-cash",
+      "scale": "local",
+      "topic": "Politics",
+      "region": "Africa",
+      "city": "Johannesburg",
+      "country": "South Africa",
+      "state": "Gauteng",
+      "places": [
+        "Joburg"
+      ],
+      "tz": "Africa/Johannesburg",
+      "lat": -26.2,
+      "lon": 28.05,
+      "title": "Johannesburg's new mayor says the city has eight days of operating cash",
+      "summary": "Johannesburg's new mayor, Herman Mashaba, says the city has only eight days of operating cash left, Africanews reports. He made the statement as he set out a 100-day plan to steady the city's finances, restore services and rebuild infrastructure.",
+      "sources": [
+        {
+          "outlet": "Africanews",
+          "title": "Johannesburg's new mayor says city has eight days of operating cash left",
+          "url": "https://www.africanews.com/2026/12/08/johannesburgs-new-mayor-says-city-has-eight-days-of-operating-cash-left/",
+          "time": "2026-12-08T11:05:00Z"
+        }
+      ]
+    },
+    {
+      "id": "kisii-nyamira-tea-pay",
+      "scale": "local",
+      "topic": "Farming",
+      "region": "Africa",
+      "city": "Nyamira and Kisii",
+      "country": "Kenya",
+      "places": [
+        "Nyamira County",
+        "Kisii County"
+      ],
+      "tz": "Africa/Nairobi",
+      "lat": -0.57,
+      "lon": 34.93,
+      "title": "Tea farmers in Kenya's Nyamira and Kisii protest over low pay",
+      "summary": "Tea growers in Nyamira and Kisii counties are protesting against poor payments from factories run by the Kenya Tea Development Agency (KTDA), the Nation reports. As President William Ruto promises billions for reforms in the tea sector, growers are demanding answers.",
+      "sources": [
+        {
+          "outlet": "Nation",
+          "title": "Tea growers protest poor pay from KTDA factories in Nyamira, Kisii",
+          "url": "https://nation.africa/kenya/counties/tea-growers-protest-poor-pay-from-ktda-factories-in-nyamira-kisii--11243370",
+          "time": "2026-12-08T12:45:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bihar-sone-river-boat",
+      "scale": "local",
+      "topic": "Community",
+      "region": "Asia-Pacific",
+      "city": "Sone River, Rohtas",
+      "country": "India",
+      "state": "Bihar",
+      "places": [
+        "Rohtas district"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 24.9,
+      "lon": 84,
+      "title": "Nine dead after a boat capsizes on Bihar's Sone River",
+      "summary": "Nine people have died after a boat carrying 16 capsized on the Sone River in Bihar's Rohtas district, the Indian Express reports.",
+      "sources": [
+        {
+          "outlet": "The Indian Express",
+          "title": "9 dead as boat carrying 16 capsizes in Bihar’s Sone River",
+          "url": "https://indianexpress.com/article/india/nine-dead-boat-carrying-capsizes-in-bihars-sone-river-rohtas-10997242/",
+          "time": "2026-12-08T14:15:00Z"
+        }
+      ]
+    },
+    {
+      "id": "attappady-infant-deaths",
+      "scale": "local",
+      "topic": "Health",
+      "region": "Asia-Pacific",
+      "city": "Attappady",
+      "country": "India",
+      "state": "Kerala",
+      "places": [
+        "Palakkad district"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 11.1,
+      "lon": 76.6,
+      "title": "Kerala child rights panel seeks joint action over infant deaths in Attappady",
+      "summary": "Kerala's child rights commission has called for coordinated action in the tribal region of Attappady, where 13 infant deaths have been recorded this year, The Hindu reports.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Child rights panel calls for coordinated action in Attappady",
+          "url": "https://www.thehindu.com/news/national/kerala/child-rights-panel-calls-for-coordinated-action-in-attappady/article71792085.ece",
+          "time": "2026-12-08T15:51:00Z"
+        }
+      ]
+    },
+    {
+      "id": "anchetty-hill-hamlet-buses",
+      "scale": "local",
+      "topic": "Community",
+      "region": "Asia-Pacific",
+      "city": "Anchetty",
+      "country": "India",
+      "state": "Tamil Nadu",
+      "places": [
+        "Krishnagiri district"
+      ],
+      "tz": "Asia/Kolkata",
+      "lat": 12.35,
+      "lon": 77.72,
+      "title": "Remote hill hamlets around Anchetty are to get special bus services",
+      "summary": "Special bus services are to start soon for remote hill hamlets in Anchetty, Tamil Nadu, The Hindu reports.",
+      "sources": [
+        {
+          "outlet": "The Hindu",
+          "title": "Remote hill hamlets in Anchetty to get special bus services soon",
+          "url": "https://www.thehindu.com/news/cities/Coimbatore/remote-hill-hamlets-in-anchetty-to-get-special-bus-services-soon/article71791760.ece",
+          "time": "2026-12-08T15:06:00Z"
         }
       ]
     }
@@ -1922,8 +2117,8 @@
       "city": "British Columbia",
       "country": "Canada",
       "tz": "America/Vancouver",
-      "lat": 52.0,
-      "lon": -128.0,
+      "lat": 52,
+      "lon": -128,
       "title": "An 11-year-old wolf in British Columbia hints that living alongside Indigenous people may help wolves live longer",
       "summary": "Biologists believe wolves live about six years on average, but scientists recently documented an 11-year-old wolf nicknamed \"Guy Fieri\" in coastal British Columbia, Mongabay reports. A study suggests wolves that coexist with Indigenous groups may live longer.",
       "sources": [
@@ -1972,6 +2167,25 @@
           "time": "2026-12-07T18:44:00Z"
         }
       ]
+    },
+    {
+      "id": "antarctic-ozone-hole-closes",
+      "topic": "Climate",
+      "city": "Antarctica",
+      "country": "Antarctica",
+      "tz": "UTC",
+      "lat": null,
+      "lon": null,
+      "title": "This year's near-record Antarctic ozone hole has closed",
+      "summary": "Antarctica's ozone hole, which came close to a record size this year, has closed as the winds circling the pole weakened, Euronews reports. Scientists say decades of work to phase out harmful man-made chemicals are helping the ozone layer recover.",
+      "sources": [
+        {
+          "outlet": "Euronews",
+          "title": "‘Encouraging sign’: Antarctica’s near-record ozone hole closes as the polar vortex weakens",
+          "url": "https://www.euronews.com/2026/12/08/encouraging-sign-antarcticas-near-record-ozone-hole-closes-as-the-polar-vortex-weakens",
+          "time": "2026-12-08T16:02:00Z"
+        }
+      ]
     }
   ],
   "sport": [
@@ -2016,6 +2230,12 @@
       "note": "Al Jazeera says he was denied entry to the US for the World Cup.",
       "outlet": "Al Jazeera",
       "url": "https://www.aljazeera.com/sports/2026/12/8/somali-referee-omar-artan-to-make-history-in-uefa-conference-league-match?traffic_source=rss"
+    },
+    {
+      "result": "Two Cleveland Guardians pitchers are convicted in a gambling scheme",
+      "note": "BBC News says the players were accused of rigging bets placed on individual pitches.",
+      "outlet": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwjd78p4v98zo?at_medium=RSS&at_campaign=rss"
     }
   ]
 }
